@@ -1,4 +1,4 @@
-> **Status (2026-11-27):** **1.1.3 (19)** is available on the App Store in **16 countries and regions** (Japan, the United States, South Korea, Taiwan, Hong Kong, Macau, Canada, the United Kingdom, Australia, New Zealand, Singapore, Switzerland, Norway, Malaysia, Thailand, and India). **1.1.4 (20)** (full Italian localization) is in App Review, and **1.1.5** (completed `es`, `fil`, `id`, `vi`, `ne`, and `pt-BR` localizations and iPhone SE layout fixes) is prepared locally; EU distribution remains on hold pending EU DSA review approval. [Prior release record (2026-11-23)](release-notes/2026-11-23.md).
+> **Status (2026-11-29 JST):** **1.1.5 (21)** is available on the App Store in **16 countries and regions** (Japan, the United States, South Korea, Taiwan, Hong Kong, Macau, Canada, the United Kingdom, Australia, New Zealand, Singapore, Switzerland, Norway, Malaysia, Thailand, and India). This update completes six in-app localizations and fixes text clipping on iPhone SE. [Release verification](release-notes/2026-11-29-publication-1.1.5.md) · [Announcement on X](https://x.com/tyamada22/status/2126777169372471453).
 
 # MihirakiPDFViewer
 
@@ -240,7 +240,7 @@ Generative AI was used to create and translate the text and images in this work.
 
 ## Version History
 
-- **1.1.5 — local candidate, 2026/11/27**: Completed all 587 missing localization
+- **1.1.5 build 21 — public availability confirmed, 2026/11/29 JST**: Completed all 587 missing localization
   keys across 6 languages (`es`, `fil`, `id`, `vi`, `ne`, `pt-BR`), fixed reading-direction
   segment truncation (`es`, `fil`, `pt-BR`) and a Portuguese heading typo, and verified
   all 6 languages on a physical iPhone SE (3rd generation).
