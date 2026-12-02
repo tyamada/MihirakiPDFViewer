@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="นโยบายความเป็นส่วนตัวสำหรับ Mihiraki: อ่าน PDF สองหน้าคู่">
+    <title>นโยบายความเป็นส่วนตัว — Mihiraki: อ่าน PDF สองหน้าคู่</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #172033;
+            --muted: #607085;
+            --line: #d7e0ea;
+            --accent: #1f61c4;
+            --accent-dark: #184b96;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.75;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .site-header {
+            position: static;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(18px);
+            background: rgba(244, 247, 251, 0.88);
+            border-bottom: 1px solid rgba(215, 224, 234, 0.8);
+        }
+
+        .nav,
+        .container,
+        .footer-inner {
+            width: min(1040px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 68px;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0;
+        }
+
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 72px 0 54px;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+            line-height: 1.12;
+            letter-spacing: 0;
+        }
+
+        .lead {
+            max-width: 760px;
+            margin: 20px 0 0;
+            color: var(--muted);
+            font-size: 1.08rem;
+        }
+
+        .section {
+            padding: 58px 0;
+            border-top: 1px solid rgba(215, 224, 234, 0.72);
+        }
+
+        .section:nth-child(even) {
+            background: var(--surface);
+        }
+
+        .section-heading {
+            margin-bottom: 24px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.6rem, 3vw, 2.35rem);
+            line-height: 1.25;
+            letter-spacing: 0;
+        }
+
+        .section-heading p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .summary-grid,
+        .policy-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .summary-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .policy-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .card,
+        .notice {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 22px;
+        }
+
+        .section:nth-child(even) .card,
+        .section:nth-child(even) .notice {
+            background: var(--surface-soft);
+        }
+
+        .card h3,
+        .notice h3 {
+            margin: 0 0 12px;
+            font-size: 1.16rem;
+            letter-spacing: 0;
+        }
+
+        .card p,
+        .notice p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .card ul,
+        .notice ul {
+            margin: 10px 0 0;
+            padding-left: 1.2em;
+            color: var(--muted);
+        }
+
+        .card li + li,
+        .notice li + li {
+            margin-top: 6px;
+        }
+
+        .language-switcher {
+            min-height: 36px;
+            padding: 0 34px 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            margin-top: 16px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .site-footer {
+            padding: 30px 0;
+            color: var(--muted);
+            border-top: 1px solid rgba(215, 224, 234, 0.9);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .site-header {
+                position: static;
+            }
+
+            .nav {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 14px 0;
+            }
+
+            .nav-links,
+            .footer-inner {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .summary-grid,
+            .policy-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero,
+            .section {
+                padding: 46px 0;
+            }
+        }
+
+        /* Keep text and controls reachable at narrow widths and larger text sizes. */
+        body { overflow-wrap: anywhere; }
+        .nav, .nav-links, .brand, .hero-actions { flex-wrap: wrap; }
+        .nav > *, .nav-links > *, .brand > *, .hero > *, .hero-inner > *,
+        .download > *, .footer-inner > *, .container > *,
+        .feature-grid > *, .problem-grid > *, .usecase-grid > *,
+        .summary-grid > *, .policy-grid > * { min-width: 0; }
+        .brand img { flex-shrink: 0; }
+        .language-switcher { max-width: 100%; min-width: 0; }
+        .button { max-width: 100%; white-space: normal; text-align: center; padding-top: 10px; padding-bottom: 10px; }
+        img { max-width: 100%; }
+        .release-preview { width: min(1040px, calc(100% - 32px)); margin: 24px auto; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+        .release-preview h2 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.4; }
+        .release-preview p { margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="การนำทางหลัก">
+            <a class="brand" href="index_th.html">
+                <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="" width="38" height="38">
+                <span>Mihiraki: อ่าน PDF สองหน้าคู่</span>
+            </a>
+            <div class="nav-links">
+                <a href="index_th.html">หน้าแรก</a>
+                <a href="support_th.html">การสนับสนุน</a>
+                <a href="privacy_th.html">ความเป็นส่วนตัว</a>
+                <select class="language-switcher" aria-label="ภาษา" onchange="if (this.value) window.location.href = this.value;">
+                    <option value="privacy.html">English</option>
+                    <option value="privacy_fr.html">Français</option>
+                    <option value="privacy_de.html">Deutsch</option>
+                    <option value="privacy_it.html">Italiano</option>
+                    <option value="privacy_pt.html">Português</option>
+                    <option value="privacy_es.html">Español</option>
+                    <option value="privacy_ja.html">日本語</option>
+                    <option value="privacy_zh-Hans.html">简体中文</option>
+                    <option value="privacy_zh-Hant.html">繁體中文</option>
+                    <option value="privacy_ko.html">한국어</option>
+                    <option value="privacy_vi.html">Tiếng Việt</option>
+                    <option value="privacy_fil.html">Filipino</option>
+                    <option value="privacy_ne.html">नेपाली</option>
+                    <option value="privacy_id.html">Bahasa Indonesia</option>
+                    <option value="privacy_th.html" selected>ไทย</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <aside class="release-preview" id="release-preview-notice" aria-labelledby="release-preview-heading">
+            <h2 id="release-preview-heading">เวอร์ชัน 1.1.5 พร้อมใช้งานแล้ว</h2>
+            <p>เวอร์ชัน 1.1.5 พร้อมให้บริการบน App Store ใน 16 ประเทศและภูมิภาค ได้แก่ ญี่ปุ่น สหรัฐอเมริกา เกาหลีใต้ ไต้หวัน ฮ่องกง มาเก๊า แคนาดา สหราชอาณาจักร ออสเตรเลีย นิวซีแลนด์ สิงคโปร์ สวิตเซอร์แลนด์ นอร์เวย์ มาเลเซีย ไทย และอินเดีย</p>
+        </aside>
+
+        <section class="section">
+            <h1>นโยบายความเป็นส่วนตัว</h1>
+            <p>Mihiraki: อ่าน PDF สองหน้าคู่ เคารพความเป็นส่วนตัวของคุณและประมวลผลไฟล์ PDF ในเครื่องของคุณโดยตรง</p>
+
+            <h2>การประมวลผลไฟล์ PDF ในเครื่อง</h2>
+            <p>การเปิด แสดงผล ค้นหา และอ่านไฟล์ PDF ทำงานบนอุปกรณ์ของคุณทั้งหมด แอปไม่อัปโหลดเนื้อหา PDF ชื่อไฟล์ คำค้นหา หรือรหัสผ่านไปยังเซิร์ฟเวอร์ภายนอก</p>
+
+            <h2>การเชื่อมต่อเครือข่าย</h2>
+            <p>แอปใช้เครือข่ายเฉพาะเมื่อคุณเปิดรายการ PDF ตัวอย่าง (ดึงรายการจาก GitHub) ดาวน์โหลด PDF ตัวอย่าง ทำการซื้อหรือกู้คืนการซื้อผ่าน App Store หรือเปิดลิงก์ภายนอกเท่านั้น</p>
+
+            <h2>การวินิจฉัยและบันทึกแอป</h2>
+            <p>ผลการทดสอบอุปกรณ์และบันทึกแอป (เก็บสูงสุด 2,000 รายการในรอบ 24 ชั่วโมง) จะถูกเก็บไว้บนอุปกรณ์ของคุณเท่านั้น และจะไม่ส่งออกภายนอกโดยอัตโนมัติ หากคุณเลือกแชร์และส่งรายงานมายังช่องทางสนับสนุนด้วยตนเอง นักพัฒนาจะใช้ข้อมูลดังกล่าวเพื่อการแก้ไขปัญหาและสนับสนุนการใช้งานเท่านั้น ไม่ใช้เพื่อการติดตามโฆษณา</p>
+
+            <h2>การติดต่อ</h2>
+            <p>หากมีข้อสงสัยเกี่ยวกับความเป็นส่วนตัว กรุณาติดต่อ <a href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 Takuma Yamada · Mihiraki: อ่าน PDF สองหน้าคู่</p>
+            <div class="footer-links">
+                <a href="index_th.html">หน้าแรก</a>
+                <a href="support_th.html">การสนับสนุน</a>
+                <a href="https://github.com/tyamada/MihirakiPDFViewer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

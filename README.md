@@ -1,4 +1,4 @@
-> **Status (2026-11-29 JST):** **1.1.5 (21)** is available on the App Store in **16 countries and regions** (Japan, the United States, South Korea, Taiwan, Hong Kong, Macau, Canada, the United Kingdom, Australia, New Zealand, Singapore, Switzerland, Norway, Malaysia, Thailand, and India). This update completes six in-app localizations and fixes text clipping on iPhone SE. [Release verification](release-notes/2026-11-29-publication-1.1.5.md) · [Announcement on X](https://x.com/tyamada22/status/2126777169372471453).
+> **Status (2026-12-02 JST):** **1.1.5 (21)** is available on the App Store in **16 countries and regions** (Japan, the United States, South Korea, Taiwan, Hong Kong, Macau, Canada, the United Kingdom, Australia, New Zealand, Singapore, Switzerland, Norway, Malaysia, Thailand, and India). **1.1.6 (22)** is currently in App Review, EU DSA compliance is **Active**, and **1.1.7** (full Thai `th` localization — 15 languages — and Thai web documentation) is prepared locally. [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [Announcement on X](https://x.com/tyamada22/status/2126777169372471453).
 
 # MihirakiPDFViewer
 
@@ -116,7 +116,7 @@ non-consumable in-app purchases through StoreKit. These purchases are
 voluntary and are not used to remove ads or unlock restricted viewer
 features.
 
-The purchase-screen headings are Bronze, Silver, and Gold in all 14 languages. Prices come from StoreKit and appear only on the purchase buttons.
+The purchase-screen headings are Bronze, Silver, and Gold in all 15 languages. Prices come from StoreKit and appear only on the purchase buttons.
 
 The app supports the following non-consumable items:
 
@@ -240,6 +240,11 @@ Generative AI was used to create and translate the text and images in this work.
 
 ## Version History
 
+- **1.1.7 — local candidate, 2026/12/02**: Added full Thai (`th`) localization
+  (`Localizable.xcstrings`, `InfoPlist.xcstrings`, 15 supported languages), Thai web
+  documentation (`docs/*_th.html`), Koyomi badge title wrapping safeguard, and verified
+  Thai primary screens on iPhone SE (3rd generation) simulator.
+- **1.1.6 build 22 — in App Review, 2026/12/02**: Submitted with updated IAP metadata.
 - **1.1.5 build 21 — public availability confirmed, 2026/11/29 JST**: Completed all 587 missing localization
   keys across 6 languages (`es`, `fil`, `id`, `vi`, `ne`, `pt-BR`), fixed reading-direction
   segment truncation (`es`, `fil`, `pt-BR`) and a Portuguese heading typo, and verified

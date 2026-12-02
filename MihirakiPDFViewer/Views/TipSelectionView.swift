@@ -108,6 +108,7 @@ struct TipSelectionView: View {
                         VStack(alignment: .leading, spacing: 4) {
                             Text(String(localized: "koyomi_v2_badge_name", defaultValue: "Release Commemorative Koyomi Badge"))
                                 .font(.headline)
+                                .fixedSize(horizontal: false, vertical: true)
                             if tipManager.isPurchased(TipManager.koyomiV2BadgeProductID) {
                                 Text(String(localized: "promotion_code_badge", defaultValue: "Previously acquired badge"))
                                     .font(.caption)

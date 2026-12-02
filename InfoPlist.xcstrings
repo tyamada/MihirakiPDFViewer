@@ -87,6 +87,12 @@
             "state": "machine_translated",
             "value": "MihirakiPDFViewer: 雙頁 PDF 閱讀器"
           }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: อ่าน PDF สองหน้าคู่"
+          }
         }
       }
     },
@@ -176,6 +182,12 @@
             "state": "machine_translated",
             "value": "MihirakiPDF"
           }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
         }
       }
     },
@@ -228,6 +240,12 @@
         "zh-Hant": {
           "stringUnit": {
             "state": "machine_translated",
+            "value": ""
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
             "value": ""
           }
         }

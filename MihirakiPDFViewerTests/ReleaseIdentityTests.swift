@@ -4,7 +4,7 @@ import UIKit
 @testable import MihirakiPDFViewer
 
 struct ReleaseIdentityTests {
-    private let locales = ["de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ne", "pt-BR", "vi", "zh-Hans", "zh-Hant"]
+    private let locales = ["de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ne", "pt-BR", "th", "vi", "zh-Hans", "zh-Hant"]
     // Adopted Android naming policy; expectations are independent of the catalogs.
     private let displayNames = [
         "de": "Mihiraki: Doppelseitiger PDF-Reader",
@@ -14,6 +14,7 @@ struct ReleaseIdentityTests {
         "it": "Mihiraki: PDF Doppia Pagina",
         "ja": "見開きPDFビューア",
         "ko": "미히라키 PDF 뷰어",
+        "th": "Mihiraki: อ่าน PDF สองหน้าคู่",
         "zh-Hant": "MihirakiPDFViewer: 雙頁 PDF 閱讀器"
     ]
 

@@ -1043,4 +1043,72 @@ final class MihirakiPDFViewerUITests: XCTestCase {
         }
     }
 
+    @MainActor
+    func testThaiLocalizationScreens() throws {
+        XCUIDevice.shared.orientation = .portrait
+        func attach(_ name: String) {
+            let attachment = XCTAttachment(screenshot: app.screenshot())
+            attachment.name = name
+            attachment.lifetime = .keepAlways
+            add(attachment)
+        }
+
+        app = XCUIApplication()
+        app.launchArguments = [
+            "-uiTestResetReadingSession",
+            "-uiTestResetRenderingPreferences",
+            "-AppleLanguages", "(th)",
+            "-AppleLocale", "th_TH"
+        ]
+        app.launch()
+
+        XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 10))
+        attach("th_01_empty_state")
+
+        let samplesButton = app.buttons["samplePDFsButton"]
+        XCTAssertTrue(samplesButton.waitForExistence(timeout: 5))
+        samplesButton.tap()
+        XCTAssertTrue(element("samplePDFListScreen").waitForExistence(timeout: 5))
+        sleep(2)
+        attach("th_02_sample_pdfs")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 5))
+
+        let settingsButton = app.buttons["settingsButton"]
+        XCTAssertTrue(settingsButton.waitForExistence(timeout: 5))
+        settingsButton.tap()
+        XCTAssertTrue(element("settingsScreen").waitForExistence(timeout: 5))
+        attach("th_03_settings_top")
+
+        let helpButton = app.buttons["helpButton"]
+        XCTAssertTrue(helpButton.waitForExistence(timeout: 5))
+        helpButton.tap()
+        XCTAssertTrue(element("helpScreen").waitForExistence(timeout: 5))
+        attach("th_04_help")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(element("settingsScreen").waitForExistence(timeout: 5))
+
+        let supportButton = app.buttons["supportButton"]
+        for _ in 0..<4 where !(supportButton.exists && supportButton.isHittable) {
+            app.swipeUp()
+        }
+        XCTAssertTrue(supportButton.waitForExistence(timeout: 5))
+        supportButton.tap()
+        _ = app.buttons["restorePurchasesButton"].waitForExistence(timeout: 5)
+        sleep(1)
+        attach("th_05_tip_selection")
+
+        let koyomiButton = app.buttons["ownedBadge_koyomiV2"]
+        for _ in 0..<3 where !(koyomiButton.exists && koyomiButton.isHittable) {
+            app.swipeUp()
+        }
+        if koyomiButton.exists && koyomiButton.isHittable {
+            koyomiButton.tap()
+            sleep(1)
+            attach("th_06_koyomi_badge_detail")
+        }
+
+        app.terminate()
+    }
+
 }
