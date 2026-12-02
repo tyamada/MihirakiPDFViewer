@@ -1,4 +1,4 @@
-> **Status (2026-12-02 JST):** **1.1.5 (21)** is available on the App Store in **16 countries and regions** (Japan, the United States, South Korea, Taiwan, Hong Kong, Macau, Canada, the United Kingdom, Australia, New Zealand, Singapore, Switzerland, Norway, Malaysia, Thailand, and India). **1.1.6 (22)** is currently in App Review, EU DSA compliance is **Active**, and **1.1.7** (full Thai `th` localization — 15 languages — and Thai web documentation) is prepared locally. [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [Announcement on X](https://x.com/tyamada22/status/2126777169372471453).
+> **Status (2026-12-03 JST):** **1.1.6 (22)** is approved and available on the App Store in **48 countries and regions** across Asia, North America, Oceania, and Europe (including all 27 EU member states, Switzerland, Norway, the UK, Canada, the US, Mexico, Australia, New Zealand, Japan, South Korea, Taiwan, Hong Kong, Macau, Singapore, Malaysia, Thailand, India, the Philippines, Indonesia, Vietnam, and Nepal; EU DSA compliance **Active**). **1.1.7 (23)** (full Thai `th` localization — 15 languages — and Koyomi badge wrapping safeguard) has been submitted to App Review. [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md).
 
 # MihirakiPDFViewer
 
@@ -240,11 +240,13 @@ Generative AI was used to create and translate the text and images in this work.
 
 ## Version History
 
-- **1.1.7 — local candidate, 2026/12/02**: Added full Thai (`th`) localization
+- **1.1.7 build 23 — submitted to App Review, 2026/12/03 JST**: Added full Thai (`th`) localization
   (`Localizable.xcstrings`, `InfoPlist.xcstrings`, 15 supported languages), Thai web
   documentation (`docs/*_th.html`), Koyomi badge title wrapping safeguard, and verified
   Thai primary screens on iPhone SE (3rd generation) simulator.
-- **1.1.6 build 22 — in App Review, 2026/12/02**: Submitted with updated IAP metadata.
+- **1.1.6 build 22 — released in 48 countries and regions, 2026/12/03 JST**: Approved with
+  updated IAP metadata; expanded App Store distribution from 16 to 48 countries and regions
+  (matching Android Viewer's 48-region coverage across Asia, North America, Oceania, and Europe).
 - **1.1.5 build 21 — public availability confirmed, 2026/11/29 JST**: Completed all 587 missing localization
   keys across 6 languages (`es`, `fil`, `id`, `vi`, `ne`, `pt-BR`), fixed reading-direction
   segment truncation (`es`, `fil`, `pt-BR`) and a Portuguese heading typo, and verified
