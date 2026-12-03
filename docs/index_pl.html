@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mihiraki: Czytnik PDF 2 str. to prosty czytnik PDF dla książek, komiksów, mangi i dokumentów na iPhonie i iPadzie z obsługą czytania od lewej do prawej i od prawej do lewej.">
+    <title>Mihiraki: Czytnik PDF 2 str. — Przeglądarka PDF jednej i dwóch stron</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #172033;
+            --muted: #607085;
+            --line: #d7e0ea;
+            --accent: #1f61c4;
+            --accent-dark: #184b96;
+            --shadow: 0 18px 50px rgba(23, 32, 51, 0.14);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        .site-header {
+            position: static;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(18px);
+            background: rgba(244, 247, 251, 0.86);
+            border-bottom: 1px solid rgba(215, 224, 234, 0.8);
+        }
+
+        .nav {
+            width: min(1120px, calc(100% - 32px));
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 68px;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            letter-spacing: 0;
+            text-decoration: none;
+        }
+
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+        }
+
+        .language-switcher {
+            min-height: 36px;
+            padding: 0 34px 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .button.secondary {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        main {
+            overflow: visible;
+        }
+
+        .hero {
+            width: min(1120px, calc(100% - 32px));
+            min-height: calc(100vh - 68px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(320px, 440px);
+            align-items: center;
+            gap: 58px;
+            padding: 58px 0 40px;
+        }
+
+        .hero-copy {
+            max-width: 620px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            margin: 0 0 18px;
+            color: var(--accent-dark);
+            font-size: 0.94rem;
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.6rem, 6vw, 5.1rem);
+            line-height: 1.08;
+            letter-spacing: 0;
+        }
+
+        .hero-copy p {
+            margin: 22px 0 0;
+            color: var(--muted);
+            font-size: clamp(1.02rem, 2.2vw, 1.25rem);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 32px;
+        }
+
+        .hero-media {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .phone-shot {
+            width: min(100%, 390px);
+            height: auto;
+            border-radius: 28px;
+            box-shadow: var(--shadow);
+        }
+
+        .section {
+            padding: 76px 0;
+            border-top: 1px solid rgba(215, 224, 234, 0.72);
+        }
+
+        .section:nth-child(even) {
+            background: var(--surface);
+        }
+
+        .container {
+            width: min(1120px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .section-heading {
+            max-width: 720px;
+            margin-bottom: 34px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            line-height: 1.2;
+            letter-spacing: 0;
+        }
+
+        .section-heading p {
+            margin: 14px 0 0;
+            color: var(--muted);
+            font-size: 1.04rem;
+        }
+
+        .problem-grid,
+        .feature-grid,
+        .usecase-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .panel,
+        .feature,
+        .usecase {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 24px;
+        }
+
+        .section:nth-child(even) .panel,
+        .section:nth-child(even) .feature,
+        .section:nth-child(even) .usecase {
+            background: var(--surface-soft);
+        }
+
+        .panel h3,
+        .feature h3,
+        .usecase h3 {
+            margin: 0 0 10px;
+            font-size: 1.16rem;
+            letter-spacing: 0;
+        }
+
+        .panel p,
+        .feature p,
+        .usecase p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .feature-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            margin-bottom: 16px;
+            border-radius: 8px;
+            background: var(--accent);
+            color: #fff;
+            font-weight: 800;
+        }
+
+        .screenshots {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+            align-items: start;
+        }
+
+        .screenshot-item {
+            margin: 0;
+        }
+
+        .screenshot-item img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid var(--line);
+            box-shadow: 0 12px 32px rgba(23, 32, 51, 0.12);
+        }
+
+        .screenshot-item figcaption {
+            margin-top: 10px;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .download {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            align-items: center;
+            gap: 28px;
+            padding: 34px;
+            background: var(--text);
+            color: #fff;
+            border-radius: 8px;
+        }
+
+        .download h2 {
+            margin: 0;
+            font-size: clamp(1.55rem, 3vw, 2.2rem);
+        }
+
+        .download p {
+            margin: 8px 0 0;
+            color: rgba(255, 255, 255, 0.74);
+        }
+
+        .download .button {
+            border-color: #fff;
+            background: #fff;
+            color: var(--text);
+        }
+
+        .site-footer {
+            padding: 34px 0;
+            color: var(--muted);
+            border-top: 1px solid var(--line);
+            background: var(--surface);
+        }
+
+        .footer-inner {
+            width: min(1120px, calc(100% - 32px));
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 860px) {
+            .site-header {
+                position: static;
+            }
+
+            .nav {
+                flex-wrap: wrap;
+                padding: 14px 0;
+            }
+
+            .nav-links,
+            .language-switcher {
+                max-width: 100%;
+            }
+
+            .nav-links > a {
+                display: none;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                min-height: auto;
+                padding-top: 42px;
+                gap: 38px;
+            }
+
+            .hero-media {
+                justify-content: flex-start;
+            }
+
+            .phone-shot {
+                width: min(100%, 330px);
+            }
+
+            .problem-grid,
+            .feature-grid,
+            .usecase-grid,
+            .screenshots,
+            .download {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 56px 0;
+            }
+        }
+
+        /* Keep text and controls reachable at narrow widths and larger text sizes. */
+        body { overflow-wrap: anywhere; }
+        .nav, .nav-links, .brand, .hero-actions { flex-wrap: wrap; }
+        .nav > *, .nav-links > *, .brand > *, .hero > *, .hero-inner > *,
+        .download > *, .footer-inner > *, .container > *,
+        .feature-grid > *, .problem-grid > *, .usecase-grid > *,
+        .summary-grid > *, .policy-grid > * { min-width: 0; }
+        .brand img { flex-shrink: 0; }
+        .language-switcher { max-width: 100%; min-width: 0; }
+        .button { max-width: 100%; white-space: normal; text-align: center; padding-top: 10px; padding-bottom: 10px; }
+        img { max-width: 100%; }
+        .release-preview { width: min(1040px, calc(100% - 32px)); margin: 24px auto; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+        .release-preview h2 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.4; }
+        .release-preview p { margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Główna nawigacja">
+            <a class="brand" href="index_pl.html">
+                <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="" width="38" height="38">
+                <span>MihirakiPDFViewer</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Funkcje</a>
+                <a href="#screenshots">Zrzuty ekranu</a>
+                <a href="#samples">Przykładowe PDF</a>
+                <a href="#download">Pobierz</a>
+                <select class="language-switcher" aria-label="Język" onchange="if (this.value) window.location.href = this.value;">
+                    <option value="index.html">English</option>
+                    <option value="index_fr.html">French</option>
+                    <option value="index_de.html">German</option>
+                    <option value="index_it.html">Italiano</option>
+                    <option value="index_pt.html">Portuguese</option>
+                    <option value="index_es.html">Spanish</option>
+                    <option value="index_ja.html">日本語</option>
+                    <option value="index_zh-Hans.html">简体中文</option>
+                    <option value="index_zh-Hant.html">繁體中文</option>
+                    <option value="index_ko.html">한국어</option>
+                    <option value="index_vi.html">Tiếng Việt</option>
+                    <option value="index_fil.html">Filipino</option>
+                    <option value="index_ne.html">नेपाली</option>
+                    <option value="index_id.html">Bahasa Indonesia</option>
+                    <option value="index_th.html">ไทย</option>
+                    <option value="index_nl.html">Nederlands</option>
+                    <option value="index_pl.html" selected>Polski</option>
+                    <option value="index_ar.html">العربية</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="release-preview" id="release-preview-notice" aria-labelledby="release-preview-heading">
+            <h2 id="release-preview-heading">Wersja 1.1.8 jest dostępna</h2>
+            <p>Wersja 1.1.8 jest dostępna w App Store w 57 krajach i regionach w Azji, Ameryce Północnej i Południowej, na Bliskim Wschodzie, w Afryce, Oceanii i Europie.</p>
+        </aside>
+
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Czytnik PDF dla dwóch stron i książek czytanych od prawej do lewej</p>
+                <h1>Czytaj dwustronicowe pliki PDF w ich naturalnej kolejności.</h1>
+                <p>
+                    Mihiraki: Czytnik PDF 2 str. to przejrzysty czytnik PDF zaprojektowany z myślą o
+                    książkach, komiksach, mandze i dokumentach na iPhonie i iPadzie. Odczytuje układ stron
+                    oraz kierunek czytania i pozwala płynnie przełączać widok jednej lub dwóch stron.
+                </p>
+                <div class="hero-actions">
+                    <a class="button" href="#download">Pobierz</a>
+                    <a class="button secondary" href="#screenshots">Zrzuty ekranu</a>
+                </div>
+            </div>
+            <div class="hero-media" aria-label="Zrzut ekranu MihirakiPDFViewer">
+                <img class="phone-shot" src="assets/screenshots/iphone/02_spread_r2l_en.png" srcset="assets/screenshots/iphone/02_spread_r2l_en.png 2622w, assets/screenshots/ipad/02_spread_r2l_en.png 2752w" sizes="(min-width: 900px) 360px, 330px" alt="MihirakiPDFViewer wyświetlający plik PDF w widoku dwóch stron">
+            </div>
+        </section>
+
+        <section class="section" id="solution">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Koniec z mylącą kolejnością stron.</h2>
+                    <p>
+                        Standardowe przeglądarki PDF nie zawsze poprawnie wyświetlają publikacje
+                        czytane od prawej do lewej lub rozkładówki. MihirakiPDFViewer odczytuje
+                        ustawienia dokumentu i prezentuje strony w naturalnym układzie.
+                    </p>
+                </div>
+                <div class="problem-grid">
+                    <article class="panel">
+                        <h3>Problem</h3>
+                        <p>Pliki PDF czytane od prawej do lewej potrafią wyświetlać strony lub gesty przewijania w złej kolejności.</p>
+                    </article>
+                    <article class="panel">
+                        <h3>Rozwiązanie</h3>
+                        <p>Aplikacja rozpoznaje kierunek i układ stron, naturalnie zestawiając pary stron.</p>
+                    </article>
+                    <article class="panel">
+                        <h3>Czytelne szczegóły</h3>
+                        <p>Powiększanie, wyszukiwanie, wysoka jakość renderowania i ostrość ułatwiają czytanie drobnego tekstu.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Główne funkcje</h2>
+                    <p>Najważniejsze narzędzia do czytania PDF w przejrzystym interfejsie.</p>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature">
+                        <div class="feature-badge">1</div>
+                        <h3>Obsługa lewo→prawo i prawo→lewo</h3>
+                        <p>Dostosowuje kierunek przewijania stron między L2R i R2L na podstawie ustawień PDF i otwiera dokumenty R2L na pierwszej stronie.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="feature-badge">2</div>
+                        <h3>Widok jednej i dwóch stron</h3>
+                        <p>Wyświetla jedną stronę naraz w pionie, także na szerokich ekranach iPada. Wyłącz tę opcję, aby zachować widok dwóch stron w pionie.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="feature-badge">3</div>
+                        <h3>Wyszukiwanie i powiększanie</h3>
+                        <p>Wyszukuj tekst wewnątrz pliku PDF i powiększaj wybrany fragment gestem palców.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="feature-badge">4</div>
+                        <h3>Pliki PDF chronione hasłem</h3>
+                        <p>Otwieraj pliki PDF wymagające hasła użytkownika i kontynuuj czytanie po odblokowaniu.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="feature-badge">5</div>
+                        <h3>Spis treści</h3>
+                        <p>Otwórz spis treści PDF bezpośrednio z czytnika i przejdź od razu do wybranego rozdziału.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+<section class="section" id="diagnostics">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Lokalna diagnostyka i dzienniki aplikacji</h2>
+            <p>Na ekranie Diagnostyka w Ustawieniach uruchomisz kontrole aplikacji, pamięci i renderowania PDF lub sprawdzisz dzienniki diagnostyczne. Dzienniki nigdy nie zawierają danych osobowych, treści plików, nazw ani ścieżek plików, haseł ani wyszukiwanych fraz, a wpisy starsze niż 24 godziny są usuwane przy odczycie lub zapisie. Nic nie jest wysyłane automatycznie.</p>
+        </div>
+    </div>
+</section>
+        <section class="section" id="screenshots">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Zrzuty ekranu</h2>
+                </div>
+                <div class="screenshots">
+                    <figure class="screenshot-item">
+                        <img src="assets/screenshots/iphone/01_fullscreen_pdf_en.png" srcset="assets/screenshots/iphone/01_fullscreen_pdf_en.png 2622w, assets/screenshots/ipad/01_fullscreen_pdf_en.png 2752w" sizes="(min-width: 900px) 264px, 100vw" alt="Czytanie PDF na pełnym ekranie">
+                        <figcaption>Pełny ekran dla skupionego czytania</figcaption>
+                    </figure>
+                    <figure class="screenshot-item">
+                        <img src="assets/screenshots/iphone/03_search_en.png" srcset="assets/screenshots/iphone/03_search_en.png 2622w, assets/screenshots/ipad/03_search_en.png 2752w" sizes="(min-width: 900px) 264px, 100vw" alt="Wyszukiwanie tekstu w PDF">
+                        <figcaption>Wyszukiwanie tekstu w plikach PDF</figcaption>
+                    </figure>
+                    <figure class="screenshot-item">
+                        <img src="assets/screenshots/iphone/05_display_settings_en.png" srcset="assets/screenshots/iphone/05_display_settings_en.png 1206w, assets/screenshots/ipad/05_display_settings_en.png 820w" sizes="(min-width: 900px) 264px, 100vw" alt="Ekran ustawień wyświetlania">
+                        <figcaption>Ustawienia dwóch stron i okładki</figcaption>
+                    </figure>
+                    <figure class="screenshot-item">
+                        <img src="assets/screenshots/iphone/07_password_en.png" srcset="assets/screenshots/iphone/07_password_en.png 2622w, assets/screenshots/ipad/07_password_en.png 2752w" sizes="(min-width: 900px) 264px, 100vw" alt="Okno hasła dla chronionego PDF">
+                        <figcaption>Obsługa PDF chronionych hasłem</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="usecases">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Zastosowania</h2>
+                    <p>Dla każdego, kto chce wygodnie czytać pliki PDF w widoku jednej lub dwóch stron na iPhonie i iPadzie.</p>
+                </div>
+                <div class="usecase-grid">
+                    <article class="usecase">
+                        <h3>Czytanie mangi i książek</h3>
+                        <p>Przewijaj publikacje czytane od prawej do lewej w naturalny sposób.</p>
+                    </article>
+                    <article class="usecase">
+                        <h3>Przeglądanie komiksów i dokumentów</h3>
+                        <p>Oglądaj sąsiednie strony razem w widoku dwóch stron.</p>
+                    </article>
+                    <article class="usecase">
+                        <h3>Szybkie odnajdywanie treści</h3>
+                        <p>Użyj wyszukiwania i powiększania, aby szybko dotrzeć do potrzebnego fragmentu.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="samples">
+<div class="container"><div class="section-heading"><h2>Przykładowe PDF</h2></div><p><a class="button" href="https://tyamada.github.io/manga-prompt-kit/samples/en/">Przykładowe PDF</a></p></div>
+</section>
+
+        <section class="section" id="sample-license">
+            <div class="container">
+                <h2>Licencja przykładowych PDF</h2>
+                <p>THE TRY-IT CLUB EPISODE 1 THE BREAK-TIME MAP (English)<br>THE TRY-IT CLUB EPISODE 2 ROOM TO GROW (English)<br>THE TRY-IT CLUB EPISODE 3 (English)<br>© 2026 Komairo Hiyori</p>
+                <p>Części tego utworu objęte prawami autorskimi wydawcy są udostępniane na licencji Creative Commons Uznanie autorstwa 4.0 Międzynarodowe (CC BY 4.0).<br><a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></p>
+                <p>Przy ponownym wykorzystaniu podaj tytuł utworu, autora „Komairo Hiyori”, źródło oraz link do licencji i wskaż ewentualne zmiany.</p>
+                <p>Do tworzenia i tłumaczenia tekstu oraz grafik użyto generatywnej AI. Materiały podmiotów trzecich podlegają własnym licencjom.</p>
+            </div>
+        </section>
+
+        <section class="section" id="download">
+            <div class="container">
+                <div class="download">
+                    <div>
+                        <h2>Wypróbuj MihirakiPDFViewer</h2>
+                        <p>Aplikacja jest dostępna w App Store na iPhone’a i iPada.</p>
+                    </div>
+                    <a class="button" href="https://apps.apple.com/app/id6802023530" aria-label="Pobierz MihirakiPDFViewer w App Store">
+                        Pobierz w App Store
+                    </a>
+                </div>
+            </div>
+        </section>
+
+<section class="section" id="privacy-access">
+    <div class="container">
+        <h2>Polityka prywatności</h2>
+        <p>Link do Polityki prywatności jest dostępny u góry Ustawień oraz w Informacjach o aplikacji — bez otwierania pliku PDF, zakupu czy logowania.</p>
+        <p>Dostępne miejsce na dysku jest wyświetlane wyłącznie lokalnie i jest wykluczone z udostępnianych wyników diagnostycznych.</p>
+    </div>
+</section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <small>&copy; 2026 Takuma Yamada. All rights reserved.</small>
+            <div class="footer-links">
+                <a href="support_pl.html">Wsparcie</a>
+                <a href="privacy_pl.html">Polityka prywatności</a>
+                <a href="#sample-license">Licencja przykładowych PDF (CC BY 4.0)</a>
+                <a href="https://qiita.com/tyamada22/stocks/d4e7a344a6c04dc1115f">Lista artykułów Qiita</a>
+                <a href="README.md">README</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

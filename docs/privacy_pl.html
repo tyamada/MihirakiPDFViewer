@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Polityka prywatności aplikacji Mihiraki: Czytnik PDF 2 str. na iPhone’a i iPada.">
+    <title>MihirakiPDFViewer Polityka prywatności</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #172033;
+            --muted: #607085;
+            --line: #d7e0ea;
+            --accent: #1f61c4;
+            --accent-dark: #184b96;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.75;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .site-header {
+            position: static;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(18px);
+            background: rgba(244, 247, 251, 0.88);
+            border-bottom: 1px solid rgba(215, 224, 234, 0.8);
+        }
+
+        .nav,
+        .container,
+        .footer-inner {
+            width: min(1040px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 68px;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0;
+        }
+
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 72px 0 54px;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+            line-height: 1.12;
+            letter-spacing: 0;
+        }
+
+        .lead {
+            max-width: 760px;
+            margin: 20px 0 0;
+            color: var(--muted);
+            font-size: 1.08rem;
+        }
+
+        .section {
+            padding: 58px 0;
+            border-top: 1px solid rgba(215, 224, 234, 0.72);
+        }
+
+        .section:nth-child(even) {
+            background: var(--surface);
+        }
+
+        .section-heading {
+            margin-bottom: 24px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.6rem, 3vw, 2.35rem);
+            line-height: 1.25;
+            letter-spacing: 0;
+        }
+
+        .section-heading p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .summary-grid,
+        .policy-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .summary-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .policy-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .card,
+        .notice {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 22px;
+        }
+
+        .section:nth-child(even) .card,
+        .section:nth-child(even) .notice {
+            background: var(--surface-soft);
+        }
+
+        .card h3,
+        .notice h3 {
+            margin: 0 0 12px;
+            font-size: 1.16rem;
+            letter-spacing: 0;
+        }
+
+        .card p,
+        .notice p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .card ul,
+        .notice ul {
+            margin: 10px 0 0;
+            padding-left: 1.2em;
+            color: var(--muted);
+        }
+
+        .card li + li,
+        .notice li + li {
+            margin-top: 6px;
+        }
+
+        .language-switcher {
+            min-height: 36px;
+            padding: 0 34px 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            margin-top: 16px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .site-footer {
+            padding: 30px 0;
+            color: var(--muted);
+            border-top: 1px solid rgba(215, 224, 234, 0.9);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .site-header {
+                position: static;
+            }
+
+            .nav {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 14px 0;
+            }
+
+            .nav-links,
+            .footer-inner {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .summary-grid,
+            .policy-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero,
+            .section {
+                padding: 46px 0;
+            }
+        }
+
+        /* Keep text and controls reachable at narrow widths and larger text sizes. */
+        body { overflow-wrap: anywhere; }
+        .nav, .nav-links, .brand, .hero-actions { flex-wrap: wrap; }
+        .nav > *, .nav-links > *, .brand > *, .hero > *, .hero-inner > *,
+        .download > *, .footer-inner > *, .container > *,
+        .feature-grid > *, .problem-grid > *, .usecase-grid > *,
+        .summary-grid > *, .policy-grid > * { min-width: 0; }
+        .brand img { flex-shrink: 0; }
+        .language-switcher { max-width: 100%; min-width: 0; }
+        .button { max-width: 100%; white-space: normal; text-align: center; padding-top: 10px; padding-bottom: 10px; }
+        img { max-width: 100%; }
+        .release-preview { width: min(1040px, calc(100% - 32px)); margin: 24px auto; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+        .release-preview h2 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.4; }
+        .release-preview p { margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Główna nawigacja">
+            <a class="brand" href="index_pl.html">
+                <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="" width="38" height="38">
+                <span>MihirakiPDFViewer</span>
+            </a>
+            <div class="nav-links" aria-label="Linki strony">
+                <a href="#summary">Podsumowanie</a>
+                <a href="#policy">Przetwarzanie danych</a>
+                <a href="#contact">Kontakt</a>
+                <a href="support_pl.html">Wsparcie</a>
+                <select class="language-switcher" aria-label="Język" onchange="if (this.value) window.location.href = this.value;">
+                    <option value="privacy.html">English</option>
+                    <option value="privacy_fr.html">French</option>
+                    <option value="privacy_de.html">German</option>
+                    <option value="privacy_it.html">Italiano</option>
+                    <option value="privacy_pt.html">Portuguese</option>
+                    <option value="privacy_es.html">Spanish</option>
+                    <option value="privacy_ja.html">日本語</option>
+                    <option value="privacy_zh-Hans.html">简体中文</option>
+                    <option value="privacy_zh-Hant.html">繁體中文</option>
+                    <option value="privacy_ko.html">한국어</option>
+                    <option value="privacy_vi.html">Tiếng Việt</option>
+                    <option value="privacy_fil.html">Filipino</option>
+                    <option value="privacy_ne.html">नेपाली</option>
+                    <option value="privacy_id.html">Bahasa Indonesia</option>
+                    <option value="privacy_th.html">ไทย</option>
+                    <option value="privacy_nl.html">Nederlands</option>
+                    <option value="privacy_pl.html" selected>Polski</option>
+                    <option value="privacy_ar.html">العربية</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="release-preview" id="release-preview-notice" aria-labelledby="release-preview-heading">
+            <h2 id="release-preview-heading">Wersja 1.1.8 jest dostępna</h2>
+            <p>Wersja 1.1.8 jest dostępna w App Store w 57 krajach i regionach w Azji, Ameryce Północnej i Południowej, na Bliskim Wschodzie, w Afryce, Oceanii i Europie.</p>
+        </aside>
+
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Polityka prywatności</p>
+                <h1>Polityka prywatności</h1>
+                <p class="lead">
+                    MihirakiPDFViewer to aplikacja do wygodnego czytania plików PDF na Twoim urządzeniu.
+                    Ta strona wyjaśnia, jakie dane przetwarza aplikacja i w jaki sposób są wykorzystywane.
+                </p>
+            </div>
+        </section>
+
+        <section id="summary" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Podsumowanie</h2>
+                    <p>Podstawowe zasady ochrony prywatności w aplikacji.</p>
+                </div>
+                <div class="summary-grid">
+                    <article class="card">
+                        <h3>Treść PDF nie jest wysyłana</h3>
+                        <p>Wyświetlanie, wyszukiwanie i rozpoznawanie stron wybranych plików PDF odbywa się lokalnie na urządzeniu.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Brak reklam i SDK analitycznych</h3>
+                        <p>Aplikacja nie zawiera zewnętrznych bibliotek SDK do reklam ani śledzenia zachowań.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Zakupy obsługuje Apple</h3>
+                        <p>Zakupy w aplikacji są realizowane przez Apple StoreKit. Aplikacja nie otrzymuje danych płatniczych.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="policy" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Informacje przetwarzane przez aplikację</h2>
+                    <p>Zakres danych używanych przez poszczególne funkcje.</p>
+                </div>
+                <div class="policy-grid">
+                    <article class="card">
+                        <h3>Pliki PDF</h3>
+                        <p>Aplikacja otwiera pliki PDF wybrane w selektorze plików w celu wyświetlania i wyszukiwania.</p>
+                        <ul>
+                            <li>Pliki PDF nie są przesyłane na zewnętrzne serwery.</li>
+                            <li>Pliki z iCloud Drive są ładowane zgodnie z działaniem systemu Apple.</li>
+                            <li>Hasła do PDF są używane wyłącznie do odblokowania dokumentu.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Ustawienia aplikacji</h3>
+                        <p>Ustawienia wyświetlania, okładki, widoku dwóch stron i ikony aplikacji mogą być zapisywane lokalnie.</p>
+                        <ul>
+                            <li>Ustawienia służą do przywrócenia preferencji użytkownika.</li>
+                            <li>Ustawienia nie są wysyłane na serwer autora.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Wyszukiwane frazy</h3>
+                        <p>Tekst wpisywany w wyszukiwarce PDF jest używany wyłącznie lokalnie w otwartym dokumencie.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Zakupy w aplikacji</h3>
+                        <p>Status zakupu wsparcia służy do odblokowania ikon aplikacji.</p>
+                        <ul>
+                            <li>Płatnościami zarządza Apple.</li>
+                            <li>Autor nie otrzymuje numerów kart ani danych płatniczych.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Zgłoszenia do wsparcia</h3>
+                        <p>Gdy kontaktujesz się przez GitHub Issues lub e-mail, przesłane informacje są używane do odpowiedzi i analizy problemu.</p>
+                        <ul>
+                            <li>Nie wysyłaj plików PDF ani ich treści.</li>
+                            <li>Model urządzenia, wersja OS i kroki reprodukcji pomagają w rozwiązaniu problemu.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Udostępnianie podmiotom trzecim</h3>
+                        <p>Informacje, które sam udostępnisz lub wyślesz do wsparcia, trafiają do wybranego odbiorcy. Aplikacja nie wysyła automatycznie raportów diagnostycznych do autora.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Bezpieczeństwo</h2>
+                    <p>Pliki PDF i ustawienia są przetwarzane wyłącznie w zakresie niezbędnym do działania aplikacji.</p>
+                </div>
+                <article class="notice">
+                    <h3>Dane, którymi zarządzasz</h3>
+                    <p>Pliki PDF i hasła są zarządzane przez Twoje urządzenie lub iCloud Drive. Przy poufnych dokumentach włącz kod dostępu i biometrię.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Zmiany polityki</h2>
+                    <p>Polityka prywatności może być aktualizowana w razie potrzeby.</p>
+                </div>
+                <article class="notice">
+                    <h3>Informowanie o zmianach</h3>
+                    <p>Istotne zmiany będą ogłaszane na tej stronie lub w aplikacji.</p>
+                </article>
+            </div>
+        </section>
+
+<section class="section" id="diagnostics">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Lokalna diagnostyka i dzienniki aplikacji</h2>
+            <p>Wyniki diagnostyki są przechowywane w pamięci bieżącego ekranu. Udostępniane logi obejmują maksymalnie 2000 wpisów z ostatnich 24 godzin i nie zawierają danych osobowych ani treści dokumentów. Raporty nie są wysyłane automatycznie.</p>
+        </div>
+    </div>
+</section>
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Kontakt</h2>
+                    <p>W sprawach prywatności lub usunięcia danych skontaktuj się ze wsparciem.</p>
+                </div>
+                <article class="notice">
+                    <h3>Metoda kontaktu</h3>
+                    <p>W sprawach prywatnych napisz na <a href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a>. GitHub Issues jest publiczne — nie umieszczaj tam danych osobowych ani treści PDF.</p>
+                    <a class="button" href="support_pl.html#contact">Otwórz stronę wsparcia</a>
+                </article>
+            </div>
+        </section>
+
+<section class="section" id="privacy-access">
+    <div class="container">
+        <h2>Polityka prywatności</h2>
+        <p>Polityka prywatności jest dostępna u góry Ustawień oraz w Informacjach o aplikacji bez otwierania PDF i bez zakupu.</p>
+        <p data-policy-topic="local-retention">Przeglądanie i wyszukiwanie PDF działa lokalnie. Aby usunąć wszystkie lokalne dane aplikacji, usuń aplikację z urządzenia w ustawieniach systemu.</p>
+    </div>
+</section>
+<section class="section" id="sample-catalog-network"><div class="container"><p data-policy-topic="sample-catalog-network" style="overflow-wrap:anywhere">Po otwarciu listy przykładowych PDF aplikacja pobiera aktualny katalog JSON z raw.githubusercontent.com, a pliki PDF wyłącznie na żądanie z GitHub Releases. Usługi te mogą otrzymać adres IP i dane żądania.</p></div></section>
+    <section class="section" id="support-retention"><div class="container">
+<h2>Dane wsparcia i okres przechowywania</h2>
+<p>Dane przesłane do wsparcia wykorzystujemy wyłącznie do odpowiedzi, badania problemów i ulepszeń technicznych. Nie wymagamy podawania prawdziwego imienia i nazwiska.</p>
+<h3>Harmonogram usuwania</h3>
+<p>A. Oryginalne e-maile i obrazy do analizy: po zakończeniu sprawy rozpoczynamy usuwanie po ok. 60 dniach i potwierdzamy usunięcie w ciągu 90 dni. Prośby o wcześniejsze usunięcie realizujemy niezwłocznie.</p>
+<p>B. Zapisy spraw i odniesienia: usuwane w ciągu 90 dni od usunięcia danych źródłowych.</p>
+<p>C. Zanonimizowane notatki ulepszeń zawierają wyłącznie przyczyny i opisy poprawek bez danych pozwalających na identyfikację nadawcy.</p>
+<p>W sprawie pytań lub usunięcia danych napisz na <a href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a>.</p>
+</div></section>
+</main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>&copy; 2026 Takuma Yamada. All rights reserved.</span>
+            <div class="footer-links" aria-label="Linki w stopce">
+                <a href="index_pl.html">Start</a>
+                <a href="support_pl.html">Wsparcie</a>
+                <a href="privacy_pl.html">Polityka prywatności</a>
+                <a href="README.md">README</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

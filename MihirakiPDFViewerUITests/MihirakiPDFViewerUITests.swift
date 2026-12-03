@@ -1111,4 +1111,49 @@ final class MihirakiPDFViewerUITests: XCTestCase {
         app.terminate()
     }
 
+    @MainActor
+    func testWave6LocalizationScreens() throws {
+        XCUIDevice.shared.orientation = .portrait
+        let locales: [(code: String, appleLocale: String)] = [
+            ("nl", "nl_NL"),
+            ("pl", "pl_PL"),
+            ("ar", "ar_SA")
+        ]
+
+        func attach(_ name: String) {
+            let attachment = XCTAttachment(screenshot: app.screenshot())
+            attachment.name = name
+            attachment.lifetime = .keepAlways
+            add(attachment)
+        }
+
+        for item in locales {
+            app = XCUIApplication()
+            app.launchArguments = [
+                "-uiTestResetReadingSession",
+                "-uiTestResetRenderingPreferences",
+                "-AppleLanguages", "(\(item.code))",
+                "-AppleLocale", item.appleLocale
+            ]
+            app.launch()
+
+            XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 10), "emptyStateView missing for \(item.code)")
+            attach("\(item.code)_01_empty_state")
+
+            let settingsButton = app.buttons["settingsButton"]
+            XCTAssertTrue(settingsButton.waitForExistence(timeout: 5), "settingsButton missing for \(item.code)")
+            settingsButton.tap()
+            XCTAssertTrue(element("settingsScreen").waitForExistence(timeout: 5), "settingsScreen missing for \(item.code)")
+            attach("\(item.code)_02_settings")
+
+            let helpButton = app.buttons["helpButton"]
+            XCTAssertTrue(helpButton.waitForExistence(timeout: 5), "helpButton missing for \(item.code)")
+            helpButton.tap()
+            XCTAssertTrue(element("helpScreen").waitForExistence(timeout: 5), "helpScreen missing for \(item.code)")
+            attach("\(item.code)_03_help")
+
+            app.terminate()
+        }
+    }
+
 }
