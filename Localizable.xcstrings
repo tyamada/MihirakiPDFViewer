@@ -13300,7 +13300,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يسار → يمين"
+            "value": "من اليسار لليمين"
           }
         }
       }
@@ -13413,7 +13413,7 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يمين → يسار"
+            "value": "من اليمين لليسار"
           }
         }
       }
