@@ -11,10 +11,13 @@ struct ReleaseIdentityTests {
         "en": "Mihiraki: Two-Page PDF Reader",
         "es": "Mihiraki: Lector PDF de Doble Página",
         "fr": "Mihiraki : Lecteur PDF Double Page",
+        "id": "Mihiraki: Pembaca PDF 2 Hal.",
         "it": "Mihiraki: PDF Doppia Pagina",
         "ja": "見開きPDFビューア",
         "ko": "미히라키 PDF 뷰어",
+        "pt-BR": "Mihiraki: Leitor PDF Duplo",
         "th": "Mihiraki: อ่าน PDF สองหน้าคู่",
+        "vi": "Mihiraki: Đọc PDF Hai Trang",
         "zh-Hant": "MihirakiPDFViewer: 雙頁 PDF 閱讀器"
     ]
 

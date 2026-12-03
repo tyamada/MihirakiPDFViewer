@@ -36,8 +36,8 @@
         },
         "id": {
           "stringUnit": {
-            "state": "machine_translated",
-            "value": "MihirakiPDFViewer"
+            "state": "translated",
+            "value": "Mihiraki: Pembaca PDF 2 Hal."
           }
         },
         "it": {
@@ -66,14 +66,14 @@
         },
         "pt-BR": {
           "stringUnit": {
-            "state": "machine_translated",
-            "value": "MihirakiPDFViewer"
+            "state": "translated",
+            "value": "Mihiraki: Leitor PDF Duplo"
           }
         },
         "vi": {
           "stringUnit": {
-            "state": "machine_translated",
-            "value": "MihirakiPDFViewer"
+            "state": "translated",
+            "value": "Mihiraki: Đọc PDF Hai Trang"
           }
         },
         "zh-Hans": {

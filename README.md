@@ -1,4 +1,4 @@
-> **Status (2026-12-03 JST):** **1.1.7 (23)** is approved and available on the App Store in **48 countries and regions** across Asia, North America, Oceania, and Europe (including all 27 EU member states, Switzerland, Norway, the UK, Canada, the US, Mexico, Australia, New Zealand, Japan, South Korea, Taiwan, Hong Kong, Macau, Singapore, Malaysia, Thailand, India, the Philippines, Indonesia, Vietnam, and Nepal; EU DSA compliance **Active**). This release adds full Thai (`th`) localization (15 supported languages) and a Koyomi badge wrapping safeguard. [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [48-region announcement on X](https://x.com/tyamada22/status/2128202787842568665).
+> **Status (2026-12-03 JST):** **1.1.7 (23)** is available on the App Store in **53 countries and regions** across Asia, North America, Latin America (Mexico, Brazil, Chile, Colombia, Peru, Argentina), Oceania, and Europe (including all 27 EU member states, Switzerland, Norway, and the UK; EU DSA compliance **Active**). **1.1.8 (24)** (localized home-screen display names and App Store metadata for `es-MX`, `es-ES`, `pt-BR`, `id`, and `vi`) is being submitted to App Review. [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [48-region announcement on X](https://x.com/tyamada22/status/2128202787842568665) · [1.1.7 announcement on X](https://x.com/tyamada22/status/2128319325702652203).
 
 # MihirakiPDFViewer
 
@@ -240,6 +240,10 @@ Generative AI was used to create and translate the text and images in this work.
 
 ## Version History
 
+- **1.1.8 build 24 — App Review preparation, 2026/12/03 JST**: Aligned localized
+  home-screen display names (`pt-BR`, `id`, `vi`) and added App Store metadata for 5
+  locales (`es-MX`, `es-ES`, `pt-BR`, `id`, `vi`); expanded App Store distribution to
+  53 countries and regions (+Brazil, Chile, Colombia, Peru, Argentina).
 - **1.1.7 build 23 — released in 48 countries and regions, 2026/12/03 JST**: Added full Thai (`th`) localization
   (`Localizable.xcstrings`, `InfoPlist.xcstrings`, 15 supported languages), Thai web
   documentation (`docs/*_th.html`), Koyomi badge title wrapping safeguard, and verified
