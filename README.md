@@ -1,4 +1,4 @@
-> **Status (2026-12-03 JST):** **1.1.6 (22)** is approved and available on the App Store in **48 countries and regions** across Asia, North America, Oceania, and Europe (including all 27 EU member states, Switzerland, Norway, the UK, Canada, the US, Mexico, Australia, New Zealand, Japan, South Korea, Taiwan, Hong Kong, Macau, Singapore, Malaysia, Thailand, India, the Philippines, Indonesia, Vietnam, and Nepal; EU DSA compliance **Active**). **1.1.7 (23)** (full Thai `th` localization — 15 languages — and Koyomi badge wrapping safeguard) has been submitted to App Review. [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md).
+> **Status (2026-12-03 JST):** **1.1.7 (23)** is approved and available on the App Store in **48 countries and regions** across Asia, North America, Oceania, and Europe (including all 27 EU member states, Switzerland, Norway, the UK, Canada, the US, Mexico, Australia, New Zealand, Japan, South Korea, Taiwan, Hong Kong, Macau, Singapore, Malaysia, Thailand, India, the Philippines, Indonesia, Vietnam, and Nepal; EU DSA compliance **Active**). This release adds full Thai (`th`) localization (15 supported languages) and a Koyomi badge wrapping safeguard. [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [48-region announcement on X](https://x.com/tyamada22/status/2128202787842568665).
 
 # MihirakiPDFViewer
 
@@ -240,7 +240,7 @@ Generative AI was used to create and translate the text and images in this work.
 
 ## Version History
 
-- **1.1.7 build 23 — submitted to App Review, 2026/12/03 JST**: Added full Thai (`th`) localization
+- **1.1.7 build 23 — released in 48 countries and regions, 2026/12/03 JST**: Added full Thai (`th`) localization
   (`Localizable.xcstrings`, `InfoPlist.xcstrings`, 15 supported languages), Thai web
   documentation (`docs/*_th.html`), Koyomi badge title wrapping safeguard, and verified
   Thai primary screens on iPhone SE (3rd generation) simulator.
