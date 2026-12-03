@@ -4,7 +4,7 @@ import UIKit
 @testable import MihirakiPDFViewer
 
 struct ReleaseIdentityTests {
-    private let locales = ["de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ne", "pt-BR", "th", "vi", "zh-Hans", "zh-Hant"]
+    private let locales = ["de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ne", "nl", "pt-BR", "th", "vi", "zh-Hans", "zh-Hant"]
     // Adopted Android naming policy; expectations are independent of the catalogs.
     private let displayNames = [
         "de": "Mihiraki: Doppelseitiger PDF-Reader",
@@ -15,6 +15,7 @@ struct ReleaseIdentityTests {
         "it": "Mihiraki: PDF Doppia Pagina",
         "ja": "見開きPDFビューア",
         "ko": "미히라키 PDF 뷰어",
+        "nl": "Mihiraki: Dubbele PDF-lezer",
         "pt-BR": "Mihiraki: Leitor PDF Duplo",
         "th": "Mihiraki: อ่าน PDF สองหน้าคู่",
         "vi": "Mihiraki: Đọc PDF Hai Trang",
@@ -44,7 +45,8 @@ struct ReleaseIdentityTests {
 
     @Test
     func languagePreferencesSelectFirstSupportedLanguage() {
-        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["nl", "ja", "en"]).first == "ja")
+        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["nl", "ja", "en"]).first == "nl")
+        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["pl", "ja", "en"]).first == "ja")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["it", "ja", "en"]).first == "it")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["de", "ja", "en"]).first == "de")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["en-US"]).first == "en")

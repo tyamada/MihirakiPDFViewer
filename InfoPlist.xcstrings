@@ -93,6 +93,12 @@
             "state": "translated",
             "value": "Mihiraki: อ่าน PDF สองหน้าคู่"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Dubbele PDF-lezer"
+          }
         }
       }
     },
@@ -188,6 +194,12 @@
             "state": "translated",
             "value": "MihirakiPDF"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
         }
       }
     },
@@ -247,6 +259,12 @@
           "stringUnit": {
             "state": "translated",
             "value": ""
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
           }
         }
       }

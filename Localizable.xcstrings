@@ -2,7 +2,15 @@
   "sourceLanguage": "en",
   "strings": {
     "": {
-      "shouldTranslate": false
+      "shouldTranslate": false,
+      "localizations": {
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        }
+      }
     },
     "%@: %@": {
       "localizations": {
@@ -49,6 +57,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@: %2$@"
@@ -136,6 +150,12 @@
             "state": "translated",
             "value": "%1$@: %2$lld"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
         }
       }
     },
@@ -184,6 +204,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld / %2$lld"
@@ -264,6 +290,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ต้องใช้บัญชี GitHub ข้อมูลที่คุณส่งอาจแสดงต่อสาธารณะ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een GitHub-account is vereist. De informatie die u indient kan openbaar zichtbaar zijn."
           }
         }
       }
@@ -359,6 +391,12 @@
             "state": "translated",
             "value": "รับภาพหน้าจอเฉพาะทางอีเมลส่วนตัวที่ tyamada.support@gmail.com เมื่อข้อความอย่างเดียวไม่สามารถอธิบายปัญหาได้และจำเป็นต้องใช้ภาพ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schermafbeeldingen worden alleen geaccepteerd via privé-e-mail naar tyamada.support@gmail.com wanneer tekst alleen het probleem niet kan reproduceren en een afbeelding nodig is."
+          }
         }
       }
     },
@@ -434,6 +472,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "สรุปปัญหาโดยย่อ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een korte samenvatting van het probleem"
           }
         }
       }
@@ -511,6 +555,12 @@
             "state": "translated",
             "value": "การทดสอบทั้งหมดผ่านแล้ว"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle tests zijn geslaagd."
+          }
         }
       }
     },
@@ -586,6 +636,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "แอป"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App"
           }
         }
       }
@@ -663,6 +719,12 @@
             "state": "translated",
             "value": "ข้อมูลแอป"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-informatie"
+          }
         }
       }
     },
@@ -738,6 +800,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "บันทึกแอป"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-logboeken"
           }
         }
       }
@@ -815,6 +883,12 @@
             "state": "translated",
             "value": "ข้อมูลแอป"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-informatie"
+          }
         }
       }
     },
@@ -891,6 +965,12 @@
             "state": "translated",
             "value": "เวอร์ชันแอป"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-versie"
+          }
         }
       }
     },
@@ -966,6 +1046,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เวอร์ชันแอป: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-versie: %@"
           }
         }
       }
@@ -1049,6 +1135,12 @@
             "state": "translated",
             "value": "เวอร์ชันแอป: %1$@ (%2$@)"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-versie: %1$@ (%2$@)"
+          }
         }
       }
     },
@@ -1124,6 +1216,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "หน่วยความจำที่ใช้งานได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beschikbaar geheugen"
           }
         }
       }
@@ -1201,6 +1299,12 @@
             "state": "translated",
             "value": "หน่วยความจำที่ใช้งานได้: %@"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beschikbaar geheugen: %@"
+          }
         }
       }
     },
@@ -1277,6 +1381,12 @@
             "state": "translated",
             "value": "พื้นที่จัดเก็บที่ว่าง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beschikbare opslag"
+          }
         }
       }
     },
@@ -1352,6 +1462,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่สามารถอ่านพื้นที่จัดเก็บที่ว่างได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beschikbare opslag kon niet worden gelezen."
           }
         }
       }
@@ -1441,6 +1557,12 @@
             "state": "translated",
             "value": "พื้นที่จัดเก็บที่ว่างจะแสดงบนอุปกรณ์นี้เท่านั้น และจะไม่รวมอยู่ในผลการวินิจฉัยที่แชร์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beschikbare opslag wordt alleen op dit apparaat weergegeven en wordt uitgesloten van gedeelde diagnoseresultaten."
+          }
         }
       }
     },
@@ -1516,6 +1638,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ก่อนรายงานปัญหา"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vóór het melden"
           }
         }
       }
@@ -1593,6 +1721,12 @@
             "state": "translated",
             "value": "ผู้สนับสนุน Bronze"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronze Supporter"
+          }
         }
       }
     },
@@ -1669,6 +1803,12 @@
             "state": "translated",
             "value": "บิลด์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build"
+          }
         }
       }
     },
@@ -1744,6 +1884,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "พื้นที่แคช"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache-opslag"
           }
         }
       }
@@ -1839,6 +1985,12 @@
             "state": "translated",
             "value": "ก่อนส่งภาพทางอีเมล โปรดปิดบังเนื้อหา PDF ชื่อไฟล์ ชื่อบุคคล การแจ้งเตือน และข้อมูลอื่นที่ไม่จำเป็นต่อการตรวจสอบ หากแนบผลวินิจฉัยหรือบันทึก โปรดตรวจสอบเนื้อหาและผู้รับก่อนส่ง แอปจะไม่ส่งข้อมูลใด ๆ โดยอัตโนมัติ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verberg vóór het e-mailen van een afbeelding PDF-inhoud, bestandsnamen, namen, meldingen en andere gegevens die niet nodig zijn voor het onderzoek. Als u diagnostiek of logboeken bijvoegt, controleer dan de inhoud en de ontvanger voordat u verzendt. Er wordt niets automatisch verzonden."
+          }
         }
       }
     },
@@ -1914,6 +2066,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "การอ่านอย่างสบายตา"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comfortabel lezen"
           }
         }
       }
@@ -1991,6 +2149,12 @@
             "state": "translated",
             "value": "ลิขสิทธิ์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auteursrecht"
+          }
         }
       }
     },
@@ -2067,6 +2231,12 @@
             "state": "translated",
             "value": "ผลการทดสอบอุปกรณ์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultaten apparaattest"
+          }
         }
       }
     },
@@ -2137,6 +2307,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "การทดสอบอุปกรณ์"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparaattests"
           }
         }
       }
@@ -2214,6 +2390,12 @@
             "state": "translated",
             "value": "การทดสอบอุปกรณ์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparaattests"
+          }
         }
       }
     },
@@ -2285,6 +2467,12 @@
             "state": "translated",
             "value": "ชื่ออุปกรณ์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparaatnaam"
+          }
         }
       }
     },
@@ -2355,6 +2543,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "อุปกรณ์: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparaat: %@"
           }
         }
       }
@@ -2432,6 +2626,12 @@
             "state": "translated",
             "value": "เครื่องมือวินิจฉัย"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostische hulpmiddelen"
+          }
         }
       }
     },
@@ -2507,6 +2707,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ข้อมูลการวินิจฉัย"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostische informatie"
           }
         }
       }
@@ -2584,6 +2790,12 @@
             "state": "translated",
             "value": "ผลการวินิจฉัยและบันทึกจะอยู่บนอุปกรณ์นี้เท่านั้น เว้นแต่คุณจะเลือกแชร์ด้วยตนเอง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnoseresultaten en logboeken blijven op dit apparaat, tenzij u ze uitdrukkelijk deelt."
+          }
         }
       }
     },
@@ -2659,6 +2871,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "การวินิจฉัย"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostiek"
           }
         }
       }
@@ -2754,6 +2972,12 @@
             "state": "translated",
             "value": "ทิศทาง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Richting"
+          }
         }
       }
     },
@@ -2848,6 +3072,12 @@
             "state": "translated",
             "value": "ห้ามโพสต์ข้อมูลส่วนตัว ไฟล์ PDF หรือเนื้อหาภายใน ชื่อไฟล์ หรือภาพหน้าจอลงใน GitHub Issues สาธารณะ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plaats geen persoonlijke gegevens, PDF-bestanden of de inhoud ervan, bestandsnamen of schermafbeeldingen in openbare GitHub Issues."
+          }
         }
       }
     },
@@ -2930,6 +3160,12 @@
             "state": "translated",
             "value": "เสร็จสิ้น"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gereed"
+          }
         }
       }
     },
@@ -3005,6 +3241,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ระยะเวลา: %lld มิลลิวินาที"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duur: %lld ms"
           }
         }
       }
@@ -3082,6 +3324,12 @@
             "state": "translated",
             "value": "ล้มเหลว"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mislukt"
+          }
         }
       }
     },
@@ -3157,6 +3405,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เริ่มต้นใช้งาน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aan de slag"
           }
         }
       }
@@ -3234,6 +3488,12 @@
             "state": "translated",
             "value": "ผู้สนับสนุน Gold"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold Supporter"
+          }
         }
       }
     },
@@ -3310,6 +3570,12 @@
             "state": "translated",
             "value": "ความช่วยเหลือ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help"
+          }
         }
       }
     },
@@ -3385,6 +3651,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ความถี่ในการเกิดปัญหา"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoe vaak het probleem optreedt"
           }
         }
       }
@@ -3480,6 +3752,12 @@
             "state": "translated",
             "value": "เริ่มด้วยการอธิบายเป็นข้อความ: สรุปปัญหา ขั้นตอนในการทำให้เกิดซ้ำ และอธิบายผลที่คาดหวังกับสิ่งที่เกิดขึ้นจริง ไม่จำเป็นต้องระบุชื่อจริง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Begin met een schriftelijke beschrijving: vat het probleem samen, geef de stappen om het te reproduceren en leg uit wat u verwachtte en wat er daadwerkelijk gebeurde. Uw echte naam is niet vereist."
+          }
         }
       }
     },
@@ -3556,6 +3834,12 @@
             "state": "translated",
             "value": "ข้อมูลที่ควรระบุในรายงาน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opnemen in uw melding"
+          }
         }
       }
     },
@@ -3626,6 +3910,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ผู้สนับสนุน Koyomi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi Supporter"
           }
         }
       }
@@ -3703,6 +3993,12 @@
             "state": "translated",
             "value": "24 ชั่วโมงที่ผ่านมา"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laatste 24 uur"
+          }
         }
       }
     },
@@ -3778,6 +4074,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ใบอนุญาต"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licentie"
           }
         }
       }
@@ -3855,6 +4157,12 @@
             "state": "translated",
             "value": "กำลังโหลดบันทึก…"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logboeken laden…"
+          }
         }
       }
     },
@@ -3925,6 +4233,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ที่เก็บข้อมูลในเครื่อง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokale opslag"
           }
         }
       }
@@ -4020,6 +4334,12 @@
             "state": "translated",
             "value": "เลือกผู้รับและตัดสินใจว่าจะส่งหรือไม่ ตรวจสอบข้อความและภาพที่แนบ ข้อความสนับสนุนอาจเชื่อมโยงกับเคสของคุณ การแชร์ไม่ได้ทำให้เป็นแบบไม่ระบุตัวตน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kies de ontvanger en of u wilt verzenden. Controleer de tekst en eventueel toegevoegde afbeeldingen. Supportberichten kunnen aan uw melding worden gekoppeld; delen maakt ze niet anoniem."
+          }
         }
       }
     },
@@ -4114,6 +4434,12 @@
             "state": "translated",
             "value": "ข้อมูลที่สร้างขึ้น: เวอร์ชันแอปและระบบปฏิบัติการ ประเภทเหตุการณ์ เวลา จำนวน และระยะเวลาการประมวลผล"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gegenereerde velden: app- en OS-versies, gebeurtenistypen, tijdstempels, aantallen en verwerkingsduur."
+          }
         }
       }
     },
@@ -4189,6 +4515,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "บันทึกที่เก่ากว่า 24 ชั่วโมงจะถูกลบโดยอัตโนมัติ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logboeken ouder dan 24 uur worden automatisch verwijderd."
           }
         }
       }
@@ -4266,6 +4598,12 @@
             "state": "translated",
             "value": "ผลที่ตรงกัน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultaten"
+          }
         }
       }
     },
@@ -4342,6 +4680,12 @@
             "state": "translated",
             "value": "บันทึกแอป MihirakiPDFViewer"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDFViewer app-logboeken"
+          }
         }
       }
     },
@@ -4412,6 +4756,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "รุ่น"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
           }
         }
       }
@@ -4501,6 +4851,12 @@
             "state": "translated",
             "value": "รหัสรุ่น"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model-ID"
+          }
         }
       }
     },
@@ -4588,6 +4944,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "รหัสรุ่น: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model-ID: %@"
           }
         }
       }
@@ -4677,6 +5039,12 @@
             "state": "translated",
             "value": "ชื่อรุ่น"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelnaam"
+          }
         }
       }
     },
@@ -4765,6 +5133,12 @@
             "state": "translated",
             "value": "ชื่อรุ่น: %@"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelnaam: %@"
+          }
         }
       }
     },
@@ -4835,6 +5209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "รุ่น: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model: %@"
           }
         }
       }
@@ -4912,6 +5292,12 @@
             "state": "translated",
             "value": "ชื่อ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naam"
+          }
         }
       }
     },
@@ -4987,6 +5373,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ยังไม่มีเหรียญตรา"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nog geen badges"
           }
         }
       }
@@ -5070,6 +5462,12 @@
             "state": "translated",
             "value": "ไม่มีสารบัญ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen inhoudsopgave"
+          }
         }
       }
     },
@@ -5145,6 +5543,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่มีบันทึก"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen logboeken"
           }
         }
       }
@@ -5240,6 +5644,12 @@
             "state": "translated",
             "value": "ข้อมูลที่สร้างขึ้น: เวอร์ชันแอปและระบบปฏิบัติการ ประเภทเหตุการณ์ เวลา จำนวน และระยะเวลาการประมวลผล"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gegenereerde velden: app- en OS-versies, gebeurtenistypen, tijdstempels, aantallen en verwerkingsduur."
+          }
         }
       }
     },
@@ -5315,6 +5725,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่พร้อมใช้งาน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niet beschikbaar"
           }
         }
       }
@@ -5392,6 +5808,12 @@
             "state": "translated",
             "value": "เวอร์ชัน OS"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS-versie"
+          }
         }
       }
     },
@@ -5467,6 +5889,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เวอร์ชัน OS: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS-versie: %@"
           }
         }
       }
@@ -5549,6 +5977,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เวอร์ชัน OS: %1$@ %2$@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS-versie: %1$@ %2$@"
           }
         }
       }
@@ -5644,6 +6078,12 @@
             "state": "translated",
             "value": "รายงานข้อผิดพลาดสาธารณะ (GitHub Issues)"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Openbare bugmelding (GitHub Issues)"
+          }
         }
       }
     },
@@ -5719,6 +6159,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ใบอนุญาตโอเพนซอร์ส"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opensourcelicentie"
           }
         }
       }
@@ -5796,6 +6242,12 @@
             "state": "translated",
             "value": "การแสดงผล PDF"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-weergave"
+          }
         }
       }
     },
@@ -5871,6 +6323,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "หน้า"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagina"
           }
         }
       }
@@ -5948,6 +6406,12 @@
             "state": "translated",
             "value": "จำนวนหน้า"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagina’s"
+          }
         }
       }
     },
@@ -6024,6 +6488,12 @@
             "state": "translated",
             "value": "ผ่าน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geslaagd"
+          }
         }
       }
     },
@@ -6099,6 +6569,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ความเป็นส่วนตัว"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
           }
         }
       }
@@ -6187,6 +6663,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "นโยบายความเป็นส่วนตัว"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacybeleid"
           }
         }
       }
@@ -6282,6 +6764,12 @@
             "state": "translated",
             "value": "ติดต่อสอบถามแบบส่วนตัว (อีเมล)"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privévragen (e-mail)"
+          }
         }
       }
     },
@@ -6358,6 +6846,12 @@
             "state": "translated",
             "value": "ปกป้องความเป็นส่วนตัวของคุณ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bescherm uw privacy"
+          }
         }
       }
     },
@@ -6433,6 +6927,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "รีเฟรช"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vernieuwen"
           }
         }
       }
@@ -6528,6 +7028,12 @@
             "state": "translated",
             "value": "รายงานปัญหา"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probleem melden"
+          }
         }
       }
     },
@@ -6603,6 +7109,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ผลลัพธ์: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultaat: %@"
           }
         }
       }
@@ -6680,6 +7192,12 @@
             "state": "translated",
             "value": "ผลลัพธ์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultaten"
+          }
         }
       }
     },
@@ -6756,6 +7274,12 @@
             "state": "translated",
             "value": "ระยะเวลาจัดเก็บ: 24 ชั่วโมง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bewaartermijn: 24 uur"
+          }
         }
       }
     },
@@ -6826,6 +7350,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เรียกใช้การตรวจสอบในเครื่อง ดูบันทึกที่ปลอดภัยต่อความเป็นส่วนตัว และเตรียมข้อมูลสำหรับรายงานปัญหาได้จากหน้าจอการวินิจฉัย"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voer controles op het apparaat uit, bekijk privacyvriendelijke logboeken en bereid gegevens voor een probleemmelding voor via het scherm Diagnostiek."
           }
         }
       }
@@ -6903,6 +7433,12 @@
             "state": "translated",
             "value": "ทดสอบอีกครั้ง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tests opnieuw uitvoeren"
+          }
         }
       }
     },
@@ -6978,6 +7514,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ทดสอบบนอุปกรณ์นี้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tests op dit apparaat uitvoeren"
           }
         }
       }
@@ -7055,6 +7597,12 @@
             "state": "translated",
             "value": "กำลังทดสอบ…"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tests worden uitgevoerd…"
+          }
         }
       }
     },
@@ -7130,6 +7678,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "คู่มือการตั้งค่า"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingengids"
           }
         }
       }
@@ -7207,6 +7761,12 @@
             "state": "translated",
             "value": "แชร์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delen"
+          }
         }
       }
     },
@@ -7282,6 +7842,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ผู้สนับสนุน Silver"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silver Supporter"
           }
         }
       }
@@ -7359,6 +7925,12 @@
             "state": "translated",
             "value": "การทดสอบบางรายการล้มเหลว"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sommige tests zijn mislukt."
+          }
         }
       }
     },
@@ -7434,6 +8006,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ขั้นตอนในการทำให้เกิดปัญหาซ้ำ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stappen om het probleem te reproduceren"
           }
         }
       }
@@ -7511,6 +8089,12 @@
             "state": "translated",
             "value": "สนับสนุนนักพัฒนา"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steun de ontwikkelaar"
+          }
         }
       }
     },
@@ -7587,6 +8171,12 @@
             "state": "translated",
             "value": "สนับสนุนนักพัฒนาเพื่อปลดล็อกเหรียญผู้สนับสนุน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steun de ontwikkelaar om een supporterbadge te ontgrendelen."
+          }
         }
       }
     },
@@ -7662,6 +8252,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เหรียญผู้สนับสนุน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supporterbadges"
           }
         }
       }
@@ -7745,6 +8341,12 @@
             "state": "translated",
             "value": "สารบัญ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inhoudsopgave"
+          }
         }
       }
     },
@@ -7820,6 +8422,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "วันที่ทดสอบ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testdatum"
           }
         }
       }
@@ -7897,6 +8505,12 @@
             "state": "translated",
             "value": "วันที่ทดสอบ: %@"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testdatum: %@"
+          }
         }
       }
     },
@@ -7972,6 +8586,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ข้อมูลการทดสอบ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testinformatie"
           }
         }
       }
@@ -8067,6 +8687,12 @@
             "state": "translated",
             "value": "ผลลัพธ์ที่แชร์ประกอบด้วยเวอร์ชันแอปและ OS รุ่นอุปกรณ์ หน่วยความจำ วันที่ทดสอบ และผลการตรวจ โปรดเลือกผู้รับและตัดสินใจว่าจะส่งหรือไม่ พร้อมตรวจข้อความหรือภาพที่แนบ ข้อความสนับสนุนอาจเชื่อมโยงกับเคสของคุณ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gedeelde resultaten bevatten app- en OS-versies, apparaatmodel, geheugen, testdatum en controleresultaten. Kies de ontvanger en of u wilt verzenden. Controleer toegevoegde tekst of afbeeldingen; supportberichten kunnen aan uw melding worden gekoppeld."
+          }
         }
       }
     },
@@ -8143,6 +8769,12 @@
             "state": "translated",
             "value": "ไม่สามารถอ่านเวอร์ชันแอปได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De app-versie kon niet worden gelezen."
+          }
         }
       }
     },
@@ -8218,6 +8850,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่สามารถอ่านไฟล์ PDF ที่สร้างขึ้นได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De gegenereerde PDF kon niet worden gelezen."
           }
         }
       }
@@ -8306,6 +8944,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "สามารถเปิดดูนโยบายความเป็นส่วนตัวได้จากการตั้งค่าและข้อมูลแอปโดยไม่ต้องเปิดไฟล์ PDF หรือทำการซื้อ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het privacybeleid is beschikbaar via Instellingen en App-informatie zonder een PDF te openen of een aankoop te doen."
           }
         }
       }
@@ -8401,6 +9045,12 @@
             "state": "translated",
             "value": "ไม่สามารถตรวจสอบพื้นที่แคชได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache-opslag kon niet worden gecontroleerd."
+          }
         }
       }
     },
@@ -8476,6 +9126,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่มีบันทึกในช่วง 24 ชั่วโมงที่ผ่านมา"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Er zijn geen logboeken van de laatste 24 uur."
           }
         }
       }
@@ -8559,6 +9215,12 @@
             "state": "translated",
             "value": "PDF นี้ไม่มีข้อมูลสารบัญ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deze PDF bevat geen inhoudsopgave."
+          }
         }
       }
     },
@@ -8635,6 +9297,12 @@
             "state": "translated",
             "value": "หน่วยความจำทั้งหมด"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totaal geheugen"
+          }
         }
       }
     },
@@ -8710,6 +9378,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "หน่วยความจำทั้งหมด: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totaal geheugen: %@"
           }
         }
       }
@@ -8805,6 +9479,12 @@
             "state": "translated",
             "value": "โหมดมาตรฐาน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standaardmodus"
+          }
         }
       }
     },
@@ -8899,6 +9579,12 @@
             "state": "translated",
             "value": "โหมดความเข้ากันได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compatibiliteitsmodus"
+          }
         }
       }
     },
@@ -8968,6 +9654,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่มีชื่อ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naamloos"
           }
         }
       }
@@ -9045,6 +9737,12 @@
             "state": "translated",
             "value": "เวอร์ชัน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versie"
+          }
         }
       }
     },
@@ -9120,6 +9818,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ดูบันทึกแอป"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-logboeken bekijken"
           }
         }
       }
@@ -9197,6 +9901,12 @@
             "state": "translated",
             "value": "สิ่งที่คุณคาดหวังและสิ่งที่เกิดขึ้นจริง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wat u verwachtte en wat er daadwerkelijk gebeurde"
+          }
         }
       }
     },
@@ -9272,6 +9982,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เวอร์ชันแอป เวอร์ชัน OS อุปกรณ์ และการตั้งค่าการแสดงผลที่เกี่ยวข้อง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uw app-versie, OS-versie, apparaat en relevante weergave-instellingen"
           }
         }
       }
@@ -9367,6 +10083,12 @@
             "state": "translated",
             "value": "สภาพแวดล้อมนี้ไม่รองรับการเปลี่ยนไอคอนแอป"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternatieve app-iconen worden in deze omgeving niet ondersteund."
+          }
         }
       }
     },
@@ -9460,6 +10182,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่สามารถเปลี่ยนไอคอนแอปได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het app-icoon kon niet worden gewijzigd."
           }
         }
       }
@@ -9556,6 +10284,12 @@
             "state": "translated",
             "value": "ข้อมูลแอป"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-info"
+          }
         }
       }
     },
@@ -9638,6 +10372,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "บันทึกแอป"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-logboeken"
           }
         }
       }
@@ -9734,6 +10474,12 @@
             "state": "translated",
             "value": "Mihiraki: อ่าน PDF สองหน้าคู่"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Dubbele PDF-lezer"
+          }
         }
       }
     },
@@ -9828,6 +10574,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ชื่อแอป"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-naam"
           }
         }
       }
@@ -9925,6 +10677,12 @@
             "state": "translated",
             "value": "ดูรายละเอียดเหรียญตรา"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Badgedetails bekijken"
+          }
         }
       }
     },
@@ -10019,6 +10777,12 @@
             "state": "translated",
             "value": "ยกเลิก"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuleren"
+          }
         }
       }
     },
@@ -10112,6 +10876,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เปลี่ยนไอคอน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icoon wijzigen"
           }
         }
       }
@@ -10208,6 +10978,12 @@
             "state": "translated",
             "value": "ปิด"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sluiten"
+          }
         }
       }
     },
@@ -10299,6 +11075,12 @@
           }
         },
         "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"
@@ -10398,6 +11180,12 @@
             "state": "translated",
             "value": "ลิขสิทธิ์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auteursrecht"
+          }
         }
       }
     },
@@ -10491,6 +11279,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "การตั้งค่าหน้าปก"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instelling omslagpagina"
           }
         }
       }
@@ -10586,6 +11380,12 @@
             "state": "translated",
             "value": "การสนับสนุนของคุณช่วยให้แอปได้รับการอัปเดตอย่างต่อเนื่อง คุณสามารถใช้งานฟีเจอร์ทั้งหมดได้โดยไม่ต้องซื้อ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uw steun helpt de app bij te werken. U kunt alle functies gebruiken zonder een aankoop te doen."
+          }
         }
       }
     },
@@ -10680,6 +11480,12 @@
             "state": "translated",
             "value": "สนับสนุนนักพัฒนา"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steun de ontwikkelaar"
+          }
         }
       }
     },
@@ -10756,6 +11562,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "การทดสอบอุปกรณ์"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparaattests"
           }
         }
       }
@@ -10852,6 +11664,12 @@
             "state": "translated",
             "value": "ซ้าย → ขวา (L2R)"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Links → rechts"
+          }
         }
       }
     },
@@ -10946,6 +11764,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ขวา → ซ้าย (R2L)"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechts → links"
           }
         }
       }
@@ -11042,6 +11866,12 @@
             "state": "translated",
             "value": "การตั้งค่าการแสดงผล"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weergave-instellingen"
+          }
         }
       }
     },
@@ -11137,6 +11967,12 @@
             "state": "translated",
             "value": "ข้อมูลเอกสาร"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documentinfo"
+          }
         }
       }
     },
@@ -11219,6 +12055,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ป้อนรหัสโปรโมชัน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Promotiecode invoeren"
           }
         }
       }
@@ -11315,6 +12157,12 @@
             "state": "translated",
             "value": "ข้อผิดพลาด"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fout"
+          }
         }
       }
     },
@@ -11410,6 +12258,12 @@
             "state": "translated",
             "value": "เกิดข้อผิดพลาด"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Er is een fout opgetreden."
+          }
         }
       }
     },
@@ -11504,6 +12358,12 @@
             "state": "translated",
             "value": "ข้อผิดพลาด"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fout"
+          }
         }
       }
     },
@@ -11586,6 +12446,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไปที่หน้าสนับสนุน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naar ondersteuningsscherm"
           }
         }
       }
@@ -11681,6 +12547,12 @@
             "state": "translated",
             "value": "เลือกผู้รับและตัดสินใจว่าจะส่งหรือไม่ ตรวจสอบข้อความและภาพที่แนบ ข้อความสนับสนุนอาจเชื่อมโยงกับเคสของคุณ การแชร์ไม่ได้ทำให้เป็นแบบไม่ระบุตัวตน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kies de ontvanger en of u wilt verzenden. Controleer de tekst en eventueel toegevoegde afbeeldingen. Supportberichten kunnen aan uw melding worden gekoppeld; delen maakt ze niet anoniem."
+          }
         }
       }
     },
@@ -11774,6 +12646,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เปิด “รายงานปัญหา” จากความช่วยเหลือเพื่อดูขั้นตอนเดียวกัน เริ่มด้วยข้อความ ใช้ GitHub Issues สาธารณะหรืออีเมลส่วนตัว รับภาพหน้าจอเฉพาะทางอีเมลส่วนตัวเมื่อข้อความไม่เพียงพอ ไม่จำเป็นต้องระบุชื่อจริง ตรวจสอบผลวินิจฉัย บันทึก และผู้รับก่อนส่ง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Probleem melden vanuit Help voor dezelfde meldinstructies. Begin met tekst; gebruik openbare GitHub Issues of privé-e-mail. Schermafbeeldingen worden alleen via privé-e-mail geaccepteerd wanneer tekst onvoldoende is. Uw echte naam is niet vereist. Controleer diagnostiek, logboeken en de ontvanger vóór verzending."
           }
         }
       }
@@ -11870,6 +12748,12 @@
             "state": "translated",
             "value": "ใช้เครื่องมือวินิจฉัยบนอุปกรณ์และตรวจสอบข้อมูลความเป็นส่วนตัวก่อนแชร์ผลลัพธ์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gebruik diagnostische hulpmiddelen op het apparaat en bekijk privacy-informatie voordat u resultaten deelt."
+          }
         }
       }
     },
@@ -11964,6 +12848,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ใช้ตัวเลือกเลย์เอาต์ในเมนูเพื่อสลับระหว่างมุมมองหน้าเดียวและสองหน้าคู่"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gebruik de lay-outopties in het menu om te schakelen tussen enkele en dubbele paginaweergave."
           }
         }
       }
@@ -12060,6 +12950,12 @@
             "state": "translated",
             "value": "เลย์เอาต์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lay-out"
+          }
         }
       }
     },
@@ -12154,6 +13050,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "แตะหน้าจอเพื่อสลับการแสดงหรือซ่อนแถบเครื่องมือและแถบเลื่อน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tik op het scherm om de werkbalk en schuifregelaar te tonen of te verbergen."
           }
         }
       }
@@ -12250,6 +13152,12 @@
             "state": "translated",
             "value": "เมนู"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu"
+          }
         }
       }
     },
@@ -12344,6 +13252,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เปลี่ยนหน้าด้วยการปัดหรือใช้แถบเลื่อน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blader door pagina’s door te vegen of de schuifregelaar te gebruiken."
           }
         }
       }
@@ -12440,6 +13354,12 @@
             "state": "translated",
             "value": "การเปลี่ยนหน้า"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagina’s navigeren"
+          }
         }
       }
     },
@@ -12534,6 +13454,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ใช้ตัวเลือกไฟล์เพื่อเลือกไฟล์ PDF จากอุปกรณ์ของคุณหรือ iCloud Drive"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gebruik de bestandskiezer om een PDF-bestand van uw apparaat of iCloud Drive te selecteren."
           }
         }
       }
@@ -12630,6 +13556,12 @@
             "state": "translated",
             "value": "เปิด PDF"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF openen"
+          }
         }
       }
     },
@@ -12724,6 +13656,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เลือกดู PDF ตัวอย่างตามภาษา ดาวน์โหลดลงในอุปกรณ์นี้ เปิดในตัวอ่าน หรือลบสำเนาในเครื่องเมื่อไม่ใช้งานแล้ว การดาวน์โหลดผ่านอินเทอร์เน็ตมือถือจะถามยืนยันก่อน เมื่อเปิดรายการตัวอย่าง แอปจะตรวจสอบ JSON รายการล่าสุดบน GitHub หากอัปเดตไม่สำเร็จจะใช้รายการล่าสุดที่บันทึกไว้หรือรายการที่มากับแอป ไฟล์ PDF จะถูกดาวน์โหลดเฉพาะเมื่อคุณเลือกเท่านั้น การดึงรายการเชื่อมต่อกับ raw.githubusercontent.com และการดาวน์โหลด PDF เชื่อมต่อกับ GitHub Releases ซึ่งอาจได้รับที่อยู่ IP และข้อมูลคำขอของคุณ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blader op taal door voorbeeld-PDF’s, download er een naar dit apparaat, open deze in de viewer of verwijder de lokale kopie wanneer u die niet meer nodig hebt. Downloads via mobiele data vragen om bevestiging. Wanneer u de voorbeeldlijst opent, controleert de app op GitHub de nieuwste catalogus-JSON. Als de update mislukt, wordt de laatst opgeslagen geldige lijst of de ingebouwde lijst gebruikt. PDF-bestanden worden alleen gedownload wanneer u daarvoor kiest. Het catalogusverzoek maakt verbinding met raw.githubusercontent.com; PDF-downloads met GitHub Releases. Deze diensten kunnen uw IP-adres en verzoekgegevens ontvangen."
           }
         }
       }
@@ -12820,6 +13758,12 @@
             "state": "translated",
             "value": "ป้อนข้อความในแถบค้นหาเพื่อค้นหาเนื้อหาที่ต้องการภายในไฟล์ PDF"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voer tekst in de zoekbalk in om specifieke inhoud in de PDF te vinden."
+          }
         }
       }
     },
@@ -12914,6 +13858,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ค้นหา"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoeken"
           }
         }
       }
@@ -13010,6 +13960,12 @@
             "state": "translated",
             "value": "แสดงเวอร์ชันแอป หมายเลขบิลด์ ใบอนุญาต เหรียญผู้สนับสนุน และตัวเลือกการสนับสนุน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toont de app-versie, buildnummer, licentie, supporterbadges en ondersteuningsopties."
+          }
         }
       }
     },
@@ -13103,6 +14059,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "แสดงบันทึกสูงสุด 2,000 รายการในช่วง 24 ชั่วโมงที่ผ่านมา โดยตัดรายการเก่าเมื่ออ่านหรือบันทึก บันทึกที่แชร์มีเวอร์ชันแอปและ OS ประเภทเหตุการณ์ เวลา จำนวน และระยะเวลา โปรดเลือกผู้รับและตัดสินใจว่าจะส่งหรือไม่"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toont tot 2.000 vermeldingen van de laatste 24 uur, automatisch ingekort bij lezen of opslaan. Gedeelde logboeken bevatten app- en OS-versies, gebeurtenistypen, tijdstempels, aantallen en duur. Kies de ontvanger en of u wilt verzenden."
           }
         }
       }
@@ -13199,6 +14161,12 @@
             "state": "translated",
             "value": "แสดงหน้าแรกแยกเป็นหน้าปกเดี่ยวในมุมมองสองหน้าคู่"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toont de eerste pagina afzonderlijk als omslag in de dubbele paginaweergave."
+          }
         }
       }
     },
@@ -13293,6 +14261,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เลือกวิธีจัดวางหน้าปกสำหรับแต่ละทิศทางการอ่าน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bepaalt hoe de omslagpagina wordt gepositioneerd voor elke leesrichting."
           }
         }
       }
@@ -13389,6 +14363,12 @@
             "state": "translated",
             "value": "เปิดหน้าจอเลือกการสนับสนุนตามความสมัครใจ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opent het optionele scherm voor fooien/ondersteuning."
+          }
         }
       }
     },
@@ -13482,6 +14462,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "การทดสอบอุปกรณ์แสดงผลการตรวจแอป อุปกรณ์ หน่วยความจำ พื้นที่จัดเก็บ และ PDF ผลที่แชร์จะไม่รวมพื้นที่จัดเก็บที่ว่างและผลกระทบต่อผลรวม โปรดเลือกผู้รับและตัดสินใจว่าจะส่งหรือไม่"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparaattests tonen app-, apparaat-, geheugen-, opslag- en PDF-controles. Gedeelde resultaten sluiten beschikbare opslag en de invloed ervan op het totaalresultaat uit. Kies de ontvanger en of u wilt verzenden."
           }
         }
       }
@@ -13578,6 +14564,12 @@
             "state": "translated",
             "value": "เปิดการทดสอบอุปกรณ์ บันทึกแอป และเครื่องมือรายงานปัญหา"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opent apparaattests, app-logboeken en hulpmiddelen om problemen te melden."
+          }
         }
       }
     },
@@ -13672,6 +14664,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "แสดงเมตาดาตา จำนวนหน้า เลย์เอาต์หน้า และทิศทางการอ่านของ PDF ที่เปิดอยู่"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toont metagegevens, aantal pagina’s, paginalay-out en leesrichting van de geopende PDF."
           }
         }
       }
@@ -13768,6 +14766,12 @@
             "state": "translated",
             "value": "เปิดหน้าจอความช่วยเหลือนี้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opent dit helpscherm."
+          }
         }
       }
     },
@@ -13863,6 +14867,12 @@
             "state": "translated",
             "value": "แสดงผลหน้า PDF ด้วยความละเอียดสูงขึ้น"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rendert PDF-pagina’s met een hogere resolutie."
+          }
         }
       }
     },
@@ -13956,6 +14966,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไอคอน Bronze, Silver และ Gold เป็นการซื้อตามความสมัครใจ สามารถแลกรหัสที่มีสิทธิ์และกู้คืนการซื้อเดิมได้ที่หน้าสนับสนุน เหรียญ Koyomi แจกฟรีบนอุปกรณ์นี้จนถึง 31 ธันวาคม 2027 (เวลาญี่ปุ่น) รวมถึงผู้ใช้เดิม โดยบันทึกไว้ในเครื่องและคงอยู่หลังพ้นกำหนด ไม่ต้องซื้อหรือตรวจสอบบัญชี การกู้คืนการซื้อจะกู้คืนสิทธิ์ StoreKit เดิม แต่ไม่สามารถกู้คืนสิทธิ์แจกฟรีในเครื่องที่สูญหายหลังพ้นกำหนดได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronze-, Silver- en Gold-iconen zijn optionele aankopen. Geldige codes en bestaande aankopen kunnen worden ingewisseld of hersteld via Ondersteuning. Koyomi wordt tot en met 31 december 2027 JST gratis op dit apparaat toegekend, ook voor bestaande gebruikers. De toekenning wordt lokaal opgeslagen en blijft na de deadline behouden. Er is geen aankoop of accountcontrole nodig. Aankopen herstellen herstelt bestaande StoreKit-rechten, maar kan een verloren lokale gratis toekenning na de deadline niet herstellen."
           }
         }
       }
@@ -14052,6 +15068,12 @@
             "state": "translated",
             "value": "รีเซ็ตการตั้งค่าแอปและปิดเอกสารปัจจุบัน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herstelt app-instellingen en sluit het huidige document."
+          }
         }
       }
     },
@@ -14146,6 +15168,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เลือกให้เปลี่ยนหน้าจากซ้ายไปขวาหรือจากขวาไปซ้าย"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bepaalt of pagina’s van links naar rechts of van rechts naar links bladeren."
           }
         }
       }
@@ -14242,6 +15270,12 @@
             "state": "translated",
             "value": "ปรับระดับความคมชัดของตัวอักษรและเส้น"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Past aan hoe sterk tekst en lijnen worden verscherpt."
+          }
         }
       }
     },
@@ -14335,6 +15369,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "แสดงทีละหนึ่งหน้าในพื้นที่อ่านแนวตั้ง รวมถึงเลย์เอาต์กว้างของ iPad ปิดตัวเลือกนี้หากต้องการคงการแสดงสองหน้าคู่ในแนวตั้ง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toont één pagina tegelijk in staande leesgebieden, inclusief brede iPad-indelingen. Schakel deze optie uit om de gekozen dubbele paginaweergave ook staand te behouden."
           }
         }
       }
@@ -14431,6 +15471,12 @@
             "state": "translated",
             "value": "แสดงสองหน้าเคียงข้างกัน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toont twee pagina’s naast elkaar."
+          }
         }
       }
     },
@@ -14524,6 +15570,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไอคอน Bronze, Silver และ Gold เป็นการซื้อตามความสมัครใจ สามารถแลกรหัสที่มีสิทธิ์และกู้คืนการซื้อเดิมได้ที่หน้าสนับสนุน เหรียญ Koyomi แจกฟรีบนอุปกรณ์นี้จนถึง 31 ธันวาคม 2027 (เวลาญี่ปุ่น) รวมถึงผู้ใช้เดิม โดยบันทึกไว้ในเครื่องและคงอยู่หลังพ้นกำหนด ไม่ต้องซื้อหรือตรวจสอบบัญชี การกู้คืนการซื้อจะกู้คืนสิทธิ์ StoreKit เดิม แต่ไม่สามารถกู้คืนสิทธิ์แจกฟรีในเครื่องที่สูญหายหลังพ้นกำหนดได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronze-, Silver- en Gold-iconen zijn optionele aankopen. Geldige codes en bestaande aankopen kunnen worden ingewisseld of hersteld via Ondersteuning. Koyomi wordt tot en met 31 december 2027 JST gratis op dit apparaat toegekend, ook voor bestaande gebruikers. De toekenning wordt lokaal opgeslagen en blijft na de deadline behouden. Er is geen aankoop of accountcontrole nodig. Aankopen herstellen herstelt bestaande StoreKit-rechten, maar kan een verloren lokale gratis toekenning na de deadline niet herstellen."
           }
         }
       }
@@ -14620,6 +15672,12 @@
             "state": "translated",
             "value": "ใช้การตั้งค่าเพื่อปรับการแสดงผล ดูข้อมูลเอกสาร เข้าถึงความช่วยเหลือและการวินิจฉัย ดูข้อมูลแอป และสนับสนุนนักพัฒนา"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gebruik Instellingen om de weergave aan te passen, documentinformatie te bekijken, Help en Diagnostiek te openen, app-informatie te zien en de ontwikkelaar te steunen."
+          }
         }
       }
     },
@@ -14714,6 +15772,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ความช่วยเหลือ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help"
           }
         }
       }
@@ -14810,6 +15874,12 @@
             "state": "translated",
             "value": "จีบนิ้วเพื่อซูมเข้าหรือออก กดค้างแล้วลากเพื่อเลื่อนหน้าขณะซูมอยู่"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knijp om in of uit te zoomen. Houd ingedrukt en sleep om te scrollen terwijl u bent ingezoomd."
+          }
         }
       }
     },
@@ -14905,6 +15975,12 @@
             "state": "translated",
             "value": "ซูม"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoomen"
+          }
         }
       }
     },
@@ -14998,6 +16074,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "คุณภาพสูง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoge kwaliteit"
           }
         }
       }
@@ -15094,6 +16176,12 @@
             "state": "translated",
             "value": "แสดงหน้าปก"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omslagpagina tonen"
+          }
         }
       }
     },
@@ -15188,6 +16276,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "แสดงสองหน้าคู่"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dubbele pagina"
           }
         }
       }
@@ -15285,6 +16379,12 @@
             "state": "translated",
             "value": "ได้รับเหรียญ Koyomi แล้ว"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi-badge verkregen"
+          }
         }
       }
     },
@@ -15381,6 +16481,12 @@
             "state": "translated",
             "value": "เหรียญ Koyomi ที่ระลึกการเปิดตัวแอปนี้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een Koyomi-badge ter herdenking van de uitgave van deze app."
+          }
         }
       }
     },
@@ -15474,6 +16580,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เหรียญที่ระลึกเปิดตัว Koyomi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi-herdenkingsbadge"
           }
         }
       }
@@ -15570,6 +16682,12 @@
             "state": "translated",
             "value": "ภาษา"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taal"
+          }
         }
       }
     },
@@ -15664,6 +16782,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ยังไม่ได้โหลดเอกสาร"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen document geladen"
           }
         }
       }
@@ -15760,6 +16884,12 @@
             "state": "translated",
             "value": "ไม่พบรายการซื้อที่สามารถกู้คืนได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen aankopen gevonden om te herstellen."
+          }
         }
       }
     },
@@ -15854,6 +16984,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่พร้อมใช้งาน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niet beschikbaar"
           }
         }
       }
@@ -15950,6 +17086,12 @@
             "state": "translated",
             "value": "ตกลง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
         }
       }
     },
@@ -16043,6 +17185,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ตัวเลือก"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opties"
           }
         }
       }
@@ -16139,6 +17287,12 @@
             "state": "translated",
             "value": "เหรียญตราที่มี"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behaalde badges"
+          }
         }
       }
     },
@@ -16234,6 +17388,12 @@
             "state": "translated",
             "value": "เลย์เอาต์หน้า"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paginalay-out"
+          }
         }
       }
     },
@@ -16327,6 +17487,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "หน้า"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagina"
           }
         }
       }
@@ -16423,6 +17589,12 @@
             "state": "translated",
             "value": "ผู้เขียน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auteur"
+          }
         }
       }
     },
@@ -16516,6 +17688,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่สามารถเลือกไฟล์ PDF ได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan het PDF-bestand niet selecteren."
           }
         }
       }
@@ -16612,6 +17790,12 @@
             "state": "translated",
             "value": "คำสำคัญ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trefwoorden"
+          }
         }
       }
     },
@@ -16707,6 +17891,12 @@
             "state": "translated",
             "value": "ไม่สามารถโหลดไฟล์ PDF ได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan het PDF-bestand niet laden."
+          }
         }
       }
     },
@@ -16801,6 +17991,12 @@
             "state": "translated",
             "value": "หน้า %1$lld"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagina %1$lld"
+          }
         }
       }
     },
@@ -16894,6 +18090,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "หน้า PDF"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-pagina"
           }
         }
       }
@@ -16990,6 +18192,12 @@
             "state": "translated",
             "value": "ป้อนรหัสผ่านผู้ใช้สำหรับ PDF นี้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voer het gebruikerswachtwoord voor deze PDF in."
+          }
         }
       }
     },
@@ -17084,6 +18292,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ต้องใช้รหัสผ่าน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wachtwoord vereist"
           }
         }
       }
@@ -17180,6 +18394,12 @@
             "state": "translated",
             "value": "รหัสผ่านไม่ถูกต้อง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het wachtwoord is onjuist."
+          }
         }
       }
     },
@@ -17274,6 +18494,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "รหัสผ่าน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wachtwoord"
           }
         }
       }
@@ -17370,6 +18596,12 @@
             "state": "translated",
             "value": "PDF นี้ต้องใช้รหัสผ่าน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voor deze PDF is een wachtwoord vereist."
+          }
         }
       }
     },
@@ -17464,6 +18696,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ปลดล็อก"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontgrendelen"
           }
         }
       }
@@ -17560,6 +18798,12 @@
             "state": "translated",
             "value": "หัวข้อรอง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ondertitel"
+          }
         }
       }
     },
@@ -17654,6 +18898,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ชื่อเรื่อง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel"
           }
         }
       }
@@ -17750,6 +19000,12 @@
             "state": "translated",
             "value": "เวอร์ชัน PDF"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-versie"
+          }
         }
       }
     },
@@ -17843,6 +19099,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เหรียญตราที่ได้รับก่อนหน้า"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eerder verkregen badge"
           }
         }
       }
@@ -17938,6 +19200,12 @@
             "state": "translated",
             "value": "สามารถแลกรหัส Bronze, Silver และ Gold ที่มีสิทธิ์ได้ที่หน้าสนับสนุน ข้อเสนอเหรียญ Koyomi ใหม่ถูกเลื่อนออกไปก่อน และสามารถกู้คืนเหรียญที่เคยซื้อได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geldige Bronze-, Silver- en Gold-codes kunnen via Ondersteuning worden ingewisseld. Nieuwe Koyomi-badgeaanbiedingen zijn uitgesteld. Bestaande badge-aankopen kunnen worden hersteld."
+          }
         }
       }
     },
@@ -18032,6 +19300,12 @@
             "state": "translated",
             "value": "ไม่สามารถดำเนินการซื้อให้เสร็จสมบูรณ์ได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De aankoop kon niet worden voltooid."
+          }
         }
       }
     },
@@ -18125,6 +19399,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่สามารถยืนยันการซื้อได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De aankoop kon niet worden geverifieerd."
           }
         }
       }
@@ -18221,6 +19501,12 @@
             "state": "translated",
             "value": "กู้คืนรายการซื้อของคุณเรียบร้อยแล้ว"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uw aankopen zijn hersteld."
+          }
         }
       }
     },
@@ -18315,6 +19601,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "แลกรหัสโปรโมชัน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Promotiecode inwisselen"
           }
         }
       }
@@ -18411,6 +19703,12 @@
             "state": "translated",
             "value": "การรีเซ็ตจะคืนค่าไอคอนแอปเป็นค่าเริ่มต้น หากต้องการใช้ไอคอนผู้สนับสนุนอีกครั้ง คุณจะต้องซื้อสนับสนุนใหม่"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Door te herstellen wordt het standaard app-icoon teruggezet. Om weer een supportericoon te gebruiken moet u opnieuw een steunaankoop doen."
+          }
         }
       }
     },
@@ -18506,6 +19804,12 @@
             "state": "translated",
             "value": "การดำเนินการนี้จะรีเซ็ตการตั้งค่าหน้าปก ไอคอนแอป และปิดเอกสารปัจจุบัน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiermee worden de omslaginstelling en het app-icoon hersteld en wordt het huidige document gesloten."
+          }
         }
       }
     },
@@ -18599,6 +19903,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "รีเซ็ตการตั้งค่า?"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingen herstellen?"
           }
         }
       }
@@ -18695,6 +20005,12 @@
             "state": "translated",
             "value": "การดำเนินการนี้จะรีเซ็ตการตั้งค่าการแสดงผล คืนค่าไอคอนแอปเป็นค่าเริ่มต้น และปิดเอกสารปัจจุบัน ไอคอนผู้สนับสนุนที่ซื้อไว้จะยังคงใช้งานได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiermee worden weergave-instellingen hersteld, het standaard app-icoon teruggezet en het huidige document gesloten. Gekochte supportericonen blijven beschikbaar."
+          }
         }
       }
     },
@@ -18790,6 +20106,12 @@
             "state": "translated",
             "value": "การดำเนินการนี้จะรีเซ็ตการตั้งค่าแอป"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiermee worden de app-instellingen hersteld."
+          }
         }
       }
     },
@@ -18883,6 +20205,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "รีเซ็ต"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herstellen"
           }
         }
       }
@@ -18979,6 +20307,12 @@
             "state": "translated",
             "value": "กู้คืนการซื้อ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aankopen herstellen"
+          }
         }
       }
     },
@@ -19073,6 +20407,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่สามารถกู้คืนรายการซื้อได้ โปรดลองอีกครั้ง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aankopen konden niet worden hersteld. Probeer het opnieuw."
           }
         }
       }
@@ -19169,6 +20509,12 @@
             "state": "translated",
             "value": "กำลังกู้คืนการซื้อ…"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aankopen herstellen…"
+          }
         }
       }
     },
@@ -19257,6 +20603,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ดู PDF ตัวอย่าง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voorbeeld-PDF’s bekijken"
           }
         }
       }
@@ -19347,6 +20699,12 @@
             "state": "translated",
             "value": "ไม่สามารถโหลดรายการ PDF ตัวอย่างได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De lijst met voorbeeld-PDF’s kon niet worden geladen."
+          }
         }
       }
     },
@@ -19435,6 +20793,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "PDF นี้มีขนาด %@ การดาวน์โหลดจะใช้อินเทอร์เน็ตมือถือ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deze PDF is %@. Downloaden verbruikt mobiele data."
           }
         }
       }
@@ -19525,6 +20889,12 @@
             "state": "translated",
             "value": "ดาวน์โหลดผ่านอินเทอร์เน็ตมือถือ?"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaden via mobiele data?"
+          }
         }
       }
     },
@@ -19613,6 +20983,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไฟล์ PDF ที่ดาวน์โหลดไม่ผ่านการตรวจสอบความสมบูรณ์"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De integriteitscontrole van de gedownloade PDF is mislukt."
           }
         }
       }
@@ -19703,6 +21079,12 @@
             "state": "translated",
             "value": "ปิด PDF นี้ก่อนลบ"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sluit deze PDF voordat u deze verwijdert."
+          }
         }
       }
     },
@@ -19791,6 +21173,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ลบ"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwijderen"
           }
         }
       }
@@ -19881,6 +21269,12 @@
             "state": "translated",
             "value": "ไม่สามารถลบ PDF ตัวอย่างได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De voorbeeld-PDF kon niet worden verwijderd."
+          }
         }
       }
     },
@@ -19969,6 +21363,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ลบ %@ ออกจาก Documents หรือไม่?"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ verwijderen uit Documenten?"
           }
         }
       }
@@ -20059,6 +21459,12 @@
             "state": "translated",
             "value": "ลบ PDF ตัวอย่าง?"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voorbeeld-PDF verwijderen?"
+          }
         }
       }
     },
@@ -20147,6 +21553,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "กำลังลบ…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwijderen…"
           }
         }
       }
@@ -20237,6 +21649,12 @@
             "state": "translated",
             "value": "ดาวน์โหลด"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaden"
+          }
         }
       }
     },
@@ -20325,6 +21743,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไม่สามารถดาวน์โหลด PDF ตัวอย่างได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De voorbeeld-PDF kon niet worden gedownload."
           }
         }
       }
@@ -20415,6 +21839,12 @@
             "state": "translated",
             "value": "ดาวน์โหลดแล้ว"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gedownload"
+          }
         }
       }
     },
@@ -20504,6 +21934,12 @@
             "state": "translated",
             "value": "กำลังดาวน์โหลด…"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaden…"
+          }
         }
       }
     },
@@ -20592,6 +22028,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ไฟล์ที่ดาวน์โหลดไม่ใช่ PDF ที่ถูกต้อง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het gedownloade bestand is geen geldige PDF."
           }
         }
       }
@@ -20687,6 +22129,12 @@
             "state": "translated",
             "value": "จีน (ตัวเต็ม, ฮ่องกง)"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chinees (Traditioneel, Hongkong)"
+          }
         }
       }
     },
@@ -20780,6 +22228,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "จีน (ตัวย่อ)"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chinees (Vereenvoudigd)"
           }
         }
       }
@@ -20875,6 +22329,12 @@
             "state": "translated",
             "value": "จีน (ตัวเต็ม)"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chinees (Traditioneel)"
+          }
         }
       }
     },
@@ -20963,6 +22423,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ทั้งหมด"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle"
           }
         }
       }
@@ -21053,6 +22519,12 @@
             "state": "translated",
             "value": "ภาษา"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taal"
+          }
         }
       }
     },
@@ -21141,6 +22613,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ใบอนุญาต"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licentie"
           }
         }
       }
@@ -21237,6 +22715,12 @@
             "state": "translated",
             "value": "PDF ตัวอย่าง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voorbeeld-PDF’s"
+          }
         }
       }
     },
@@ -21325,6 +22809,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เปิด"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Openen"
           }
         }
       }
@@ -21415,6 +22905,12 @@
             "state": "translated",
             "value": "แตะ “เปิด” ข้างไฟล์ PDF ตัวอย่างที่ดาวน์โหลดแล้วเพื่ออ่าน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tik op Openen naast een gedownloade voorbeeld-PDF om deze te bekijken."
+          }
         }
       }
     },
@@ -21504,6 +23000,12 @@
             "state": "translated",
             "value": "ไม่สามารถดาวน์โหลด PDF ตัวอย่างจากเซิร์ฟเวอร์ได้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De voorbeeld-PDF kon niet van de server worden gedownload."
+          }
         }
       }
     },
@@ -21580,6 +23082,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ดาวน์โหลด PDF ตัวอย่างไปยัง Documents แล้วเปิดด้วยตัวเลือกไฟล์"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download voorbeeld-PDF’s naar Documenten en open ze met de bestandskiezer."
           }
         }
       }
@@ -21670,6 +23178,12 @@
             "state": "translated",
             "value": "ขนาดไฟล์ที่ดาวน์โหลดไม่ถูกต้อง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De gedownloade bestandsgrootte is ongeldig."
+          }
         }
       }
     },
@@ -21759,6 +23273,12 @@
             "state": "translated",
             "value": "PDF ตัวอย่าง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voorbeeld-PDF’s"
+          }
         }
       }
     },
@@ -21847,6 +23367,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "URL ดาวน์โหลด PDF ตัวอย่างไม่ถูกต้อง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De download-URL van de voorbeeld-PDF is ongeldig."
           }
         }
       }
@@ -21943,6 +23469,12 @@
             "state": "translated",
             "value": "ทิศทางการอ่าน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leesrichting"
+          }
         }
       }
     },
@@ -22037,6 +23569,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ค้นหา"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoeken"
           }
         }
       }
@@ -22133,6 +23671,12 @@
             "state": "translated",
             "value": "เลือกไฟล์"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestand kiezen"
+          }
         }
       }
     },
@@ -22227,6 +23771,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "โปรดเลือกไฟล์ PDF"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer een PDF-bestand"
           }
         }
       }
@@ -22323,6 +23873,12 @@
             "state": "translated",
             "value": "การตั้งค่า"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingen"
+          }
         }
       }
     },
@@ -22418,6 +23974,12 @@
             "state": "translated",
             "value": "ความคมชัด"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scherpte"
+          }
         }
       }
     },
@@ -22500,6 +24062,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "แสดงหน้าเดียวในแนวตั้ง"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enkele pagina staand"
           }
         }
       }
@@ -22595,6 +24163,12 @@
             "state": "translated",
             "value": "ไม่สามารถโหลดรายการสนับสนุนได้ โปรดลองใหม่ภายหลัง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan ondersteuningsproducten niet laden. Probeer het later opnieuw."
+          }
         }
       }
     },
@@ -22689,6 +24263,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เปิดหน้าจอเลือกการสนับสนุน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opent het scherm voor ondersteuningsopties."
           }
         }
       }
@@ -22786,6 +24366,12 @@
             "state": "translated",
             "value": "เหรียญตราแสดงการสนับสนุนการพัฒนาแอปนี้"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een badge als waardering voor uw steun aan de ontwikkeling van deze app."
+          }
         }
       }
     },
@@ -22880,6 +24466,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "กำลังใช้งาน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In gebruik"
           }
         }
       }
@@ -22976,6 +24568,12 @@
             "state": "translated",
             "value": "โปรดซื้อไอคอนผู้สนับสนุนนี้ก่อนใช้งาน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koop dit supportericoon voordat u het gebruikt."
+          }
         }
       }
     },
@@ -23070,6 +24668,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "การซื้อแต่ละรายการจะปลดล็อกไอคอนผู้สนับสนุนอย่างถาวร สามารถกู้คืนการซื้อบนอุปกรณ์อื่นที่ใช้บัญชี Apple เดียวกันได้"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elke aankoop ontgrendelt het bijbehorende supportericoon blijvend. Herstel aankopen op een ander apparaat met dezelfde Apple Account."
           }
         }
       }
@@ -23166,6 +24770,12 @@
             "state": "translated",
             "value": "เปิดร้านไอคอนผู้สนับสนุน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opent de winkel voor supportericonen."
+          }
         }
       }
     },
@@ -23260,6 +24870,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "แตะเพื่อแสดงเมนู"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tik om het menu te tonen"
           }
         }
       }
@@ -23356,6 +24972,12 @@
             "state": "translated",
             "value": "ปลดล็อกไอคอนแอปสีทอง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontgrendelt het gouden app-icoon."
+          }
         }
       }
     },
@@ -23447,6 +25069,12 @@
           }
         },
         "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Gold"
@@ -23546,6 +25174,12 @@
             "state": "translated",
             "value": "ปลดล็อกไอคอนแอปสีทองแดง"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontgrendelt het bronzen app-icoon."
+          }
         }
       }
     },
@@ -23637,6 +25271,12 @@
           }
         },
         "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronze"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Bronze"
@@ -23736,6 +25376,12 @@
             "state": "translated",
             "value": "ปลดล็อกไอคอนแอปสีเงิน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontgrendelt het zilveren app-icoon."
+          }
         }
       }
     },
@@ -23827,6 +25473,12 @@
           }
         },
         "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silver"
+          }
+        },
+        "nl": {
           "stringUnit": {
             "state": "translated",
             "value": "Silver"
@@ -23925,6 +25577,12 @@
             "state": "translated",
             "value": "สนับสนุน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steun"
+          }
         }
       }
     },
@@ -24019,6 +25677,12 @@
             "state": "translated",
             "value": "ขอบคุณสำหรับการสนับสนุน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hartelijk dank voor uw steun."
+          }
         }
       }
     },
@@ -24112,6 +25776,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ขอบคุณสำหรับการสนับสนุน!"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bedankt voor uw steun!"
           }
         }
       }
@@ -24442,6 +26112,12 @@
               }
             }
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
         }
       }
     },
@@ -24537,6 +26213,12 @@
             "state": "translated",
             "value": "ใช้ไอคอน"
           }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icoon gebruiken"
+          }
         }
       }
     },
@@ -24631,6 +26313,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "เวอร์ชัน"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versie"
           }
         }
       }
