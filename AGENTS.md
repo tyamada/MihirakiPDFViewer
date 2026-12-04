@@ -24,3 +24,18 @@ Before completing the publication follow-up:
 2. Update every localized `docs/*.html` page (`index*.html`, `support*.html`, `privacy*.html`) so the published version, distribution countries/regions, language switcher, and feature descriptions are synchronized across all supported languages.
 3. Run `python3 scripts/check_docs.py` (and `python3 -m unittest discover -s scripts -p 'test_check_docs.py'`) to verify HTML structure and local references, then commit and push to `main` so GitHub Pages publishes the updates.
 4. Verify that the live GitHub Pages URLs (`https://tyamada.github.io/MihirakiPDFViewer/...`) return `HTTP 200` and reflect the updated version and region count.
+
+## Pre-Push Local CI Verification
+
+Before pushing any commit to a remote branch (`git push`), run the applicable GitHub Actions CI checks locally and confirm that all of them pass without errors.
+
+1. For changes touching `docs/**`, `README*.md`, or documentation/sample scripts:
+   - `python3 scripts/check_docs.py`
+   - `python3 -m unittest discover -s scripts -p 'test_check_docs.py'`
+   - `python3 scripts/check_sample_hub_links.py`
+   - `python3 -m unittest discover -s scripts -p 'test_prepare_sample_fixtures.py'`
+2. For changes touching iOS source files, tests, `*.xcstrings`, `MihirakiPDFViewer.xcodeproj/**`, `Products.storekit/**`, or regression fixtures:
+   - `python3 scripts/check_regression_fixtures.py`
+   - Run the full unit test suite matching `.github/workflows/ios.yml`:
+     `xcodebuild test -project MihirakiPDFViewer.xcodeproj -scheme CI -destination "platform=iOS Simulator,id=$SIMULATOR_ID" -parallel-testing-enabled NO -only-testing:MihirakiPDFViewerTests CODE_SIGNING_ALLOWED=NO` (using `python3 scripts/ci_simulator.py` to select a compatible simulator).
+3. Do not push until all applicable local CI checks pass with zero errors. If any check fails, fix the cause and re-run locally before pushing.
