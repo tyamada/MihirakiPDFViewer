@@ -1,4 +1,4 @@
-> **Status (2026-12-04 JST):** **1.1.9 (25)** is approved and available on the App Store in **57 countries and regions** across Asia, North America, Latin America (Mexico, Brazil, Chile, Colombia, Peru, Argentina), the Middle East & Africa (UAE, Israel, Saudi Arabia, South Africa), Oceania, and Europe (including all 27 EU member states, Switzerland, Norway, and the UK; EU DSA compliance **Active**), adding full Dutch (`nl`) localization (16 supported languages). **1.1.10 (26)** (full Polish `pl` and Arabic `ar` RTL localizations — 18 supported languages) is being submitted to App Review. [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [1.1.8 & 57-region announcement on X](https://x.com/tyamada22/status/2128572621596045512).
+> **Status (2026-12-05 JST):** **1.1.10 (26)** is approved and available on the App Store in **57 countries and regions** across Asia, North America, Latin America (Mexico, Brazil, Chile, Colombia, Peru, Argentina), the Middle East & Africa (UAE, Israel, Saudi Arabia, South Africa), Oceania, and Europe (including all 27 EU member states, Switzerland, Norway, and the UK; EU DSA compliance **Active**), supporting **18 languages** including Dutch (`nl`), Polish (`pl`), and Arabic (`ar`, RTL). [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [1.1.10 & 18-language announcement on X](https://x.com/tyamada22/status/2128963096169615479).
 
 # MihirakiPDFViewer
 
@@ -240,10 +240,11 @@ Generative AI was used to create and translate the text and images in this work.
 
 ## Version History
 
-- **1.1.10 build 26 — App Review submission, 2026/12/04 JST**: Added full Polish (`pl`)
-  and Arabic (`ar`, RTL) localizations (`Localizable.xcstrings`, `InfoPlist.xcstrings`,
-  18 supported languages), Polish and RTL Arabic web documentation (`docs/*_pl.html`,
-  `docs/*_ar.html`), Wave 6 UI screenshot tests, and App Store metadata (`pl`, `ar-SA`).
+- **1.1.10 build 26 — approved and released in 57 countries and regions, 2026/12/05 JST**:
+  Added full Polish (`pl`) and Arabic (`ar`, RTL) localizations (`Localizable.xcstrings`,
+  `InfoPlist.xcstrings`, 18 supported languages), Polish and RTL Arabic web documentation
+  (`docs/*_pl.html`, `docs/*_ar.html`), Wave 6 UI screenshot tests, and App Store metadata
+  (`pl`, `ar-SA`).
 - **1.1.9 build 25 — approved and released in 57 countries and regions, 2026/12/04 JST**:
   Added full Dutch (`nl`) localization (`Localizable.xcstrings`, `InfoPlist.xcstrings`,
   16 supported languages), Dutch web documentation (`docs/*_nl.html`), and Dutch (`nl-NL`)
