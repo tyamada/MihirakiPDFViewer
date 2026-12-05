@@ -1156,4 +1156,302 @@ final class MihirakiPDFViewerUITests: XCTestCase {
         }
     }
 
+    @MainActor
+    func testLocalizedStoreScreenshots() throws {
+        XCUIDevice.shared.orientation = .portrait
+        let locales: [(code: String, appleLocale: String)] = [
+            ("es", "es_MX"),
+            ("pt-BR", "pt_BR"),
+            ("de", "de_DE"),
+            ("fr", "fr_FR"),
+            ("ar", "ar_SA")
+        ]
+
+        func attach(_ name: String) {
+            let attachment = XCTAttachment(screenshot: app.screenshot())
+            attachment.name = name
+            attachment.lifetime = .keepAlways
+            add(attachment)
+        }
+
+        for item in locales {
+            app = XCUIApplication()
+            app.launchArguments = [
+                "-uiTestResetReadingSession",
+                "-uiTestResetRenderingPreferences",
+                "-AppleLanguages", "(\(item.code))",
+                "-AppleLocale", item.appleLocale
+            ]
+            app.launch()
+
+            XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 10), "emptyStateView missing for \(item.code)")
+            attach("\(item.code)-01-empty")
+
+            let samplesButton = app.buttons["samplePDFsButton"]
+            if samplesButton.waitForExistence(timeout: 5) {
+                samplesButton.tap()
+                if element("samplePDFListScreen").waitForExistence(timeout: 5) {
+                    sleep(1)
+                    attach("\(item.code)-02-samples")
+                    app.navigationBars.buttons.element(boundBy: 0).tap()
+                    _ = element("emptyStateView").waitForExistence(timeout: 5)
+                }
+            }
+
+            let settingsButton = app.buttons["settingsButton"]
+            XCTAssertTrue(settingsButton.waitForExistence(timeout: 5), "settingsButton missing for \(item.code)")
+            settingsButton.tap()
+            XCTAssertTrue(element("settingsScreen").waitForExistence(timeout: 5), "settingsScreen missing for \(item.code)")
+            attach("\(item.code)-03-settings")
+
+            let helpButton = app.buttons["helpButton"]
+            XCTAssertTrue(helpButton.waitForExistence(timeout: 5), "helpButton missing for \(item.code)")
+            helpButton.tap()
+            XCTAssertTrue(element("helpScreen").waitForExistence(timeout: 5), "helpScreen missing for \(item.code)")
+            attach("\(item.code)-04-help")
+
+            app.terminate()
+        }
+    }
+
+    @MainActor
+    func testCoreLocalizedStoreScreenshots() throws {
+        XCUIDevice.shared.orientation = .portrait
+        let locales: [(code: String, appleLocale: String)] = [
+            ("en", "en_US"),
+            ("ja", "ja_JP"),
+            ("ko", "ko_KR"),
+            ("zh-Hans", "zh_CN"),
+            ("zh-Hant", "zh_TW")
+        ]
+
+        func attach(_ name: String) {
+            let attachment = XCTAttachment(screenshot: app.screenshot())
+            attachment.name = name
+            attachment.lifetime = .keepAlways
+            add(attachment)
+        }
+
+        for item in locales {
+            app = XCUIApplication()
+            app.launchArguments = [
+                "-uiTestResetReadingSession",
+                "-uiTestResetRenderingPreferences",
+                "-AppleLanguages", "(\(item.code))",
+                "-AppleLocale", item.appleLocale
+            ]
+            app.launch()
+
+            XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 10), "emptyStateView missing for \(item.code)")
+            attach("\(item.code)-01-empty")
+
+            let settingsButton = app.buttons["settingsButton"]
+            XCTAssertTrue(settingsButton.waitForExistence(timeout: 5), "settingsButton missing for \(item.code)")
+            settingsButton.tap()
+            XCTAssertTrue(element("settingsScreen").waitForExistence(timeout: 5), "settingsScreen missing for \(item.code)")
+            attach("\(item.code)-02-settings")
+
+            let helpButton = app.buttons["helpButton"]
+            XCTAssertTrue(helpButton.waitForExistence(timeout: 5), "helpButton missing for \(item.code)")
+            helpButton.tap()
+            XCTAssertTrue(element("helpScreen").waitForExistence(timeout: 5), "helpScreen missing for \(item.code)")
+            attach("\(item.code)-03-help")
+
+            app.terminate()
+
+            // Relaunch for Sample PDFs screen (avoids iOS 27.2 sheet close button mismatch)
+            app.launch()
+            XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 10), "emptyStateView missing on relaunch for \(item.code)")
+            let samplesButton = app.buttons["samplePDFsButton"]
+            if samplesButton.waitForExistence(timeout: 5) {
+                samplesButton.tap()
+                if element("samplePDFListScreen").waitForExistence(timeout: 5) {
+                    sleep(1)
+                    attach("\(item.code)-04-samples")
+                }
+            }
+
+            app.terminate()
+        }
+    }
+
+    @MainActor
+    private func captureDuoScreenshots(for locales: [(code: String, appleLocale: String)]) {
+        XCUIDevice.shared.orientation = .portrait
+        func attach(_ name: String) {
+            let attachment = XCTAttachment(screenshot: app.screenshot())
+            attachment.name = name
+            attachment.lifetime = .keepAlways
+            add(attachment)
+        }
+
+        for item in locales {
+            app = XCUIApplication()
+            app.launchArguments = [
+                "-uiTestResetReadingSession",
+                "-uiTestResetRenderingPreferences",
+                "-AppleLanguages", "(\(item.code))",
+                "-AppleLocale", item.appleLocale
+            ]
+            app.launch()
+
+            XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 10), "emptyStateView missing for \(item.code)")
+            attach("\(item.code)-01-empty")
+
+            let settingsButton = app.buttons["settingsButton"]
+            XCTAssertTrue(settingsButton.waitForExistence(timeout: 5), "settingsButton missing for \(item.code)")
+            settingsButton.tap()
+            XCTAssertTrue(element("settingsScreen").waitForExistence(timeout: 5), "settingsScreen missing for \(item.code)")
+            attach("\(item.code)-02-settings")
+
+            let helpButton = app.buttons["helpButton"]
+            XCTAssertTrue(helpButton.waitForExistence(timeout: 5), "helpButton missing for \(item.code)")
+            helpButton.tap()
+            XCTAssertTrue(element("helpScreen").waitForExistence(timeout: 5), "helpScreen missing for \(item.code)")
+            attach("\(item.code)-03-help")
+
+            app.terminate()
+
+            app.launch()
+            XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 10), "emptyStateView missing on relaunch for \(item.code)")
+            let samplesButton = app.buttons["samplePDFsButton"]
+            if samplesButton.waitForExistence(timeout: 5) {
+                samplesButton.tap()
+                if element("samplePDFListScreen").waitForExistence(timeout: 5) {
+                    sleep(1)
+                    attach("\(item.code)-04-samples")
+                }
+            }
+
+            app.terminate()
+        }
+    }
+
+    @MainActor
+    func testRemainingDuoBatchA() throws {
+        captureDuoScreenshots(for: [
+            ("de", "de_DE"),
+            ("fr", "fr_FR"),
+            ("it", "it_IT"),
+            ("es", "es_MX"),
+            ("pt-BR", "pt_BR"),
+            ("nl", "nl_NL")
+        ])
+    }
+
+    @MainActor
+    func testRemainingDuoBatchB() throws {
+        captureDuoScreenshots(for: [
+            ("pl", "pl_PL"),
+            ("ar", "ar_SA"),
+            ("th", "th_TH"),
+            ("id", "id_ID"),
+            ("vi", "vi_VN")
+        ])
+    }
+
+    @MainActor
+    private func captureDuoSpreads(for items: [(tag: String, lang: String, appleLocale: String, pdfFile: String)]) {
+        XCUIDevice.shared.orientation = .portrait
+        func attach(_ name: String) {
+            let attachment = XCTAttachment(screenshot: app.screenshot())
+            attachment.name = name
+            attachment.lifetime = .keepAlways
+            add(attachment)
+        }
+
+        for item in items {
+            let pdfPath = "/tmp/duo_ep1_pdfs/\(item.pdfFile)"
+            XCTAssertTrue(FileManager.default.fileExists(atPath: pdfPath), "Missing PDF: \(pdfPath)")
+
+            app = XCUIApplication()
+            app.launchArguments = [
+                "-uiTestResetReadingSession",
+                "-isSinglePageInPortraitEnabled", "NO",
+                "-uiTestPDFPath", pdfPath,
+                "-AppleLanguages", "(\(item.lang))",
+                "-AppleLocale", item.appleLocale
+            ]
+            app.launch()
+
+            let pdfViewer = element("pdfViewerScreen")
+            XCTAssertTrue(pdfViewer.waitForExistence(timeout: 15), "pdfViewerScreen missing for \(item.tag)")
+            sleep(1)
+
+            // Open Settings and enable Two-page View (switch index 1, locale-independent)
+            pdfViewer.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+            let settingsButton = app.buttons["settingsButton"]
+            XCTAssertTrue(settingsButton.waitForExistence(timeout: 5), "settingsButton missing for \(item.tag)")
+            settingsButton.tap()
+            XCTAssertTrue(element("settingsScreen").waitForExistence(timeout: 5), "settingsScreen missing for \(item.tag)")
+            let spreadToggle = app.switches.element(boundBy: 1)
+            XCTAssertTrue(spreadToggle.waitForExistence(timeout: 5), "spreadToggle missing for \(item.tag)")
+            if spreadToggle.value as? String != "1" {
+                spreadToggle.tap()
+            }
+            let singlePortraitToggle = app.switches["singlePageInPortraitToggle"]
+            for _ in 0..<2 where !(singlePortraitToggle.exists && singlePortraitToggle.isHittable) {
+                app.swipeUp()
+            }
+            XCTAssertTrue(singlePortraitToggle.waitForExistence(timeout: 5), "singlePageInPortraitToggle missing for \(item.tag)")
+            if singlePortraitToggle.value as? String == "1" {
+                singlePortraitToggle.tap()
+            }
+            app.buttons["settingsCloseButton"].tap()
+            XCTAssertTrue(pdfViewer.waitForExistence(timeout: 5))
+            sleep(1)
+
+            // Hide toolbar if visible, then swipe right to interior two-page spread
+            if element("pageSlider").exists {
+                pdfViewer.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+                sleep(1)
+            }
+            pdfViewer.swipeRight()
+            sleep(1)
+            attach("\(item.tag)-05-spread")
+
+            // Tap center to reveal localized toolbar & page slider over two-page spread
+            pdfViewer.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+            _ = element("pageSlider").waitForExistence(timeout: 5)
+            sleep(1)
+            attach("\(item.tag)-06-spread-controls")
+
+            app.terminate()
+        }
+    }
+
+    @MainActor
+    func testDuoSpreadCore() throws {
+        captureDuoSpreads(for: [
+            ("en", "en", "en_US", "en.pdf"),
+            ("ja", "ja", "ja_JP", "ja.pdf"),
+            ("ko", "ko", "ko_KR", "ko.pdf"),
+            ("zh-Hant", "zh-Hant", "zh_TW", "zh-Hant.pdf")
+        ])
+    }
+
+    @MainActor
+    func testDuoSpreadBatchA() throws {
+        captureDuoSpreads(for: [
+            ("de", "de", "de_DE", "de.pdf"),
+            ("fr", "fr", "fr_FR", "fr.pdf"),
+            ("it", "it", "it_IT", "it.pdf"),
+            ("es-MX", "es", "es_MX", "es-419.pdf"),
+            ("es-ES", "es", "es_ES", "es.pdf"),
+            ("pt-BR", "pt-BR", "pt_BR", "pt-BR.pdf"),
+            ("nl", "nl", "nl_NL", "en.pdf")
+        ])
+    }
+
+    @MainActor
+    func testDuoSpreadBatchB() throws {
+        captureDuoSpreads(for: [
+            ("pl", "pl", "pl_PL", "en.pdf"),
+            ("ar", "ar", "ar_SA", "en.pdf"),
+            ("th", "th", "th_TH", "en.pdf"),
+            ("id", "id", "id_ID", "id.pdf"),
+            ("vi", "vi", "vi_VN", "vi.pdf")
+        ])
+    }
+
 }

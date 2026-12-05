@@ -240,6 +240,11 @@ Generative AI was used to create and translate the text and images in this work.
 
 ## Version History
 
+- **1.1.11 build 27 — App Review submission, 2026/12/06 JST**: Added localized
+  iPhone Duo (`1398×2034`) App Store screenshots across all 16 App Store Connect locales
+  (6 screens each including two-page manga spreads); expanded App Store distribution to
+  67 countries and regions (+Egypt, Qatar, Kuwait, Bahrain, Oman, Uruguay, Ecuador,
+  Costa Rica, Panama, Dominican Republic).
 - **1.1.10 build 26 — approved and released in 57 countries and regions, 2026/12/05 JST**:
   Added full Polish (`pl`) and Arabic (`ar`, RTL) localizations (`Localizable.xcstrings`,
   `InfoPlist.xcstrings`, 18 supported languages), Polish and RTL Arabic web documentation
