@@ -4,7 +4,7 @@ import UIKit
 @testable import MihirakiPDFViewer
 
 struct ReleaseIdentityTests {
-    private let locales = ["ar", "de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ne", "nl", "pl", "pt-BR", "sv", "th", "vi", "zh-Hans", "zh-Hant"]
+    private let locales = ["ar", "de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ne", "nl", "pl", "pt-BR", "sv", "th", "tr", "vi", "zh-Hans", "zh-Hant"]
     // Adopted Android naming policy; expectations are independent of the catalogs.
     private let displayNames = [
         "ar": "Mihiraki: قارئ PDF صفحتين",
@@ -21,6 +21,7 @@ struct ReleaseIdentityTests {
         "pt-BR": "Mihiraki: Leitor PDF Duplo",
         "sv": "Mihiraki: Dubbelsidig PDF",
         "th": "Mihiraki: อ่าน PDF สองหน้าคู่",
+        "tr": "Mihiraki: Çift Sayfa PDF",
         "vi": "Mihiraki: Đọc PDF Hai Trang",
         "zh-Hant": "MihirakiPDFViewer: 雙頁 PDF 閱讀器"
     ]
@@ -51,6 +52,7 @@ struct ReleaseIdentityTests {
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["nl", "ja", "en"]).first == "nl")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["pl", "ja", "en"]).first == "pl")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["sv", "ja", "en"]).first == "sv")
+        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["tr", "ja", "en"]).first == "tr")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["cs", "ja", "en"]).first == "ja")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["it", "ja", "en"]).first == "it")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["de", "ja", "en"]).first == "de")

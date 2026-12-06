@@ -117,6 +117,12 @@
             "state": "translated",
             "value": "Mihiraki: Dubbelsidig PDF"
           }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Çift Sayfa PDF"
+          }
         }
       }
     },
@@ -236,6 +242,12 @@
             "state": "translated",
             "value": "MihirakiPDF"
           }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
         }
       }
     },
@@ -316,6 +328,12 @@
           }
         },
         "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"

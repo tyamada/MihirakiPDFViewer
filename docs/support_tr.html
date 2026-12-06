@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="iPhone ve iPad’de Mihiraki: Çift Sayfa PDF için destek, sık sorulan sorular ve sorun giderme.">
+    <title>MihirakiPDFViewer Destek — Yardım ve SSS</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #172033;
+            --muted: #607085;
+            --line: #d7e0ea;
+            --accent: #1f61c4;
+            --accent-dark: #184b96;
+            --shadow: 0 18px 50px rgba(23, 32, 51, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.75;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .site-header {
+            position: static;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(18px);
+            background: rgba(244, 247, 251, 0.88);
+            border-bottom: 1px solid rgba(215, 224, 234, 0.8);
+        }
+
+        .nav,
+        .container,
+        .footer-inner {
+            width: min(1040px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 68px;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0;
+        }
+
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 72px 0 54px;
+        }
+
+        .hero-inner {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 260px;
+            align-items: center;
+            gap: 42px;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+            line-height: 1.12;
+            letter-spacing: 0;
+        }
+
+        .hero p:last-child {
+            max-width: 720px;
+            margin: 20px 0 0;
+            color: var(--muted);
+            font-size: 1.08rem;
+        }
+
+        .hero-card,
+        .quick-link,
+        .faq-category,
+        .step,
+        .contact-card,
+        .notice {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 22px;
+        }
+
+        .hero-card {
+            padding: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-card img {
+            display: block;
+            width: 92px;
+            height: 92px;
+            margin-bottom: 18px;
+            border-radius: 20px;
+        }
+
+        .hero-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .section {
+            padding: 58px 0;
+            border-top: 1px solid rgba(215, 224, 234, 0.72);
+        }
+
+        .section:nth-child(even) {
+            background: var(--surface);
+        }
+
+        .section:nth-child(even) .quick-link,
+        .section:nth-child(even) .faq-category,
+        .section:nth-child(even) .step,
+        .section:nth-child(even) .contact-card,
+        .section:nth-child(even) .notice {
+            background: var(--surface-soft);
+        }
+
+        .section-heading {
+            margin-bottom: 24px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.6rem, 3vw, 2.35rem);
+            line-height: 1.25;
+            letter-spacing: 0;
+        }
+
+        .section-heading p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .quick-links,
+        .faq-grid,
+        .steps,
+        .contact-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .quick-links {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .faq-grid,
+        .contact-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .quick-link {
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .faq-category h3,
+        .step h3,
+        .contact-card h3,
+        .notice h3 {
+            margin: 0 0 14px;
+            font-size: 1.16rem;
+            letter-spacing: 0;
+        }
+
+        details {
+            padding: 14px 0;
+            border-top: 1px solid var(--line);
+        }
+
+        details:first-of-type {
+            border-top: 0;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        details p,
+        .step p,
+        .contact-card p,
+        .notice p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .steps {
+            counter-reset: steps;
+        }
+
+        .step {
+            position: relative;
+            padding-left: 72px;
+        }
+
+        .step::before {
+            counter-increment: steps;
+            content: counter(steps);
+            position: absolute;
+            left: 22px;
+            top: 22px;
+            display: grid;
+            place-items: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            background: var(--accent);
+            color: #fff;
+            font-weight: 800;
+        }
+
+        .language-switcher {
+            min-height: 36px;
+            padding: 0 34px 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            margin-top: 16px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .button.secondary {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        .note {
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .site-footer {
+            padding: 34px 0;
+            color: var(--muted);
+            border-top: 1px solid var(--line);
+            background: var(--surface);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 860px) {
+            .site-header {
+                position: static;
+            }
+
+            .nav {
+                flex-wrap: wrap;
+                padding: 14px 0;
+            }
+
+            .nav-links,
+            .language-switcher {
+                max-width: 100%;
+            }
+
+            .nav-links > a {
+                display: none;
+            }
+
+            .hero-inner,
+            .quick-links,
+            .faq-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 46px 0 42px;
+            }
+
+            .hero-card {
+                display: none;
+            }
+
+            .section {
+                padding: 46px 0;
+            }
+        }
+
+        /* Keep text and controls reachable at narrow widths and larger text sizes. */
+        body { overflow-wrap: anywhere; }
+        .nav, .nav-links, .brand, .hero-actions { flex-wrap: wrap; }
+        .nav > *, .nav-links > *, .brand > *, .hero > *, .hero-inner > *,
+        .download > *, .footer-inner > *, .container > *,
+        .feature-grid > *, .problem-grid > *, .usecase-grid > *,
+        .summary-grid > *, .policy-grid > * { min-width: 0; }
+        .brand img { flex-shrink: 0; }
+        .language-switcher { max-width: 100%; min-width: 0; }
+        .button { max-width: 100%; white-space: normal; text-align: center; padding-top: 10px; padding-bottom: 10px; }
+        img { max-width: 100%; }
+        .release-preview { width: min(1040px, calc(100% - 32px)); margin: 24px auto; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+        .release-preview h2 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.4; }
+        .release-preview p { margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Ana gezinme">
+            <a class="brand" href="index_tr.html">
+                <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="" width="38" height="38">
+                <span>MihirakiPDFViewer</span>
+            </a>
+            <div class="nav-links">
+                <a href="#faq">SSS</a>
+                <a href="#troubleshooting">Sorun Giderme</a>
+                <a href="#contact">İletişim</a>
+                <a href="index_tr.html">Ana Sayfa</a>
+                <select class="language-switcher" aria-label="Dil" onchange="if (this.value) window.location.href = this.value;">
+                    <option value="support.html">English</option>
+                    <option value="support_fr.html">French</option>
+                    <option value="support_de.html">German</option>
+                    <option value="support_it.html">Italiano</option>
+                    <option value="support_pt.html">Portuguese</option>
+                    <option value="support_es.html">Spanish</option>
+                    <option value="support_ja.html">日本語</option>
+                    <option value="support_zh-Hans.html">简体中文</option>
+                    <option value="support_zh-Hant.html">繁體中文</option>
+                    <option value="support_ko.html">한국어</option>
+                    <option value="support_vi.html">Tiếng Việt</option>
+                    <option value="support_fil.html">Filipino</option>
+                    <option value="support_ne.html">नेपाली</option>
+                    <option value="support_id.html">Bahasa Indonesia</option>
+                    <option value="support_th.html">ไทย</option>
+                    <option value="support_nl.html">Nederlands</option>
+                    <option value="support_pl.html">Polski</option>
+                    <option value="support_ar.html">العربية</option>
+                    <option value="support_sv.html">Svenska</option>
+                    <option value="support_tr.html" selected>Türkçe</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="release-preview" id="release-preview-notice" aria-labelledby="release-preview-heading">
+            <h2 id="release-preview-heading">Sürüm 1.1.10 şimdi yayında</h2>
+            <p>Sürüm 1.1.10; Asya, Kuzey ve Güney Amerika, Orta Doğu, Afrika, Okyanusya ve Avrupa genelinde 85 ülke ve bölgede App Store’da indirilebilir.</p>
+        </aside>
+
+        <section class="hero">
+            <div class="container hero-inner">
+                <div>
+                    <p class="eyebrow">Yardım ve Sık Sorulan Sorular</p>
+                    <h1>MihirakiPDFViewer Destek</h1>
+                    <p>
+                        MihirakiPDFViewer’ı kullandığınız için teşekkür ederiz. Bu sayfada PDF dosyalarını
+                        açma, çift sayfa görünümünü kullanma, arama, yakınlaştırma, parola korumalı
+                        belgeleri açma ve yaygın sorunları giderme adımlarını bulabilirsiniz.
+                    </p>
+                </div>
+                <aside class="hero-card" aria-label="Uygulama özeti">
+                    <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="">
+                    <p>Çift sayfa ve sağdan sola kitaplar için sade bir PDF okuyucu.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="quick-links-title">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="quick-links-title">Hızlı Bağlantılar</h2>
+                    <p>Aradığınız bilgiye hızla ulaşmak için bir kategori seçin.</p>
+                </div>
+                <div class="quick-links">
+                    <a class="quick-link" href="#basic">Temel Bilgiler</a>
+                    <a class="quick-link" href="#viewing">Görüntüleme</a>
+                    <a class="quick-link" href="#security">Veri ve Güvenlik</a>
+                    <a class="quick-link" href="#troubleshooting">Sorun Giderme</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="faq-title">Sık Sorulan Sorular</h2>
+                    <p>Konulara göre ayrılmış sık sorulan sorular ve yanıtları.</p>
+                </div>
+                <div class="faq-grid">
+                    <article class="faq-category" id="basic">
+                        <h3>Temel Bilgiler</h3>
+                        <details open>
+                            <summary>PDF dosyalarını nereden açabilirim?</summary>
+                            <p>Başlangıçtaki dosya seçiciyi kullanarak cihazınızdan veya iCloud Drive’dan bir PDF seçebilirsiniz.</p>
+                        </details>
+                        <details>
+                            <summary>Menü veya sayfa kaydırıcısı görünmüyor.</summary>
+                            <p>Araç çubuğunu, arama çubuğunu ve sayfa kaydırıcısını göstermek veya gizlemek için PDF ekranına dokunun.</p>
+                        </details>
+                        <details>
+                            <summary>Sayfalar arasında nasıl geçiş yaparım?</summary>
+                            <p>Ekranda kaydırın veya menüyü açıp alttaki sayfa kaydırıcısını kullanın.</p>
+                        </details>
+                    </article>
+
+                    <article class="faq-category" id="viewing">
+                        <h3>Görüntüleme ve Kontroller</h3>
+                        <details open>
+                            <summary>Sağdan sola PDF’ler destekleniyor mu?</summary>
+                            <p>Evet. Uygulama Direction ve PageLayout ayarlarını okuyarak sayfaları doğru sırayla gösterir.</p>
+                        </details>
+                        <details>
+                            <summary>Tek sayfa ve çift sayfa görünümü arasında geçiş yapabilir miyim?</summary>
+                            <p>Evet. Dikey konumda varsayılan olarak tek sayfa gösterilir. Çift sayfayı korumak için Dikeyde Tek Sayfa seçeneğini kapatabilirsiniz.</p>
+                        </details>
+                        <details>
+                            <summary>Yakınlaştırılmış bir PDF’de nasıl gezinirim?</summary>
+                            <p>İki parmakla yakınlaştırdıktan sonra görünümü kaydırmak için basılı tutup sürükleyin. Yakınlaştırmayı sıfırlamak için çift dokunun.</p>
+                        </details>
+                        <details>
+                            <summary>Görüntü bulanık görünüyorsa ne yapmalıyım?</summary>
+                            <p>Yüksek Kalite sayfaları daha yüksek çözünürlükte işler, Keskinlik ise metin ve çizgileri netleştirir.</p>
+                        </details>
+                    </article>
+
+                    <article class="faq-category" id="security">
+                        <h3>Veri ve Güvenlik</h3>
+                        <details open>
+                            <summary>PDF dosyaları cihaz dışına gönderiliyor mu?</summary>
+                            <p>PDF görüntüleme işlemi cihazda yerel olarak yapılır. Uygulama PDF dosyalarını harici sunuculara yüklemez.</p>
+                        </details>
+                        <details>
+                            <summary>Parola korumalı PDF’leri açabilir miyim?</summary>
+                            <p>Bir dosya kullanıcı parolası gerektirdiğinde parola penceresi açılır ve doğru parola girildiğinde belge açılır.</p>
+                        </details>
+                        <details>
+                            <summary>Uygulama içi satın alma zorunlu mu?</summary>
+                            <p>Hayır. Bronz, Gümüş ve Altın alternatif uygulama simgelerinin kilidini açan isteğe bağlı tek seferlik satın alımlardır. Tüm okuma özellikleri ücretsizdir.</p>
+                        </details>
+                    </article>
+
+                    <article class="faq-category" id="environment">
+                        <h3>Ortam ve Sorunlar</h3>
+                        <details open>
+                            <summary>Bir PDF açılmazsa ne yapmalıyım?</summary>
+                            <p>Dosyanın geçerli, bozuk olmayan bir PDF olduğundan ve iCloud Drive’dan tamamen indirildiğinden emin olun.</p>
+                        </details>
+                        <details>
+                            <summary>Sayfa sırası beklediğim gibi değilse ne yapmalıyım?</summary>
+                            <p>Okuma yönü, çift sayfa görünümü ve kapak sayfası ayarlarını kontrol edin. Bazı dosyalar elle ayar gerektirebilir.</p>
+                        </details>
+                        <details>
+                            <summary>Ayarları sıfırlayabilir miyim?</summary>
+                            <p>Evet. Varsayılan değerlere dönmek ve mevcut belgeyi kapatmak için Ayarlar’da Sıfırla seçeneğini kullanın.</p>
+                        </details>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+<section class="section" id="diagnostics">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Cihaz içi tanılama ve uygulama günlükleri</h2>
+            <p>Ayarlar’daki Tanılama ekranında yerel kontrolleri çalıştırabilir ve uygulama günlüklerini inceleyebilirsiniz. Günlükler kişisel bilgi, belge içeriği, dosya adı veya parola içermez. Hiçbir şey otomatik gönderilmez.</p>
+        </div>
+    </div>
+</section>
+        <section class="section" id="troubleshooting" aria-labelledby="troubleshooting-title">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="troubleshooting-title">Sorun Giderme</h2>
+                    <p>Uygulama beklendiği gibi çalışmıyorsa aşağıdaki adımları sırayla deneyin.</p>
+                </div>
+                <div class="steps">
+                    <article class="step">
+                        <h3>Uygulamayı yeniden başlatın</h3>
+                        <p>Görüntüleme geçici olarak yanıt vermiyorsa uygulamayı tamamen kapatıp tekrar açın.</p>
+                    </article>
+                    <article class="step">
+                        <h3>PDF dosyasını kontrol edin</h3>
+                        <p>Başka bir PDF açmayı deneyin. Sorun yalnızca tek bir dosyada oluşuyorsa dosya bozuk veya eksik inmiş olabilir.</p>
+                    </article>
+                    <article class="step">
+                        <h3>Görüntüleme ayarlarını kontrol edin</h3>
+                        <p>Çift sayfa görünümü, kapak sayfası veya okuma yönünü değiştirmek sayfa sırasını düzeltebilir.</p>
+                    </article>
+                    <article class="step">
+                        <h3>Ayarları sıfırlayın</h3>
+                        <p>Varsayılan ayarlara dönmek için Ayarlar’daki Sıfırla seçeneğini kullanın.</p>
+                    </article>
+                    <article class="step">
+                        <h3>iOS/iPadOS ve uygulamayı güncelleyin</h3>
+                        <p>En güncel sistem ve uygulama sürümlerini yükleyin.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact" aria-labelledby="contact-title">
+<div class="container"><h2 id="contact-title">Hata Bildirimleri ve Özel Sorular</h2>
+<p>Yazılı bir açıklamayla başlayın: sorunu özetleyin, yeniden oluşturma adımlarını yazın ve beklenen ile gerçekleşen sonucu açıklayın. Gerçek adınız gerekli değildir.</p>
+<div class="contact-grid"><article class="contact-card"><h3>Herkese açık hata bildirimi (GitHub Issues)</h3>
+<p>Herkese açık kayıtlarda kişisel bilgi, PDF dosyaları, dosya adları veya ekran görüntüleri paylaşmayın.</p>
+<a class="button" href="https://github.com/tyamada/MihirakiPDFViewer/issues" rel="noopener">Herkese açık hata bildirimi (GitHub Issues)</a></article>
+<article class="contact-card"><h3>Özel sorular (e-posta)</h3>
+<p>Ekran görüntülerini yalnızca yazılı açıklama yetersiz olduğunda aşağıdaki adrese gönderin. Göndermeden önce PDF içeriğini, dosya adlarını, isimleri ve bildirimleri gizleyin.</p>
+<a class="button secondary" href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a></article></div>
+<p>Tanılama sonuçları veya günlük eklerseniz göndermeden önce içeriği ve alıcıyı kontrol edin. Hiçbir şey otomatik gönderilmez.</p>
+<p>E-postaların ve destek kayıtlarının nasıl işlendiğini öğrenmek için <a href="privacy_tr.html#support-retention">destek verisi saklama politikasına</a> bakın.</p>
+</div></section>
+
+        <section class="section" id="updates" aria-labelledby="updates-title">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="updates-title">Sürüm Notları ve Güncellemeler</h2>
+                </div>
+                <div class="contact-grid">
+                    <article class="contact-card">
+                        <h3>GitHub Releases</h3>
+                        <p>Yayın sonrası sürüm notlarını ve bilinen sorunları inceleyin.</p>
+                        <a class="button secondary" href="https://github.com/tyamada/MihirakiPDFViewer/releases" rel="noopener">Releases’ı Aç</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+<section class="section" id="privacy-access">
+    <div class="container">
+        <h2>Gizlilik Politikası</h2>
+        <p>Gizlilik Politikası’na satın alma veya oturum açma gerekmeden Ayarlar’ın üst kısmından ve Uygulama Bilgileri’nden ulaşabilirsiniz.</p>
+    </div>
+</section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <small>&copy; 2026 Takuma Yamada. All rights reserved.</small>
+            <div class="footer-links">
+                <a href="https://tyamada.github.io/manga-prompt-kit/samples/en/">Örnek PDF’ler</a>
+                <a href="index_tr.html">Ana Sayfa</a>
+                <a href="support_tr.html">Destek</a>
+                <a href="privacy_tr.html">Gizlilik Politikası</a>
+                <a href="README.md">README</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
