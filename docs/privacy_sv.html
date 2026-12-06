@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Integritetspolicy för Mihiraki: Dubbelsidig PDF på iPhone och iPad.">
+    <title>MihirakiPDFViewer Integritetspolicy</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #172033;
+            --muted: #607085;
+            --line: #d7e0ea;
+            --accent: #1f61c4;
+            --accent-dark: #184b96;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.75;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .site-header {
+            position: static;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(18px);
+            background: rgba(244, 247, 251, 0.88);
+            border-bottom: 1px solid rgba(215, 224, 234, 0.8);
+        }
+
+        .nav,
+        .container,
+        .footer-inner {
+            width: min(1040px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 68px;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0;
+        }
+
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 72px 0 54px;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+            line-height: 1.12;
+            letter-spacing: 0;
+        }
+
+        .lead {
+            max-width: 760px;
+            margin: 20px 0 0;
+            color: var(--muted);
+            font-size: 1.08rem;
+        }
+
+        .section {
+            padding: 58px 0;
+            border-top: 1px solid rgba(215, 224, 234, 0.72);
+        }
+
+        .section:nth-child(even) {
+            background: var(--surface);
+        }
+
+        .section-heading {
+            margin-bottom: 24px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.6rem, 3vw, 2.35rem);
+            line-height: 1.25;
+            letter-spacing: 0;
+        }
+
+        .section-heading p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .summary-grid,
+        .policy-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .summary-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .policy-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .card,
+        .notice {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 22px;
+        }
+
+        .section:nth-child(even) .card,
+        .section:nth-child(even) .notice {
+            background: var(--surface-soft);
+        }
+
+        .card h3,
+        .notice h3 {
+            margin: 0 0 12px;
+            font-size: 1.16rem;
+            letter-spacing: 0;
+        }
+
+        .card p,
+        .notice p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .card ul,
+        .notice ul {
+            margin: 10px 0 0;
+            padding-left: 1.2em;
+            color: var(--muted);
+        }
+
+        .card li + li,
+        .notice li + li {
+            margin-top: 6px;
+        }
+
+        .language-switcher {
+            min-height: 36px;
+            padding: 0 34px 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            margin-top: 16px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .site-footer {
+            padding: 30px 0;
+            color: var(--muted);
+            border-top: 1px solid rgba(215, 224, 234, 0.9);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .site-header {
+                position: static;
+            }
+
+            .nav {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 14px 0;
+            }
+
+            .nav-links,
+            .footer-inner {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .summary-grid,
+            .policy-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero,
+            .section {
+                padding: 46px 0;
+            }
+        }
+
+        /* Keep text and controls reachable at narrow widths and larger text sizes. */
+        body { overflow-wrap: anywhere; }
+        .nav, .nav-links, .brand, .hero-actions { flex-wrap: wrap; }
+        .nav > *, .nav-links > *, .brand > *, .hero > *, .hero-inner > *,
+        .download > *, .footer-inner > *, .container > *,
+        .feature-grid > *, .problem-grid > *, .usecase-grid > *,
+        .summary-grid > *, .policy-grid > * { min-width: 0; }
+        .brand img { flex-shrink: 0; }
+        .language-switcher { max-width: 100%; min-width: 0; }
+        .button { max-width: 100%; white-space: normal; text-align: center; padding-top: 10px; padding-bottom: 10px; }
+        img { max-width: 100%; }
+        .release-preview { width: min(1040px, calc(100% - 32px)); margin: 24px auto; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+        .release-preview h2 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.4; }
+        .release-preview p { margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Huvudnavigering">
+            <a class="brand" href="index_sv.html">
+                <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="" width="38" height="38">
+                <span>MihirakiPDFViewer</span>
+            </a>
+            <div class="nav-links" aria-label="Sidlänkar">
+                <a href="#summary">Sammanfattning</a>
+                <a href="#policy">Datahantering</a>
+                <a href="#contact">Kontakt</a>
+                <a href="support_sv.html">Support</a>
+                <select class="language-switcher" aria-label="Språk" onchange="if (this.value) window.location.href = this.value;">
+                    <option value="privacy.html">English</option>
+                    <option value="privacy_fr.html">French</option>
+                    <option value="privacy_de.html">German</option>
+                    <option value="privacy_it.html">Italiano</option>
+                    <option value="privacy_pt.html">Portuguese</option>
+                    <option value="privacy_es.html">Spanish</option>
+                    <option value="privacy_ja.html">日本語</option>
+                    <option value="privacy_zh-Hans.html">简体中文</option>
+                    <option value="privacy_zh-Hant.html">繁體中文</option>
+                    <option value="privacy_ko.html">한국어</option>
+                    <option value="privacy_vi.html">Tiếng Việt</option>
+                    <option value="privacy_fil.html">Filipino</option>
+                    <option value="privacy_ne.html">नेपाली</option>
+                    <option value="privacy_id.html">Bahasa Indonesia</option>
+                    <option value="privacy_th.html">ไทย</option>
+                    <option value="privacy_nl.html">Nederlands</option>
+                    <option value="privacy_pl.html">Polski</option>
+                    <option value="privacy_ar.html">العربية</option>
+                    <option value="privacy_sv.html" selected>Svenska</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="release-preview" id="release-preview-notice" aria-labelledby="release-preview-heading">
+            <h2 id="release-preview-heading">Version 1.1.10 är nu tillgänglig</h2>
+            <p>Version 1.1.10 finns i App Store i 75 länder och regioner i Asien, Nord- och Sydamerika, Mellanöstern, Afrika, Oceanien och Europa.</p>
+        </aside>
+
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Integritetspolicy</p>
+                <h1>Integritetspolicy</h1>
+                <p class="lead">
+                    MihirakiPDFViewer är en app för bekväm PDF-läsning på din enhet.
+                    Den här sidan förklarar vilken information appen hanterar och hur den används.
+                </p>
+            </div>
+        </section>
+
+        <section id="summary" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Sammanfattning</h2>
+                    <p>Grundläggande principer för integritet i appen.</p>
+                </div>
+                <div class="summary-grid">
+                    <article class="card">
+                        <h3>PDF-innehåll skickas inte</h3>
+                        <p>Visning, sökning och sidtolkning av valda PDF-filer sker lokalt på enheten.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Inga annonser eller analys-SDK:er</h3>
+                        <p>Appen innehåller inga tredjeparts-SDK:er för annonser eller spårning.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Köp hanteras av Apple</h3>
+                        <p>Köp i appen sker via Apple StoreKit. Appen tar inte emot betalningsuppgifter.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="policy" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Information som hanteras av appen</h2>
+                    <p>Vilka uppgifter som används av respektive funktion.</p>
+                </div>
+                <div class="policy-grid">
+                    <article class="card">
+                        <h3>PDF-filer</h3>
+                        <p>Appen öppnar PDF-filer som du väljer i filväljaren för visning och sökning.</p>
+                        <ul>
+                            <li>PDF-filer laddas inte upp till externa servrar.</li>
+                            <li>Filer från iCloud Drive läses in enligt Apples systemfunktioner.</li>
+                            <li>PDF-lösenord används enbart för att låsa upp dokumentet.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Appinställningar</h3>
+                        <p>Inställningar för visning, omslagssida, tvåsidig vy och appikon kan sparas lokalt.</p>
+                        <ul>
+                            <li>Inställningarna används för att återställa dina val.</li>
+                            <li>Inställningar skickas inte till utvecklarens server.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Sökord</h3>
+                        <p>Text som du skriver i PDF-sökningen används endast lokalt i det öppna dokumentet.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Köp i appen</h3>
+                        <p>Köpstatus för stöd används för att låsa upp alternativa appikoner.</p>
+                        <ul>
+                            <li>Betalningar hanteras av Apple.</li>
+                            <li>Utvecklaren får inga kortnummer eller betalningsuppgifter.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Supportärenden</h3>
+                        <p>När du kontaktar support via GitHub Issues eller e-post används uppgifterna du skickar för att svara och felsöka.</p>
+                        <ul>
+                            <li>Skicka inte PDF-filer eller deras innehåll.</li>
+                            <li>Enhetsmodell, OS-version och steg för att återskapa problemet hjälper vid felsökning.</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Delning med tredje part</h3>
+                        <p>Information som du själv delar eller skickar till support går till den mottagare du väljer. Appen skickar inte automatiskt diagnostikrapporter till utvecklaren.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Säkerhet</h2>
+                    <p>PDF-filer och inställningar hanteras endast i den utsträckning som krävs för appens funktioner.</p>
+                </div>
+                <article class="notice">
+                    <h3>Data som du själv hanterar</h3>
+                    <p>PDF-filer och lösenord hanteras av din enhet eller iCloud Drive. Aktivera lösenkod och biometri på enheten vid känsliga dokument.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Ändringar i policyn</h2>
+                    <p>Integritetspolicyn kan uppdateras vid behov.</p>
+                </div>
+                <article class="notice">
+                    <h3>Information om ändringar</h3>
+                    <p>Väsentliga ändringar meddelas på denna sida eller i appen.</p>
+                </article>
+            </div>
+        </section>
+
+<section class="section" id="diagnostics">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Lokal diagnostik och apploggar</h2>
+            <p>Diagnostikresultat hålls i minnet på den aktuella skärmen. Delade loggar omfattar upp till 2 000 poster från de senaste 24 timmarna och innehåller inga personuppgifter eller dokumentinnehåll. Rapporter skickas aldrig automatiskt.</p>
+        </div>
+    </div>
+</section>
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Kontakt</h2>
+                    <p>Kontakta supporten vid frågor om integritet eller radering av uppgifter.</p>
+                </div>
+                <article class="notice">
+                    <h3>Kontaktväg</h3>
+                    <p>För privata ärenden, mejla <a href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a>. GitHub Issues är offentligt — dela inte personuppgifter eller PDF-innehåll där.</p>
+                    <a class="button" href="support_sv.html#contact">Öppna supportsidan</a>
+                </article>
+            </div>
+        </section>
+
+<section class="section" id="privacy-access">
+    <div class="container">
+        <h2>Integritetspolicy</h2>
+        <p>Integritetspolicyn är tillgänglig högst upp i Inställningar och under Appinformation utan att öppna en PDF eller göra ett köp.</p>
+        <p data-policy-topic="local-retention">Visning och sökning i PDF sker lokalt. För att radera all lokal appdata, avinstallera appen via systeminställningarna på din enhet.</p>
+    </div>
+</section>
+<section class="section" id="sample-catalog-network"><div class="container"><p data-policy-topic="sample-catalog-network" style="overflow-wrap:anywhere">När du öppnar listan med exempel-PDF:er hämtar appen den senaste katalog-JSON-filen från raw.githubusercontent.com och laddar endast ner PDF-filer från GitHub Releases när du själv väljer det. Dessa tjänster kan ta emot din IP-adress och förfrågningsinformation.</p></div></section>
+    <section class="section" id="support-retention"><div class="container">
+<h2>Supportdata och lagringstid</h2>
+<p>Information som skickas till supporten används enbart för att svara, undersöka problem och förbättra appen. Ditt riktiga namn krävs inte.</p>
+<h3>Raderingsschema</h3>
+<p>A. Ursprungliga e-postmeddelanden och felsökningsbilder: efter avslutat ärende påbörjas radering efter cirka 60 dagar och slutförs inom 90 dagar. Begäran om tidigare radering hanteras skyndsamt.</p>
+<p>B. Ärendeanteckningar och referenser: raderas inom 90 dagar efter att källdata raderats.</p>
+<p>C. Anonymiserade förbättringsanteckningar innehåller endast orsaker och åtgärder utan uppgifter som kan identifiera avsändaren.</p>
+<p>Vid frågor eller begäran om radering, mejla <a href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a>.</p>
+</div></section>
+</main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>&copy; 2026 Takuma Yamada. All rights reserved.</span>
+            <div class="footer-links" aria-label="Sidfotslänkar">
+                <a href="index_sv.html">Start</a>
+                <a href="support_sv.html">Support</a>
+                <a href="privacy_sv.html">Integritetspolicy</a>
+                <a href="README.md">README</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

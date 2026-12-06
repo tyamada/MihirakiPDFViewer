@@ -111,6 +111,12 @@
             "state": "translated",
             "value": "Mihiraki: قارئ PDF صفحتين"
           }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Dubbelsidig PDF"
+          }
         }
       }
     },
@@ -224,6 +230,12 @@
             "state": "translated",
             "value": "MihirakiPDF"
           }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
         }
       }
     },
@@ -298,6 +310,12 @@
           }
         },
         "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "sv": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"
