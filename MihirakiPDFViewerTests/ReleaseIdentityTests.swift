@@ -4,10 +4,11 @@ import UIKit
 @testable import MihirakiPDFViewer
 
 struct ReleaseIdentityTests {
-    private let locales = ["ar", "de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ne", "nl", "pl", "pt-BR", "sv", "th", "tr", "vi", "zh-Hans", "zh-Hant"]
+    private let locales = ["ar", "da", "de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "nb", "ne", "nl", "pl", "pt-BR", "sv", "th", "tr", "vi", "zh-Hans", "zh-Hant"]
     // Adopted Android naming policy; expectations are independent of the catalogs.
     private let displayNames = [
         "ar": "Mihiraki: قارئ PDF صفحتين",
+        "da": "Mihiraki: Tosidet PDF-læser",
         "de": "Mihiraki: Doppelseitiger PDF-Reader",
         "en": "Mihiraki: Two-Page PDF Reader",
         "es": "Mihiraki: Lector PDF de Doble Página",
@@ -16,6 +17,7 @@ struct ReleaseIdentityTests {
         "it": "Mihiraki: PDF Doppia Pagina",
         "ja": "見開きPDFビューア",
         "ko": "미히라키 PDF 뷰어",
+        "nb": "Mihiraki: Tosidig PDF-leser",
         "nl": "Mihiraki: Dubbele PDF-lezer",
         "pl": "Mihiraki: Czytnik PDF 2 str.",
         "pt-BR": "Mihiraki: Leitor PDF Duplo",
@@ -53,6 +55,8 @@ struct ReleaseIdentityTests {
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["pl", "ja", "en"]).first == "pl")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["sv", "ja", "en"]).first == "sv")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["tr", "ja", "en"]).first == "tr")
+        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["nb", "ja", "en"]).first == "nb")
+        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["da", "ja", "en"]).first == "da")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["cs", "ja", "en"]).first == "ja")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["it", "ja", "en"]).first == "it")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["de", "ja", "en"]).first == "de")

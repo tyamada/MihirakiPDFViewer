@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="nb">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mihiraki: Tosidig PDF-leser er en enkel PDF-leser for bøker, tegneserier, manga og dokumenter på iPhone og iPad med støtte for både venstre-til-høyre og høyre-til-venstre.">
+    <title>Mihiraki: Tosidig PDF-leser — Enkeltside- og tosidig PDF-leser</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #172033;
+            --muted: #607085;
+            --line: #d7e0ea;
+            --accent: #1f61c4;
+            --accent-dark: #184b96;
+            --shadow: 0 18px 50px rgba(23, 32, 51, 0.14);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        .site-header {
+            position: static;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(18px);
+            background: rgba(244, 247, 251, 0.86);
+            border-bottom: 1px solid rgba(215, 224, 234, 0.8);
+        }
+
+        .nav {
+            width: min(1120px, calc(100% - 32px));
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 68px;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            letter-spacing: 0;
+            text-decoration: none;
+        }
+
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+        }
+
+        .language-switcher {
+            min-height: 36px;
+            padding: 0 34px 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .button.secondary {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        main {
+            overflow: visible;
+        }
+
+        .hero {
+            width: min(1120px, calc(100% - 32px));
+            min-height: calc(100vh - 68px);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(320px, 440px);
+            align-items: center;
+            gap: 58px;
+            padding: 58px 0 40px;
+        }
+
+        .hero-copy {
+            max-width: 620px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            margin: 0 0 18px;
+            color: var(--accent-dark);
+            font-size: 0.94rem;
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.6rem, 6vw, 5.1rem);
+            line-height: 1.08;
+            letter-spacing: 0;
+        }
+
+        .hero-copy p {
+            margin: 22px 0 0;
+            color: var(--muted);
+            font-size: clamp(1.02rem, 2.2vw, 1.25rem);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 32px;
+        }
+
+        .hero-media {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .phone-shot {
+            width: min(100%, 390px);
+            height: auto;
+            border-radius: 28px;
+            box-shadow: var(--shadow);
+        }
+
+        .section {
+            padding: 76px 0;
+            border-top: 1px solid rgba(215, 224, 234, 0.72);
+        }
+
+        .section:nth-child(even) {
+            background: var(--surface);
+        }
+
+        .container {
+            width: min(1120px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .section-heading {
+            max-width: 720px;
+            margin-bottom: 34px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            line-height: 1.2;
+            letter-spacing: 0;
+        }
+
+        .section-heading p {
+            margin: 14px 0 0;
+            color: var(--muted);
+            font-size: 1.04rem;
+        }
+
+        .problem-grid,
+        .feature-grid,
+        .usecase-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .panel,
+        .feature,
+        .usecase {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 24px;
+        }
+
+        .section:nth-child(even) .panel,
+        .section:nth-child(even) .feature,
+        .section:nth-child(even) .usecase {
+            background: var(--surface-soft);
+        }
+
+        .panel h3,
+        .feature h3,
+        .usecase h3 {
+            margin: 0 0 10px;
+            font-size: 1.16rem;
+            letter-spacing: 0;
+        }
+
+        .panel p,
+        .feature p,
+        .usecase p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .feature-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            margin-bottom: 16px;
+            border-radius: 8px;
+            background: var(--accent);
+            color: #fff;
+            font-weight: 800;
+        }
+
+        .screenshots {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+            align-items: start;
+        }
+
+        .screenshot-item {
+            margin: 0;
+        }
+
+        .screenshot-item img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid var(--line);
+            box-shadow: 0 12px 32px rgba(23, 32, 51, 0.12);
+        }
+
+        .screenshot-item figcaption {
+            margin-top: 10px;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .download {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            align-items: center;
+            gap: 28px;
+            padding: 34px;
+            background: var(--text);
+            color: #fff;
+            border-radius: 8px;
+        }
+
+        .download h2 {
+            margin: 0;
+            font-size: clamp(1.55rem, 3vw, 2.2rem);
+        }
+
+        .download p {
+            margin: 8px 0 0;
+            color: rgba(255, 255, 255, 0.74);
+        }
+
+        .download .button {
+            border-color: #fff;
+            background: #fff;
+            color: var(--text);
+        }
+
+        .site-footer {
+            padding: 34px 0;
+            color: var(--muted);
+            border-top: 1px solid var(--line);
+            background: var(--surface);
+        }
+
+        .footer-inner {
+            width: min(1120px, calc(100% - 32px));
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 860px) {
+            .site-header {
+                position: static;
+            }
+
+            .nav {
+                flex-wrap: wrap;
+                padding: 14px 0;
+            }
+
+            .nav-links,
+            .language-switcher {
+                max-width: 100%;
+            }
+
+            .nav-links > a {
+                display: none;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                min-height: auto;
+                padding-top: 42px;
+                gap: 38px;
+            }
+
+            .hero-media {
+                justify-content: flex-start;
+            }
+
+            .phone-shot {
+                width: min(100%, 330px);
+            }
+
+            .problem-grid,
+            .feature-grid,
+            .usecase-grid,
+            .screenshots,
+            .download {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 56px 0;
+            }
+        }
+
+        /* Keep text and controls reachable at narrow widths and larger text sizes. */
+        body { overflow-wrap: anywhere; }
+        .nav, .nav-links, .brand, .hero-actions { flex-wrap: wrap; }
+        .nav > *, .nav-links > *, .brand > *, .hero > *, .hero-inner > *,
+        .download > *, .footer-inner > *, .container > *,
+        .feature-grid > *, .problem-grid > *, .usecase-grid > *,
+        .summary-grid > *, .policy-grid > * { min-width: 0; }
+        .brand img { flex-shrink: 0; }
+        .language-switcher { max-width: 100%; min-width: 0; }
+        .button { max-width: 100%; white-space: normal; text-align: center; padding-top: 10px; padding-bottom: 10px; }
+        img { max-width: 100%; }
+        .release-preview { width: min(1040px, calc(100% - 32px)); margin: 24px auto; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+        .release-preview h2 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.4; }
+        .release-preview p { margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Hovednavigasjon">
+            <a class="brand" href="index_nb.html">
+                <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="" width="38" height="38">
+                <span>MihirakiPDFViewer</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Funksjoner</a>
+                <a href="#screenshots">Skjermbilder</a>
+                <a href="#samples">Eksempel-PDF-er</a>
+                <a href="#download">Last ned</a>
+                <select class="language-switcher" aria-label="Språk" onchange="if (this.value) window.location.href = this.value;">
+                    <option value="index.html">English</option>
+                    <option value="index_fr.html">French</option>
+                    <option value="index_de.html">German</option>
+                    <option value="index_it.html">Italiano</option>
+                    <option value="index_pt.html">Portuguese</option>
+                    <option value="index_es.html">Spanish</option>
+                    <option value="index_ja.html">日本語</option>
+                    <option value="index_zh-Hans.html">简体中文</option>
+                    <option value="index_zh-Hant.html">繁體中文</option>
+                    <option value="index_ko.html">한국어</option>
+                    <option value="index_vi.html">Tiếng Việt</option>
+                    <option value="index_fil.html">Filipino</option>
+                    <option value="index_ne.html">नेपाली</option>
+                    <option value="index_id.html">Bahasa Indonesia</option>
+                    <option value="index_th.html">ไทย</option>
+                    <option value="index_nl.html">Nederlands</option>
+                    <option value="index_pl.html">Polski</option>
+                    <option value="index_ar.html">العربية</option>
+                    <option value="index_sv.html">Svenska</option>
+                    <option value="index_tr.html">Türkçe</option>
+                    <option value="index_nb.html" selected>Norsk (bokmål)</option>
+                    <option value="index_da.html">Dansk</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="release-preview" id="release-preview-notice" aria-labelledby="release-preview-heading">
+            <h2 id="release-preview-heading">Versjon 1.1.11 er nå tilgjengelig</h2>
+            <p>Versjon 1.1.11 er tilgjengelig i App Store i 100 land og regioner i Asia, Nord- og Sør-Amerika, Midtøsten, Afrika, Oseania og Europa.</p>
+        </aside>
+
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">PDF-leser for oppslag og høyre-til-venstre-bøker</p>
+                <h1>Les tosidige PDF-filer i sin naturlige rekkefølge.</h1>
+                <p>Mihiraki: Tosidig PDF-leser er en ren og enkel PDF-leser laget for bøker, tegneserier, manga og dokumenter på iPhone og iPad. Appen leser sidelayout og leseretning og lar deg bytte sømløst mellom enkeltside og oppslag.</p>
+                <div class="hero-actions">
+                    <a class="button" href="#download">Last ned</a>
+                    <a class="button secondary" href="#screenshots">Skjermbilder</a>
+                </div>
+            </div>
+            <div class="hero-media" aria-label="Skjermbilde av MihirakiPDFViewer">
+                <img class="phone-shot" src="assets/screenshots/iphone/02_spread_r2l_en.png" srcset="assets/screenshots/iphone/02_spread_r2l_en.png 2622w, assets/screenshots/ipad/02_spread_r2l_en.png 2752w" sizes="(min-width: 900px) 360px, 330px" alt="MihirakiPDFViewer som viser en PDF i tosidig visning">
+            </div>
+        </section>
+
+        <section class="section" id="solution">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Slutt på forvirrende siderekkefølge.</h2>
+                    <p>Vanlige PDF-lesere viser ikke alltid høyre-til-venstre-bøker eller tosidige oppslag riktig. MihirakiPDFViewer leser dokumentets innstillinger og viser sidene i naturlig rekkefølge.</p>
+                </div>
+                <div class="problem-grid">
+                    <article class="panel"><h3>Problemet</h3><p>Høyrebundne PDF-filer kan vise sider eller sveipebevegelser i feil rekkefølge.</p></article>
+                    <article class="panel"><h3>Løsningen</h3><p>Appen gjenkjenner leseretning og layout og parer sidene naturlig.</p></article>
+                    <article class="panel"><h3>Skarpe detaljer</h3><p>Zoom, søk, høy kvalitet og skarphet gjør liten tekst lett å lese.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Hovedfunksjoner</h2>
+                    <p>De viktigste verktøyene for PDF-lesing i et oversiktlig grensesnitt.</p>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature"><div class="feature-badge">1</div><h3>Venstre→høyre og høyre→venstre</h3><p>Tilpasser sideblading mellom L2R og R2L basert på PDF-innstillingene og åpner R2L-dokumenter på første side.</p></article>
+                    <article class="feature"><div class="feature-badge">2</div><h3>Enkeltside og tosidig visning</h3><p>Viser én side om gangen i stående modus, også på brede iPad-skjermer. Slå av valget for å beholde oppslag i stående retning.</p></article>
+                    <article class="feature"><div class="feature-badge">3</div><h3>Søk og zoom</h3><p>Søk etter tekst i PDF-en og knip for å zoome inn på detaljer.</p></article>
+                    <article class="feature"><div class="feature-badge">4</div><h3>Passordbeskyttede PDF-er</h3><p>Åpne PDF-filer som krever brukerpassord og les direkte etter opplåsing.</p></article>
+                    <article class="feature"><div class="feature-badge">5</div><h3>Innholdsfortegnelse</h3><p>Åpne dokumentets innholdsfortegnelse rett i leseren og hopp til ønsket kapittel.</p></article>
+                </div>
+            </div>
+        </section>
+
+<section class="section" id="diagnostics">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Lokal diagnostikk og applogger</h2>
+            <p>Åpne Diagnostikk i Innstillinger for å kjøre kontroller av app, minne og PDF-gjengivelse eller se applogger. Logger inneholder aldri personopplysninger, dokumentinnhold, filnavn eller passord, og poster eldre enn 24 timer slettes ved lesing eller registrering. Ingenting sendes automatisk.</p>
+        </div>
+    </div>
+</section>
+        <section class="section" id="screenshots">
+            <div class="container">
+                <div class="section-heading"><h2>Skjermbilder</h2></div>
+                <div class="screenshots">
+                    <figure class="screenshot-item"><img src="assets/screenshots/iphone/01_fullscreen_pdf_en.png" srcset="assets/screenshots/iphone/01_fullscreen_pdf_en.png 2622w, assets/screenshots/ipad/01_fullscreen_pdf_en.png 2752w" sizes="(min-width: 900px) 264px, 100vw" alt="Fullskjerm for fokusert lesing"><figcaption>Fullskjerm for fokusert lesing</figcaption></figure>
+                    <figure class="screenshot-item"><img src="assets/screenshots/iphone/03_search_en.png" srcset="assets/screenshots/iphone/03_search_en.png 2622w, assets/screenshots/ipad/03_search_en.png 2752w" sizes="(min-width: 900px) 264px, 100vw" alt="Søk etter tekst i PDF-filer"><figcaption>Søk etter tekst i PDF-filer</figcaption></figure>
+                    <figure class="screenshot-item"><img src="assets/screenshots/iphone/05_display_settings_en.png" srcset="assets/screenshots/iphone/05_display_settings_en.png 1206w, assets/screenshots/ipad/05_display_settings_en.png 820w" sizes="(min-width: 900px) 264px, 100vw" alt="Innstillinger for oppslag og omslag"><figcaption>Innstillinger for oppslag og omslag</figcaption></figure>
+                    <figure class="screenshot-item"><img src="assets/screenshots/iphone/07_password_en.png" srcset="assets/screenshots/iphone/07_password_en.png 2622w, assets/screenshots/ipad/07_password_en.png 2752w" sizes="(min-width: 900px) 264px, 100vw" alt="Støtte for passordbeskyttede PDF-er"><figcaption>Støtte for passordbeskyttede PDF-er</figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="usecases">
+            <div class="container">
+                <div class="section-heading"><h2>Bruksområder</h2><p>For alle som ønsker komfortabel PDF-lesing i enkeltside eller oppslag på iPhone og iPad.</p></div>
+                <div class="usecase-grid">
+                    <article class="usecase"><h3>Les manga og bøker</h3><p>Bla naturlig i høyrebundne bøker og serier.</p></article>
+                    <article class="usecase"><h3>Se tegneserier og dokumenter i oppslag</h3><p>Vis motstående sider sammen i tosidig visning.</p></article>
+                    <article class="usecase"><h3>Finn innhold raskt</h3><p>Bruk søk og zoom for å nå riktig avsnitt med én gang.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="samples">
+<div class="container"><div class="section-heading"><h2>Eksempel-PDF-er</h2></div><p><a class="button" href="https://tyamada.github.io/manga-prompt-kit/samples/en/">Eksempel-PDF-er</a></p></div>
+</section>
+
+        <section class="section" id="sample-license">
+            <div class="container">
+                <h2>Lisens for eksempel-PDF-er</h2>
+                <p>THE TRY-IT CLUB EPISODE 1 THE BREAK-TIME MAP (English)<br>THE TRY-IT CLUB EPISODE 2 ROOM TO GROW (English)<br>THE TRY-IT CLUB EPISODE 3 (English)<br>© 2026 Komairo Hiyori</p>
+                <p>Delene av dette verket som dekkes av utgiverens opphavsrett er lisensiert under Creative Commons Navngivelse 4.0 Internasjonal (CC BY 4.0).<br><a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></p>
+                <p>Ved gjenbruk må du oppgi tittel, opphavsperson «Komairo Hiyori», kilde og lisenslenke samt angi eventuelle endringer.</p>
+                <p>Generativ AI ble brukt til å lage og oversette tekst og bilder. Tredjepartsmateriale følger egne lisenser.</p>
+            </div>
+        </section>
+
+        <section class="section" id="download">
+            <div class="container">
+                <div class="download">
+                    <div><h2>Prøv MihirakiPDFViewer</h2><p>Tilgjengelig i App Store for iPhone og iPad.</p></div>
+                    <a class="button" href="https://apps.apple.com/app/id6802023530" aria-label="Last ned i App Store">Last ned i App Store</a>
+                </div>
+            </div>
+        </section>
+
+<section class="section" id="privacy-access">
+    <div class="container">
+        <h2>Personvernerklæring</h2>
+        <p>Personvernerklæringen er tilgjengelig øverst i Innstillinger og i Appinformasjon uten å åpne en PDF eller gjøre et kjøp.</p>
+        <p>Tilgjengelig lagringsplass vises kun lokalt og utelates fra delte diagnostikkresultater.</p>
+    </div>
+</section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <small>&copy; 2026 Takuma Yamada. All rights reserved.</small>
+            <div class="footer-links">
+                <a href="support_nb.html">Støtte</a>
+                <a href="privacy_nb.html">Personvernerklæring</a>
+                <a href="#sample-license">Lisens for eksempel-PDF-er (CC BY 4.0)</a>
+                <a href="https://qiita.com/tyamada22/stocks/d4e7a344a6c04dc1115f">Qiita</a>
+                <a href="README.md">README</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

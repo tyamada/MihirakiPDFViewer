@@ -123,6 +123,18 @@
             "state": "translated",
             "value": "Mihiraki: Çift Sayfa PDF"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Tosidig PDF-leser"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Tosidet PDF-læser"
+          }
         }
       }
     },
@@ -248,6 +260,18 @@
             "state": "translated",
             "value": "MihirakiPDF"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
         }
       }
     },
@@ -334,6 +358,18 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "da": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"

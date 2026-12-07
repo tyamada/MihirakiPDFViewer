@@ -33,6 +33,18 @@
             "state": "translated",
             "value": ""
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
         }
       }
     },
@@ -111,6 +123,18 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "da": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@: %2$@"
@@ -228,6 +252,18 @@
             "state": "translated",
             "value": "%1$@: %2$lld"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
         }
       }
     },
@@ -306,6 +342,18 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "da": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld / %2$lld"
@@ -416,6 +464,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "GitHub hesabı gereklidir. Gönderdiğiniz bilgiler herkese açık olarak görünebilir."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En GitHub-konto kreves. Informasjonen du sender inn kan bli offentlig synlig."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En GitHub-konto er påkrævet. Oplysningerne, du indsender, kan blive offentligt synlige."
           }
         }
       }
@@ -541,6 +601,18 @@
             "state": "translated",
             "value": "Yalnızca metinle sorun yeniden oluşturulamıyor ve bir görsel gerekiyorsa, ekran görüntüleri yalnızca tyamada.support@gmail.com adresine gönderilen özel e-posta ile kabul edilir."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skjermbilder godtas kun via privat e-post til tyamada.support@gmail.com når tekst alene ikke kan gjenskape problemet og et bilde er nødvendig."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skærmbilleder modtages kun via privat e-mail til tyamada.support@gmail.com, når tekst alene ikke kan genskabe problemet, og et billede er nødvendigt."
+          }
         }
       }
     },
@@ -646,6 +718,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sorunun kısa bir özeti"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En kort oppsummering av problemet"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En kort opsummering af problemet"
           }
         }
       }
@@ -753,6 +837,18 @@
             "state": "translated",
             "value": "Tüm testler başarılı oldu."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle tester ble bestått."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle tests bestod."
+          }
         }
       }
     },
@@ -858,6 +954,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uygulama"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App"
           }
         }
       }
@@ -965,6 +1073,18 @@
             "state": "translated",
             "value": "Uygulama Bilgileri"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appinformasjon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appoplysninger"
+          }
         }
       }
     },
@@ -1070,6 +1190,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uygulama Günlükleri"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applogger"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applogge"
           }
         }
       }
@@ -1177,6 +1309,18 @@
             "state": "translated",
             "value": "Uygulama bilgileri"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appinformasjon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appoplysninger"
+          }
         }
       }
     },
@@ -1283,6 +1427,18 @@
             "state": "translated",
             "value": "Uygulama sürümü"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appversjon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appversion"
+          }
         }
       }
     },
@@ -1388,6 +1544,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uygulama sürümü: %@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appversjon: %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appversion: %@"
           }
         }
       }
@@ -1501,6 +1669,18 @@
             "state": "translated",
             "value": "Uygulama sürümü: %1$@ (%2$@)"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appversjon: %1$@ (%2$@)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appversion: %1$@ (%2$@)"
+          }
         }
       }
     },
@@ -1606,6 +1786,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kullanılabilir bellek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgjengelig minne"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgængelig hukommelse"
           }
         }
       }
@@ -1713,6 +1905,18 @@
             "state": "translated",
             "value": "Kullanılabilir bellek: %@"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgjengelig minne: %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgængelig hukommelse: %@"
+          }
         }
       }
     },
@@ -1819,6 +2023,18 @@
             "state": "translated",
             "value": "Kullanılabilir depolama"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgjengelig lagringsplass"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgængelig lagerplads"
+          }
         }
       }
     },
@@ -1924,6 +2140,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kullanılabilir depolama alanı okunamadı."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgjengelig lagringsplass kunne ikke leses."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgængelig lagerplads kunne ikke læses."
           }
         }
       }
@@ -2043,6 +2271,18 @@
             "state": "translated",
             "value": "Kullanılabilir depolama alanı yalnızca bu cihazda gösterilir ve paylaşılan tanılama sonuçlarına dahil edilmez."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgjengelig lagringsplass vises kun på denne enheten og utelates fra delte diagnostikkresultater."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilgængelig lagerplads vises kun på denne enhed og udelades fra delte diagnostikresultater."
+          }
         }
       }
     },
@@ -2148,6 +2388,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bildirmeden önce"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Før du rapporterer"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Før du rapporterer"
           }
         }
       }
@@ -2255,6 +2507,18 @@
             "state": "translated",
             "value": "Bronz Destekçi"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronsesupporter"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronzesupporter"
+          }
         }
       }
     },
@@ -2361,6 +2625,18 @@
             "state": "translated",
             "value": "Derleme"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bygg"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build"
+          }
         }
       }
     },
@@ -2466,6 +2742,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Önbellek depolaması"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bufferlagring"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachelager"
           }
         }
       }
@@ -2591,6 +2879,18 @@
             "state": "translated",
             "value": "Bir görsel e-postayla göndermeden önce PDF içeriğini, dosya adlarını, isimleri, bildirimleri ve inceleme için gerekmeyen diğer bilgileri gizleyin. Tanılama veya günlük eklerseniz göndermeden önce içeriği ve alıcıyı kontrol edin. Hiçbir şey otomatik olarak gönderilmez."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Før du sender et bilde på e-post, skjul PDF-innhold, filnavn, navn, varsler og annen informasjon som ikke trengs for feilsøkingen. Hvis du inkluderer diagnostikk eller logger, kontroller innholdet og mottakeren før du sender. Ingenting sendes automatisk."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Før du sender et billede via e-mail, skal du skjule PDF-indhold, filnavne, navne, notifikationer og andre oplysninger, der ikke er nødvendige for fejlfindingen. Hvis du vedlægger diagnostik eller logge, så gennemgå indholdet og modtageren før afsendelse. Intet sendes automatisk."
+          }
         }
       }
     },
@@ -2696,6 +2996,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rahat Okuma"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komfortabel lesing"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behagelig læsning"
           }
         }
       }
@@ -2803,6 +3115,18 @@
             "state": "translated",
             "value": "Telif Hakkı"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opphavsrett"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ophavsret"
+          }
         }
       }
     },
@@ -2909,6 +3233,18 @@
             "state": "translated",
             "value": "Cihaz Test Sonuçları"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhetstestresultater"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhedstestresultater"
+          }
         }
       }
     },
@@ -3009,6 +3345,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cihaz Testi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhetstesting"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhedstest"
           }
         }
       }
@@ -3116,6 +3464,18 @@
             "state": "translated",
             "value": "Cihaz Testleri"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhetstester"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhedstests"
+          }
         }
       }
     },
@@ -3217,6 +3577,18 @@
             "state": "translated",
             "value": "Cihaz adı"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhetsnavn"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhedsnavn"
+          }
         }
       }
     },
@@ -3317,6 +3689,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cihaz: %@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhet: %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhed: %@"
           }
         }
       }
@@ -3424,6 +3808,18 @@
             "state": "translated",
             "value": "Tanılama Araçları"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostikkverktøy"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostikværktøjer"
+          }
         }
       }
     },
@@ -3529,6 +3925,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tanılama bilgileri"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostikkinformasjon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostikoplysninger"
           }
         }
       }
@@ -3636,6 +4044,18 @@
             "state": "translated",
             "value": "Tanılama sonuçları ve günlükler, siz açıkça paylaşmadığınız sürece bu cihazda kalır."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostikkresultater og logger forblir på denne enheten med mindre du uttrykkelig deler dem."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostikresultater og logge forbliver på denne enhed, medmindre du udtrykkeligt deler dem."
+          }
         }
       }
     },
@@ -3741,6 +4161,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tanılama"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostikk"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostik"
           }
         }
       }
@@ -3866,6 +4298,18 @@
             "state": "translated",
             "value": "Yön"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retning"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retning"
+          }
         }
       }
     },
@@ -3990,6 +4434,18 @@
             "state": "translated",
             "value": "Herkese açık GitHub Issues üzerinde kişisel bilgi, PDF dosyaları veya içerikleri, dosya adları ya da ekran görüntüleri paylaşmayın."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikke legg ut personopplysninger, PDF-filer eller innholdet i dem, filnavn eller skjermbilder i offentlige GitHub Issues."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offentliggør ikke personoplysninger, PDF-filer eller deres indhold, filnavne eller skærmbilleder i offentlige GitHub Issues."
+          }
         }
       }
     },
@@ -4102,6 +4558,18 @@
             "state": "translated",
             "value": "Bitti"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ferdig"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Færdig"
+          }
         }
       }
     },
@@ -4207,6 +4675,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Süre: %lld ms"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varighet: %lld ms"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varighed: %lld ms"
           }
         }
       }
@@ -4314,6 +4794,18 @@
             "state": "translated",
             "value": "Başarısız"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mislyktes"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mislykkedes"
+          }
         }
       }
     },
@@ -4419,6 +4911,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Başlarken"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kom i gang"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kom i gang"
           }
         }
       }
@@ -4526,6 +5030,18 @@
             "state": "translated",
             "value": "Altın Destekçi"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gullsupporter"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guldsupporter"
+          }
         }
       }
     },
@@ -4632,6 +5148,18 @@
             "state": "translated",
             "value": "Yardım"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hjelp"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hjælp"
+          }
         }
       }
     },
@@ -4737,6 +5265,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sorunun ne sıklıkla oluştuğu"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hvor ofte problemet oppstår"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hvor ofte problemet opstår"
           }
         }
       }
@@ -4862,6 +5402,18 @@
             "state": "translated",
             "value": "Yazılı bir açıklamayla başlayın: sorunu özetleyin, yeniden oluşturma adımlarını yazın ve ne beklediğinizi ile gerçekte ne olduğunu açıklayın. Gerçek adınız gerekli değildir."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Begynn med en skriftlig beskrivelse: oppsummer problemet, oppgi trinn for å gjenskape det, og forklar hva du forventet og hva som faktisk skjedde. Ditt virkelige navn er ikke nødvendig."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start med en skriftlig beskrivelse: opsummer problemet, angiv trin til at genskabe det, og forklar hvad du forventede, og hvad der faktisk skete. Dit rigtige navn er ikke påkrævet."
+          }
         }
       }
     },
@@ -4968,6 +5520,18 @@
             "state": "translated",
             "value": "Raporunuza ekleyin"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inkluder i rapporten"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medtag i din rapport"
+          }
         }
       }
     },
@@ -5068,6 +5632,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Koyomi Destekçisi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi-supporter"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi-supporter"
           }
         }
       }
@@ -5175,6 +5751,18 @@
             "state": "translated",
             "value": "Son 24 saat"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siste 24 timer"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seneste 24 timer"
+          }
         }
       }
     },
@@ -5280,6 +5868,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lisans"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisens"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licens"
           }
         }
       }
@@ -5387,6 +5987,18 @@
             "state": "translated",
             "value": "Günlükler yükleniyor…"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laster inn logger…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indlæser logge…"
+          }
         }
       }
     },
@@ -5487,6 +6099,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yerel depolama"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokal lagring"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokalt lager"
           }
         }
       }
@@ -5612,6 +6236,18 @@
             "state": "translated",
             "value": "Alıcıyı ve gönderip göndermeyeceğinizi siz seçersiniz. Metni ve eklenen görselleri gözden geçirin. Destek mesajları talebinizle ilişkilendirilebilir; paylaşım onları anonim yapmaz."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg mottaker og om du vil sende. Gå gjennom teksten og eventuelle vedlagte bilder. Supportmeldinger kan knyttes til saken din; deling gjør dem ikke anonyme."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vælg modtager og om du vil sende. Gennemgå teksten og eventuelle tilføjede billeder. Supportbeskeder kan knyttes til din sag; deling gør dem ikke anonyme."
+          }
         }
       }
     },
@@ -5736,6 +6372,18 @@
             "state": "translated",
             "value": "Oluşturulan alanlar: uygulama ve işletim sistemi sürümleri, olay türleri, zaman damgaları, sayımlar ve işlem süreleri."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genererte felt: app- og OS-versjoner, hendelsestyper, tidsstempler, antall og behandlingstider."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genererede felter: app- og OS-versioner, hændelsestyper, tidsstempler, antal og behandlingstider."
+          }
         }
       }
     },
@@ -5841,6 +6489,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "24 saatten eski günlükler otomatik olarak silinir."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logger eldre enn 24 timer slettes automatisk."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logge ældre end 24 timer slettes automatisk."
           }
         }
       }
@@ -5948,6 +6608,18 @@
             "state": "translated",
             "value": "Eşleşmeler"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treff"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultater"
+          }
         }
       }
     },
@@ -6054,6 +6726,18 @@
             "state": "translated",
             "value": "MihirakiPDFViewer Uygulama Günlükleri"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDFViewer-applogger"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDFViewer-applogge"
+          }
         }
       }
     },
@@ -6151,6 +6835,18 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modell"
+          }
+        },
+        "da": {
           "stringUnit": {
             "state": "translated",
             "value": "Model"
@@ -6273,6 +6969,18 @@
             "state": "translated",
             "value": "Model tanımlayıcısı"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modellidentifikator"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelidentifikator"
+          }
         }
       }
     },
@@ -6390,6 +7098,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Model tanımlayıcısı: %@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modellidentifikator: %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelidentifikator: %@"
           }
         }
       }
@@ -6509,6 +7229,18 @@
             "state": "translated",
             "value": "Model adı"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modellnavn"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelnavn"
+          }
         }
       }
     },
@@ -6627,6 +7359,18 @@
             "state": "translated",
             "value": "Model adı: %@"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modellnavn: %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelnavn: %@"
+          }
         }
       }
     },
@@ -6724,6 +7468,18 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model: %@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modell: %@"
+          }
+        },
+        "da": {
           "stringUnit": {
             "state": "translated",
             "value": "Model: %@"
@@ -6834,6 +7590,18 @@
             "state": "translated",
             "value": "Ad"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navn"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navn"
+          }
         }
       }
     },
@@ -6939,6 +7707,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Henüz Rozet Yok"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen merker ennå"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen mærker endnu"
           }
         }
       }
@@ -7052,6 +7832,18 @@
             "state": "translated",
             "value": "İçindekiler Yok"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen innholdsfortegnelse"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen indholdsfortegnelse"
+          }
         }
       }
     },
@@ -7157,6 +7949,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Günlük yok"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen logger"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen logge"
           }
         }
       }
@@ -7282,6 +8086,18 @@
             "state": "translated",
             "value": "Oluşturulan alanlar: uygulama ve işletim sistemi sürümleri, olay türleri, zaman damgaları, sayımlar ve işlem süreleri."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genererte felt: app- og OS-versjoner, hendelsestyper, tidsstempler, antall og behandlingstider."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genererede felter: app- og OS-versioner, hændelsestyper, tidsstempler, antal og behandlingstider."
+          }
         }
       }
     },
@@ -7387,6 +8203,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kullanılamıyor"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikke tilgjengelig"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikke tilgængelig"
           }
         }
       }
@@ -7494,6 +8322,18 @@
             "state": "translated",
             "value": "OS sürümü"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS-versjon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS-version"
+          }
         }
       }
     },
@@ -7599,6 +8439,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "OS sürümü: %@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS-versjon: %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS-version: %@"
           }
         }
       }
@@ -7711,6 +8563,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "OS sürümü: %1$@ %2$@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS-versjon: %1$@ %2$@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS-version: %1$@ %2$@"
           }
         }
       }
@@ -7836,6 +8700,18 @@
             "state": "translated",
             "value": "Herkese açık hata bildirimi (GitHub Issues)"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offentlig feilrapport (GitHub Issues)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offentlig fejlrapport (GitHub Issues)"
+          }
         }
       }
     },
@@ -7941,6 +8817,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Açık Kaynak Lisansı"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisens for åpen kildekode"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open source-licens"
           }
         }
       }
@@ -8048,6 +8936,18 @@
             "state": "translated",
             "value": "PDF işleme"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-gjengivelse"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-gengivelse"
+          }
         }
       }
     },
@@ -8153,6 +9053,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sayfa"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Side"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Side"
           }
         }
       }
@@ -8260,6 +9172,18 @@
             "state": "translated",
             "value": "Sayfa"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sider"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sider"
+          }
         }
       }
     },
@@ -8366,6 +9290,18 @@
             "state": "translated",
             "value": "Başarılı"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestått"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestået"
+          }
         }
       }
     },
@@ -8471,6 +9407,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gizlilik"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personvern"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anonymitet"
           }
         }
       }
@@ -8589,6 +9537,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gizlilik Politikası"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personvernerklæring"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anonymitetspolitik"
           }
         }
       }
@@ -8714,6 +9674,18 @@
             "state": "translated",
             "value": "Özel sorular (e-posta)"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private henvendelser (e-post)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private henvendelser (e-mail)"
+          }
         }
       }
     },
@@ -8820,6 +9792,18 @@
             "state": "translated",
             "value": "Gizliliğinizi koruyun"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beskytt personvernet ditt"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beskyt dit privatliv"
+          }
         }
       }
     },
@@ -8925,6 +9909,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yenile"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppdater"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opdater"
           }
         }
       }
@@ -9050,6 +10046,18 @@
             "state": "translated",
             "value": "Sorun Bildir"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rapporter et problem"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rapporter et problem"
+          }
         }
       }
     },
@@ -9155,6 +10163,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sonuç: %@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultat: %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultat: %@"
           }
         }
       }
@@ -9262,6 +10282,18 @@
             "state": "translated",
             "value": "Sonuçlar"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultater"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultater"
+          }
         }
       }
     },
@@ -9368,6 +10400,18 @@
             "state": "translated",
             "value": "Saklama süresi: 24 saat"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppbevaringstid: 24 timer"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opbevaring: 24 timer"
+          }
         }
       }
     },
@@ -9468,6 +10512,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tanılama ekranından cihaz içi kontrolleri çalıştırın, gizlilik dostu günlükleri inceleyin ve sorun bildirimi için bilgileri hazırlayın."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjør kontroller på enheten, gå gjennom personvernvennlige logger og forbered informasjon til en feilrapport fra Diagnostikk-skjermen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kør kontroller på enheden, gennemse privatlivssikre logge og forbered oplysninger til en fejlrapport fra skærmen Diagnostik."
           }
         }
       }
@@ -9575,6 +10631,18 @@
             "state": "translated",
             "value": "Testleri tekrar çalıştır"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjør tester på nytt"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kør tests igen"
+          }
         }
       }
     },
@@ -9680,6 +10748,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu cihazda testleri çalıştır"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjør tester på denne enheten"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kør tests på denne enhed"
           }
         }
       }
@@ -9787,6 +10867,18 @@
             "state": "translated",
             "value": "Testler çalıştırılıyor…"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjører tester…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kører tests…"
+          }
         }
       }
     },
@@ -9892,6 +10984,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ayarlar Kılavuzu"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innstillingsveiledning"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indstillingsguide"
           }
         }
       }
@@ -9999,6 +11103,18 @@
             "state": "translated",
             "value": "Paylaş"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Del"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Del"
+          }
         }
       }
     },
@@ -10104,6 +11220,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gümüş Destekçi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sølvsupporter"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sølvsupporter"
           }
         }
       }
@@ -10211,6 +11339,18 @@
             "state": "translated",
             "value": "Bazı testler başarısız oldu."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noen tester mislyktes."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nogle tests mislykkedes."
+          }
         }
       }
     },
@@ -10316,6 +11456,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sorunu yeniden oluşturan adımlar"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trinn som gjenskaper problemet"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trin der genskaber problemet"
           }
         }
       }
@@ -10423,6 +11575,18 @@
             "state": "translated",
             "value": "Geliştiriciyi Destekle"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støtt utvikleren"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støt udvikleren"
+          }
         }
       }
     },
@@ -10529,6 +11693,18 @@
             "state": "translated",
             "value": "Bir destekçi rozetinin kilidini açmak için geliştiriciyi destekleyin."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støtt utvikleren for å låse opp et supportermerke."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støt udvikleren for at låse op for et supportermærke."
+          }
         }
       }
     },
@@ -10634,6 +11810,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Destekçi Rozetleri"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supportermerker"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supportermærker"
           }
         }
       }
@@ -10747,6 +11935,18 @@
             "state": "translated",
             "value": "İçindekiler"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innholdsfortegnelse"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indholdsfortegnelse"
+          }
         }
       }
     },
@@ -10852,6 +12052,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Test tarihi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testdato"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testdato"
           }
         }
       }
@@ -10959,6 +12171,18 @@
             "state": "translated",
             "value": "Test tarihi: %@"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testdato: %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testdato: %@"
+          }
         }
       }
     },
@@ -11064,6 +12288,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Test bilgileri"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testinformasjon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testoplysninger"
           }
         }
       }
@@ -11189,6 +12425,18 @@
             "state": "translated",
             "value": "Paylaşılan sonuçlar uygulama ve OS sürümlerini, cihaz modelini, belleği, test tarihini ve kontrol sonuçlarını içerir. Alıcıyı ve gönderip göndermeyeceğinizi siz seçersiniz. Eklenen metin veya görselleri gözden geçirin; destek mesajları talebinizle ilişkilendirilebilir."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delte resultater inneholder app- og OS-versjoner, enhetsmodell, minne, testdato og kontrollresultater. Velg mottaker og om du vil sende. Gå gjennom eventuell tekst eller bilder; supportmeldinger kan knyttes til saken din."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delte resultater indeholder app- og OS-versioner, enhedsmodel, hukommelse, testdato og kontrolresultater. Vælg modtager og om du vil sende. Gennemgå tilføjet tekst eller billeder; supportbeskeder kan knyttes til din sag."
+          }
         }
       }
     },
@@ -11295,6 +12543,18 @@
             "state": "translated",
             "value": "Uygulama sürümü okunamadı."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appversjonen kunne ikke leses."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appversionen kunne ikke læses."
+          }
         }
       }
     },
@@ -11400,6 +12660,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Oluşturulan PDF okunamadı."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den genererte PDF-filen kunne ikke leses."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den genererede PDF kunne ikke læses."
           }
         }
       }
@@ -11518,6 +12790,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gizlilik politikasına bir PDF açmadan veya satın alma yapmadan Ayarlar ve Uygulama Bilgileri üzerinden ulaşabilirsiniz."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personvernerklæringen er tilgjengelig fra Innstillinger og Appinformasjon uten å åpne en PDF eller gjøre et kjøp."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anonymitetspolitikken er tilgængelig fra Indstillinger og Appoplysninger uden at åbne en PDF eller foretage et køb."
           }
         }
       }
@@ -11643,6 +12927,18 @@
             "state": "translated",
             "value": "Önbellek depolaması kontrol edilemedi."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bufferlagringen kunne ikke kontrolleres."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cachelageret kunne ikke kontrolleres."
+          }
         }
       }
     },
@@ -11748,6 +13044,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Son 24 saate ait günlük yok."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Det finnes ingen logger fra de siste 24 timene."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der er ingen logge fra de seneste 24 timer."
           }
         }
       }
@@ -11861,6 +13169,18 @@
             "state": "translated",
             "value": "Bu PDF içindekiler bilgisi içermiyor."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne PDF-filen inneholder ingen innholdsfortegnelse."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne PDF indeholder ingen indholdsfortegnelse."
+          }
         }
       }
     },
@@ -11967,6 +13287,18 @@
             "state": "translated",
             "value": "Toplam bellek"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totalt minne"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Samlet hukommelse"
+          }
         }
       }
     },
@@ -12072,6 +13404,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Toplam bellek: %@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totalt minne: %@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Samlet hukommelse: %@"
           }
         }
       }
@@ -12197,6 +13541,18 @@
             "state": "translated",
             "value": "Standart Mod"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardmodus"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardtilstand"
+          }
         }
       }
     },
@@ -12321,6 +13677,18 @@
             "state": "translated",
             "value": "Uyumluluk Modu"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kompatibilitetsmodus"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kompatibilitetstilstand"
+          }
         }
       }
     },
@@ -12420,6 +13788,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adsız"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uten tittel"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uden titel"
           }
         }
       }
@@ -12527,6 +13907,18 @@
             "state": "translated",
             "value": "Sürüm"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versjon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
         }
       }
     },
@@ -12632,6 +14024,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uygulama günlüklerini görüntüle"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis applogger"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis applogge"
           }
         }
       }
@@ -12739,6 +14143,18 @@
             "state": "translated",
             "value": "Ne beklediğiniz ve gerçekte ne olduğu"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hva du forventet og hva som faktisk skjedde"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hvad du forventede, og hvad der faktisk skete"
+          }
         }
       }
     },
@@ -12844,6 +14260,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uygulama sürümünüz, OS sürümünüz, cihazınız ve ilgili görüntüleme ayarları"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appversjonen din, OS-versjonen, enheten og relevante visningsinnstillinger"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din appversion, OS-version, enhed og relevante visningsindstillinger"
           }
         }
       }
@@ -12969,6 +14397,18 @@
             "state": "translated",
             "value": "Alternatif uygulama simgeleri bu ortamda desteklenmiyor."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternative appikoner støttes ikke i dette miljøet."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternative appsymboler understøttes ikke i dette miljø."
+          }
         }
       }
     },
@@ -13092,6 +14532,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uygulama simgesi değiştirilemedi."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke endre appikonet."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke ændre appsymbolet."
           }
         }
       }
@@ -13218,6 +14670,18 @@
             "state": "translated",
             "value": "Uygulama Bilgisi"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appinfo"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appinfo"
+          }
         }
       }
     },
@@ -13330,6 +14794,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uygulama Günlükleri"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applogger"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applogge"
           }
         }
       }
@@ -13456,6 +14932,18 @@
             "state": "translated",
             "value": "Mihiraki: Çift Sayfa PDF"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Tosidig PDF-leser"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Tosidet PDF-læser"
+          }
         }
       }
     },
@@ -13580,6 +15068,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uygulama Adı"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appnavn"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appnavn"
           }
         }
       }
@@ -13707,6 +15207,18 @@
             "state": "translated",
             "value": "Rozet ayrıntılarını görüntüle"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis merkedetaljer"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis mærkedetaljer"
+          }
         }
       }
     },
@@ -13831,6 +15343,18 @@
             "state": "translated",
             "value": "İptal"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avbryt"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuller"
+          }
         }
       }
     },
@@ -13954,6 +15478,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Simgeyi Değiştir"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bytt ikon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skift symbol"
           }
         }
       }
@@ -14080,6 +15616,18 @@
             "state": "translated",
             "value": "Kapat"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lukk"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luk"
+          }
         }
       }
     },
@@ -14201,6 +15749,18 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "da": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"
@@ -14330,6 +15890,18 @@
             "state": "translated",
             "value": "Telif Hakkı"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opphavsrett"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ophavsret"
+          }
         }
       }
     },
@@ -14453,6 +16025,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kapak Sayfası Ayarı"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omslagsinnstilling"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forsideindstilling"
           }
         }
       }
@@ -14578,6 +16162,18 @@
             "state": "translated",
             "value": "Desteğiniz uygulamanın güncel kalmasına yardımcı olur. Satın alma yapmadan tüm özellikleri kullanabilirsiniz."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støtten din bidrar til å holde appen oppdatert. Du kan bruke alle funksjoner uten å gjøre et kjøp."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din støtte hjælper med at holde appen opdateret. Du kan bruge alle funktioner uden at foretage et køb."
+          }
         }
       }
     },
@@ -14702,6 +16298,18 @@
             "state": "translated",
             "value": "Geliştiriciyi Destekle"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støtt utvikleren"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støt udvikleren"
+          }
         }
       }
     },
@@ -14808,6 +16416,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cihaz Testi"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhetstesting"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhedstest"
           }
         }
       }
@@ -14934,6 +16554,18 @@
             "state": "translated",
             "value": "Soldan Sağa (L2R)"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Venstre til høyre (L2R)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Venstre mod højre (L2R)"
+          }
         }
       }
     },
@@ -15058,6 +16690,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sağdan Sola (R2L)"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Høyre til venstre (R2L)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Højre mod venstre (R2L)"
           }
         }
       }
@@ -15184,6 +16828,18 @@
             "state": "translated",
             "value": "Görüntüleme Ayarları"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visningsinnstillinger"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visningsindstillinger"
+          }
         }
       }
     },
@@ -15309,6 +16965,18 @@
             "state": "translated",
             "value": "Belge Bilgisi"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokumentinfo"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokumentinfo"
+          }
         }
       }
     },
@@ -15421,6 +17089,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Promosyon Kodu Gir"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skriv inn kampanjekode"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indtast kampagnekode"
           }
         }
       }
@@ -15547,6 +17227,18 @@
             "state": "translated",
             "value": "Hata"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feil"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fejl"
+          }
         }
       }
     },
@@ -15672,6 +17364,18 @@
             "state": "translated",
             "value": "Bir hata oluştu."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Det oppstod en feil."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der opstod en fejl."
+          }
         }
       }
     },
@@ -15796,6 +17500,18 @@
             "state": "translated",
             "value": "Hata"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feil"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fejl"
+          }
         }
       }
     },
@@ -15908,6 +17624,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Destek Ekranına Git"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gå til støtteskjermen"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gå til støtteskærmen"
           }
         }
       }
@@ -16033,6 +17761,18 @@
             "state": "translated",
             "value": "Alıcıyı ve gönderip göndermeyeceğinizi siz seçersiniz. Metni ve eklenen görselleri gözden geçirin. Destek mesajları talebinizle ilişkilendirilebilir; paylaşım onları anonim yapmaz."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg mottaker og om du vil sende. Gå gjennom teksten og eventuelle vedlagte bilder. Supportmeldinger kan knyttes til saken din; deling gjør dem ikke anonyme."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vælg modtager og om du vil sende. Gennemgå teksten og eventuelle tilføjede billeder. Supportbeskeder kan knyttes til din sag; deling gør dem ikke anonyme."
+          }
         }
       }
     },
@@ -16156,6 +17896,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aynı bildirim talimatları için Yardım üzerinden Sorun Bildir bölümünü açın. Metinle başlayın; herkese açık GitHub Issues veya özel e-posta kullanın. Ekran görüntüleri yalnızca metin yetersiz olduğunda özel e-postayla kabul edilir. Gerçek adınız gerekmez. Göndermeden önce tanılamayı, günlükleri ve alıcıyı gözden geçirin."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne Rapporter et problem fra Hjelp for de samme rapporteringsinstruksjonene. Begynn med tekst; bruk offentlige GitHub Issues eller privat e-post. Skjermbilder godtas kun via privat e-post når tekst ikke er tilstrekkelig. Ditt virkelige navn kreves ikke. Kontroller diagnostikk, logger og mottaker før du sender."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbn Rapporter et problem fra Hjælp for de samme rapporteringsinstruktioner. Start med tekst; brug offentlige GitHub Issues eller privat e-mail. Skærmbilleder modtages kun via privat e-mail, når tekst ikke er tilstrækkeligt. Dit rigtige navn er ikke påkrævet. Gennemgå diagnostik, logge og modtager før afsendelse."
           }
         }
       }
@@ -16282,6 +18034,18 @@
             "state": "translated",
             "value": "Sonuçları paylaşmadan önce cihaz içi tanılama araçlarını kullanın ve gizlilik bilgilerini inceleyin."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruk diagnostikkverktøy på enheten og gå gjennom personverninformasjon før du deler resultater."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brug diagnostikværktøjer på enheden og gennemgå privatlivsoplysninger, før du deler resultater."
+          }
         }
       }
     },
@@ -16406,6 +18170,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tek sayfa ve çift sayfa görünümleri arasında geçiş yapmak için menüdeki düzen seçeneklerini kullanın."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruk layoutalternativene i menyen for å bytte mellom enkeltside- og tosidig visning."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brug layoutindstillingerne i menuen til at skifte mellem enkeltside- og tosidet visning."
           }
         }
       }
@@ -16532,6 +18308,18 @@
             "state": "translated",
             "value": "Düzen"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Layout"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Layout"
+          }
         }
       }
     },
@@ -16656,6 +18444,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Araç çubuğunu ve sayfa kaydırıcısını göstermek veya gizlemek için ekrana dokunun."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på skjermen for å vise eller skjule verktøylinjen og sideglidebryteren."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryk på skærmen for at vise eller skjule værktøjslinjen og skyderen."
           }
         }
       }
@@ -16782,6 +18582,18 @@
             "state": "translated",
             "value": "Menü"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meny"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu"
+          }
         }
       }
     },
@@ -16906,6 +18718,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kaydırarak veya sayfa kaydırıcısını kullanarak sayfalar arasında geçiş yapın."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bytt side ved å sveipe eller bruke glidebryteren."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skift side ved at swipe eller bruge skyderen."
           }
         }
       }
@@ -17032,6 +18856,18 @@
             "state": "translated",
             "value": "Sayfalarda Gezin"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bla mellom sider"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bladr mellem sider"
+          }
         }
       }
     },
@@ -17156,6 +18992,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cihazınızdan veya iCloud Drive’dan bir PDF dosyası seçmek için dosya seçiciyi kullanın."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruk filvelgeren til å velge en PDF-fil fra enheten din eller iCloud Drive."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brug filvælgeren til at vælge en PDF-fil fra din enhed eller iCloud Drive."
           }
         }
       }
@@ -17282,6 +19130,18 @@
             "state": "translated",
             "value": "PDF Aç"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne PDF"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbn PDF"
+          }
         }
       }
     },
@@ -17406,6 +19266,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Örnek PDF’lere dile göre göz atın, birini bu cihaza indirin, okuyucuda açın veya artık ihtiyacınız kalmadığında yerel kopyayı silin. Mobil veri üzerinden indirmelerde onay istenir. Örnek listesini açtığınızda uygulama en güncel katalog JSON dosyasını GitHub’da kontrol eder. Güncelleme başarısız olursa son geçerli kayıtlı liste veya yerleşik liste kullanılır. PDF dosyaları yalnızca siz indirmeyi seçtiğinizde indirilir. Katalog isteği raw.githubusercontent.com adresine, PDF indirmeleri ise GitHub Releases’a bağlanır. Bu hizmetler IP adresinizi ve istek bilgilerinizi alabilir."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bla gjennom eksempel-PDF-er etter språk, last ned en til denne enheten, åpne den i leseren eller slett den lokale kopien når du ikke lenger trenger den. Nedlasting over mobildata ber om bekreftelse. Når du åpner eksempellisten, sjekker appen GitHub etter den nyeste katalog-JSON-filen. Hvis oppdateringen mislykkes, brukes den sist lagrede gyldige listen eller den innebygde listen. PDF-filer lastes kun ned når du velger det. Katalogforespørselen kontakter raw.githubusercontent.com, og PDF-nedlastinger kontakter GitHub Releases. Disse tjenestene kan motta IP-adressen din og forespørselsinformasjon."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gennemse eksempel-PDF'er efter sprog, download en til denne enhed, åbn den i læseren eller slet den lokale kopi, når du ikke længere har brug for den. Download via mobildata beder om bekræftelse. Når du åbner eksempellisten, tjekker appen GitHub for den seneste katalog-JSON-fil. Hvis opdateringen mislykkes, bruges den senest gemte gyldige liste eller den indbyggede liste. PDF-filer downloades kun, når du selv vælger det. Kataloganmodningen kontakter raw.githubusercontent.com, og PDF-downloads kontakter GitHub Releases. Disse tjenester kan modtage din IP-adresse og anmodningsoplysninger."
           }
         }
       }
@@ -17532,6 +19404,18 @@
             "state": "translated",
             "value": "PDF içinde belirli bir içeriği bulmak için arama çubuğuna metin girin."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skriv inn tekst i søkefeltet for å finne bestemt innhold i PDF-filen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indtast tekst i søgefeltet for at finde bestemt indhold i PDF-filen."
+          }
         }
       }
     },
@@ -17656,6 +19540,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ara"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Søk"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Søg"
           }
         }
       }
@@ -17782,6 +19678,18 @@
             "state": "translated",
             "value": "Uygulama sürümünü, derleme numarasını, lisansı, destekçi rozetlerini ve destek seçeneklerini gösterir."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser appversjon, byggnummer, lisens, supportermerker og støttealternativer."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser appversion, buildnummer, licens, supportermærker og støttemuligheder."
+          }
         }
       }
     },
@@ -17905,6 +19813,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Son 24 saate ait en fazla 2.000 kaydı gösterir; okuma veya kayıt sırasında kırpılır. Paylaşılan günlükler uygulama ve OS sürümlerini, olay türlerini, zaman damgalarını, sayımları ve süreleri içerir. Alıcıyı ve gönderip göndermeyeceğinizi siz seçersiniz."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser opptil 2 000 oppføringer fra de siste 24 timene, ryddet ved lesing eller registrering. Delte logger inneholder app- og OS-versjoner, hendelsestyper, tidsstempler, antall og varigheter. Velg mottaker og om du vil sende."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser op til 2.000 poster fra de seneste 24 timer, ryddet ved læsning eller registrering. Delte logge indeholder app- og OS-versioner, hændelsestyper, tidsstempler, antal og varigheder. Vælg modtager og om du vil sende."
           }
         }
       }
@@ -18031,6 +19951,18 @@
             "state": "translated",
             "value": "Çift sayfa görünümünde ilk sayfayı kapak olarak ayrı gösterir."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser første side separat som omslag i oppslagsvisning."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser den første side separat som forside i opslagsvisning."
+          }
         }
       }
     },
@@ -18155,6 +20087,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her okuma yönü için kapak sayfasının nasıl konumlandırılacağını seçer."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velger hvordan omslagssiden plasseres for hver leseretning."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vælger hvordan forsiden placeres for hver læseretning."
           }
         }
       }
@@ -18281,6 +20225,18 @@
             "state": "translated",
             "value": "İsteğe bağlı bahşiş seçim ekranını açar."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpner den valgfrie skjermen for å gi støtte."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbner den valgfrie skærm til at støtte udvikleren."
+          }
         }
       }
     },
@@ -18404,6 +20360,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cihaz testleri uygulama, cihaz, bellek, depolama ve PDF kontrollerini gösterir. Paylaşılan sonuçlar kullanılabilir depolama alanını ve bunun genel sonuca etkisini hariç tutar. Alıcıyı ve gönderip göndermeyeceğinizi siz seçersiniz."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhetstester viser kontroller av app, enhet, minne, lagring og PDF. Delte resultater utelater tilgjengelig lagringsplass og dens innvirkning på totalresultatet. Velg mottaker og om du vil sende."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhedstests viser kontroller af app, enhed, hukommelse, lager og PDF. Delte resultater udelader tilgængelig lagerplads og dens indvirkning på det samlede resultat. Vælg modtager og om du vil sende."
           }
         }
       }
@@ -18530,6 +20498,18 @@
             "state": "translated",
             "value": "Cihaz testlerini, uygulama günlüklerini ve sorun bildirme araçlarını açar."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpner enhetstester, applogger og verktøy for feilrapportering."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbner enhedstests, applogge og værktøjer til fejlrapportering."
+          }
         }
       }
     },
@@ -18654,6 +20634,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Açık PDF’in üst verilerini, sayfa sayısını, sayfa düzenini ve okuma yönünü gösterir."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser metadata, sidetall, sidelayout og leseretning for den åpne PDF-filen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser metadata, sidetal, sidelayout og læseretning for den åbne PDF."
           }
         }
       }
@@ -18780,6 +20772,18 @@
             "state": "translated",
             "value": "Bu yardım ekranını açar."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpner denne hjelpeskjermen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbner denne hjælpeskærm."
+          }
         }
       }
     },
@@ -18905,6 +20909,18 @@
             "state": "translated",
             "value": "PDF sayfalarını daha yüksek çözünürlükte işler."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjengir PDF-sider i høyere oppløsning."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gengiver PDF-sider i en højere opløsning."
+          }
         }
       }
     },
@@ -19028,6 +21044,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bronz, Gümüş ve Altın simgeleri isteğe bağlı satın alımlardır. Uygun kodlar ve mevcut satın alımlar Destek ekranında kullanılabilir veya geri yüklenebilir. Koyomi, mevcut kullanıcılar dahil 31 Aralık 2027 JST tarihine kadar bu cihazda ücretsiz olarak tanımlanır. Hak yerel olarak kaydedilir ve son tarihten sonra da korunur. Satın alma veya hesap sorgusu gerekmez. Satın Alımları Geri Yükle mevcut StoreKit haklarını geri yükler ancak son tarihten sonra kaybolan yerel ücretsiz hakkı geri yükleyemez."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikonene Bronse, Sølv og Gull er valgfrie kjøp. Gyldige koder og eksisterende kjøp kan løses inn eller gjenopprettes under Støtte. Koyomi gis gratis på denne enheten frem til 31. desember 2027 JST, også for eksisterende brukere. Rettigheten lagres lokalt og forblir etter fristen. Den krever verken kjøp eller kontooppslag. Gjenopprett kjøp gjenoppretter eksisterende StoreKit-rettigheter, men kan ikke gjenopprette en tapt lokal gratisrettighet etter fristen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronze-, Sølv- og Guldsymboler er valgfrie køb. Gyldige koder og eksisterende køb kan indløses eller gendannes under Støt. Koyomi gives gratis på denne enhed frem til 31. december 2027 JST, også for eksisterende brugere. Rettigheden gemmes lokalt og forbliver efter fristen. Den kræver intet køb eller kontoopslag. Gendan køb gendanner eksisterende StoreKit-rettigheder, men kan ikke gendanne en tabt lokal gratisrettighed efter fristen."
           }
         }
       }
@@ -19154,6 +21182,18 @@
             "state": "translated",
             "value": "Uygulama ayarlarını sıfırlar ve geçerli belgeyi kapatır."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbakestiller appinnstillingene og lukker gjeldende dokument."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nulstiller appindstillingerne og lukker det aktuelle dokument."
+          }
         }
       }
     },
@@ -19278,6 +21318,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sayfaların soldan sağa mı yoksa sağdan sola mı ilerleyeceğini seçer."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velger om sider blas fra venstre til høyre eller fra høyre til venstre."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vælger om sider bladres fra venstre mod højre eller fra højre mod venstre."
           }
         }
       }
@@ -19404,6 +21456,18 @@
             "state": "translated",
             "value": "Metin ve çizgilerin ne kadar keskinleştirileceğini ayarlar."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Justerer hvor kraftig tekst og linjer skjerpes."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Justerer hvor kraftigt tekst og linjer gøres skarpere."
+          }
         }
       }
     },
@@ -19527,6 +21591,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geniş iPad düzenleri dahil dikey okuma alanlarında her seferinde tek sayfa gösterir. Dikey konumda seçili çift sayfa ayarını korumak için bu seçeneği kapatın."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser én side om gangen i stående leseområder, inkludert brede iPad-layouter. Slå av dette alternativet for å beholde tosidig visning i stående retning."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser én side ad gangen i stående læseområder, herunder brede iPad-layouts. Slå denne indstilling fra for at bevare tosidet visning i stående format."
           }
         }
       }
@@ -19653,6 +21729,18 @@
             "state": "translated",
             "value": "İki sayfayı yan yana gösterir."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser to sider ved siden av hverandre."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viser to sider ved siden af hinanden."
+          }
         }
       }
     },
@@ -19776,6 +21864,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bronz, Gümüş ve Altın simgeleri isteğe bağlı satın alımlardır. Uygun kodlar ve mevcut satın alımlar Destek ekranında kullanılabilir veya geri yüklenebilir. Koyomi, mevcut kullanıcılar dahil 31 Aralık 2027 JST tarihine kadar bu cihazda ücretsiz olarak tanımlanır. Hak yerel olarak kaydedilir ve son tarihten sonra da korunur. Satın alma veya hesap sorgusu gerekmez. Satın Alımları Geri Yükle mevcut StoreKit haklarını geri yükler ancak son tarihten sonra kaybolan yerel ücretsiz hakkı geri yükleyemez."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikonene Bronse, Sølv og Gull er valgfrie kjøp. Gyldige koder og eksisterende kjøp kan løses inn eller gjenopprettes under Støtte. Koyomi gis gratis på denne enheten frem til 31. desember 2027 JST, også for eksisterende brukere. Rettigheten lagres lokalt og forblir etter fristen. Den krever verken kjøp eller kontooppslag. Gjenopprett kjøp gjenoppretter eksisterende StoreKit-rettigheter, men kan ikke gjenopprette en tapt lokal gratisrettighet etter fristen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronze-, Sølv- og Guldsymboler er valgfrie køb. Gyldige koder og eksisterende køb kan indløses eller gendannes under Støt. Koyomi gives gratis på denne enhed frem til 31. december 2027 JST, også for eksisterende brugere. Rettigheden gemmes lokalt og forbliver efter fristen. Den kræver intet køb eller kontoopslag. Gendan køb gendanner eksisterende StoreKit-rettigheder, men kan ikke gendanne en tabt lokal gratisrettighed efter fristen."
           }
         }
       }
@@ -19902,6 +22002,18 @@
             "state": "translated",
             "value": "Görüntülemeyi ayarlamak, belge bilgilerini incelemek, yardım ve tanılamaya erişmek, uygulama bilgilerini görmek ve geliştiriciyi desteklemek için Ayarlar’ı kullanın."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruk Innstillinger til å tilpasse visningen, se dokumentinformasjon, åpne hjelp og diagnostikk, vise appinformasjon og støtte utvikleren."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brug Indstillinger til at tilpasse visningen, gennemgå dokumentoplysninger, få adgang til hjælp og diagnostik, se appoplysninger og støtte udvikleren."
+          }
         }
       }
     },
@@ -20026,6 +22138,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yardım"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hjelp"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hjælp"
           }
         }
       }
@@ -20152,6 +22276,18 @@
             "state": "translated",
             "value": "Yakınlaştırmak veya uzaklaştırmak için iki parmağınızla kıstırın. Yakınlaştırılmışken kaydırmak için basılı tutup sürükleyin."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knip for å zoome inn eller ut. Trykk og hold og dra for å rulle når du er zoomet inn."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knib for at zoome ind eller ud. Tryk og hold og træk for at rulle, når der er zoomet ind."
+          }
         }
       }
     },
@@ -20277,6 +22413,18 @@
             "state": "translated",
             "value": "Yakınlaştır"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom"
+          }
         }
       }
     },
@@ -20400,6 +22548,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yüksek Kalite"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Høy kvalitet"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Høj kvalitet"
           }
         }
       }
@@ -20526,6 +22686,18 @@
             "state": "translated",
             "value": "Kapak Sayfasını Göster"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis omslagsside"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis forside"
+          }
         }
       }
     },
@@ -20650,6 +22822,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Çift Sayfa Görünümü"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tosidig visning"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tosidet visning"
           }
         }
       }
@@ -20777,6 +22961,18 @@
             "state": "translated",
             "value": "Koyomi rozeti kazanıldı"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi-merke mottatt"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi-mærke opnået"
+          }
         }
       }
     },
@@ -20903,6 +23099,18 @@
             "state": "translated",
             "value": "Bu uygulamanın çıkışını anan bir Koyomi rozeti."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Et Koyomi-merke til minne om lanseringen av denne appen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Et Koyomi-mærke til minde om udgivelsen af denne app."
+          }
         }
       }
     },
@@ -21026,6 +23234,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Çıkış Anı Koyomi Rozeti"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lanseringsmerke Koyomi"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udgivelsesmærke Koyomi"
           }
         }
       }
@@ -21152,6 +23372,18 @@
             "state": "translated",
             "value": "Dil"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Språk"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprog"
+          }
         }
       }
     },
@@ -21276,6 +23508,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yüklü belge yok"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen dokumenter lastet inn"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intet dokument indlæst"
           }
         }
       }
@@ -21402,6 +23646,18 @@
             "state": "translated",
             "value": "Geri yüklenecek satın alma bulunamadı."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Det fantes ingen kjøp å gjenopprette."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der var ingen køb at gendanne."
+          }
         }
       }
     },
@@ -21526,6 +23782,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kullanılamıyor"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikke tilgjengelig"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikke tilgængelig"
           }
         }
       }
@@ -21652,6 +23920,18 @@
             "state": "translated",
             "value": "Tamam"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
         }
       }
     },
@@ -21775,6 +24055,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Seçenekler"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternativer"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indstillinger"
           }
         }
       }
@@ -21901,6 +24193,18 @@
             "state": "translated",
             "value": "Sahip Olunan Rozetler"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eide merker"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejede mærker"
+          }
         }
       }
     },
@@ -22026,6 +24330,18 @@
             "state": "translated",
             "value": "Sayfa Düzeni"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidelayout"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidelayout"
+          }
         }
       }
     },
@@ -22149,6 +24465,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sayfa"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Side"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Side"
           }
         }
       }
@@ -22275,6 +24603,18 @@
             "state": "translated",
             "value": "Yazar"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forfatter"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forfatter"
+          }
         }
       }
     },
@@ -22398,6 +24738,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "PDF dosyası seçilemedi."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke velge PDF-filen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke vælge PDF-filen."
           }
         }
       }
@@ -22524,6 +24876,18 @@
             "state": "translated",
             "value": "Anahtar Kelimeler"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nøkkelord"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nøgleord"
+          }
         }
       }
     },
@@ -22649,6 +25013,18 @@
             "state": "translated",
             "value": "PDF dosyası yüklenemedi."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke laste inn PDF-filen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke indlæse PDF-filen."
+          }
         }
       }
     },
@@ -22773,6 +25149,18 @@
             "state": "translated",
             "value": "Sayfa %1$lld"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Side %1$lld"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Side %1$lld"
+          }
         }
       }
     },
@@ -22896,6 +25284,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "PDF sayfası"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-side"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-side"
           }
         }
       }
@@ -23022,6 +25422,18 @@
             "state": "translated",
             "value": "Bu PDF için kullanıcı parolasını girin."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skriv inn brukerpassordet for denne PDF-filen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indtast brugeradgangskoden til denne PDF."
+          }
         }
       }
     },
@@ -23146,6 +25558,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Parola Gerekli"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passord kreves"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adgangskode påkrævet"
           }
         }
       }
@@ -23272,6 +25696,18 @@
             "state": "translated",
             "value": "Parola yanlış."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passordet er feil."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adgangskoden er forkert."
+          }
         }
       }
     },
@@ -23396,6 +25832,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Parola"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passord"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adgangskode"
           }
         }
       }
@@ -23522,6 +25970,18 @@
             "state": "translated",
             "value": "Bu PDF parola gerektiriyor."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne PDF-filen krever et passord."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne PDF kræver en adgangskode."
+          }
         }
       }
     },
@@ -23646,6 +26106,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kilidi Aç"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lås opp"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lås op"
           }
         }
       }
@@ -23772,6 +26244,18 @@
             "state": "translated",
             "value": "Alt Başlık"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undertittel"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undertitel"
+          }
         }
       }
     },
@@ -23896,6 +26380,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Başlık"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tittel"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel"
           }
         }
       }
@@ -24022,6 +26518,18 @@
             "state": "translated",
             "value": "PDF Sürümü"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-versjon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-version"
+          }
         }
       }
     },
@@ -24145,6 +26653,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Önceden kazanılan rozet"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidligere mottatt merke"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidligere opnået mærke"
           }
         }
       }
@@ -24270,6 +26790,18 @@
             "state": "translated",
             "value": "Uygun Bronz, Gümüş ve Altın kodları Destek ekranından kullanılabilir. Yeni Koyomi rozeti teklifleri ertelenmiştir. Mevcut rozet satın alımları geri yüklenebilir."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gyldige Bronse-, Sølv- og Gull-koder kan løses inn under Støtte. Nye tilbud for Koyomi-merket er utsatt. Eksisterende merkekjøp kan gjenopprettes."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gyldige Bronze-, Sølv- og Guldkoder kan indløses under Støt. Nye tilbud på Koyomi-mærket er udskudt. Eksisterende mærkekøb kan gendannes."
+          }
         }
       }
     },
@@ -24394,6 +26926,18 @@
             "state": "translated",
             "value": "Satın alma tamamlanamadı."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjøpet kunne ikke fullføres."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Købet kunne ikke gennemføres."
+          }
         }
       }
     },
@@ -24517,6 +27061,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Satın alma doğrulanamadı."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke bekrefte kjøpet."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke bekræfte købet."
           }
         }
       }
@@ -24643,6 +27199,18 @@
             "state": "translated",
             "value": "Satın alımlarınız geri yüklendi."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjøpene dine er gjenopprettet."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dine køb er blevet gendannet."
+          }
         }
       }
     },
@@ -24767,6 +27335,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Promosyon Kodu Kullan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Løs inn kampanjekode"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indløs kampagnekode"
           }
         }
       }
@@ -24893,6 +27473,18 @@
             "state": "translated",
             "value": "Sıfırlama varsayılan uygulama simgesini geri yükler. Bir destekçi simgesini tekrar kullanmak için yeni bir destek satın alımı yapmanız gerekir."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbakestilling gjenoppretter standardikonet for appen. For å bruke et supporterikon igjen må du gjøre et nytt støttekjøp."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nulstilling gendanner appens standardsymbol. For at bruge et supportersymbol igen skal du foretage et nyt støttekøb."
+          }
         }
       }
     },
@@ -25018,6 +27610,18 @@
             "state": "translated",
             "value": "Bu işlem kapak sayfası ayarını ve uygulama simgesini sıfırlar ve geçerli belgeyi kapatır."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dette tilbakestiller omslagsinnstillingen og appikonet, og lukker gjeldende dokument."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dette nulstiller forsideindstillingen og appsymbolet og lukker det aktuelle dokument."
+          }
         }
       }
     },
@@ -25141,6 +27745,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ayarlar Sıfırlansın mı?"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbakestille innstillinger?"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nulstil indstillinger?"
           }
         }
       }
@@ -25267,6 +27883,18 @@
             "state": "translated",
             "value": "Bu işlem görüntüleme ayarlarını sıfırlar, varsayılan uygulama simgesini geri yükler ve geçerli belgeyi kapatır. Satın alınan destekçi simgeleri kullanılabilir kalır."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dette tilbakestiller visningsinnstillingene, gjenoppretter standardikonet og lukker gjeldende dokument. Kjøpte supporterikoner forblir tilgjengelige."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dette nulstiller visningsindstillingerne, gendanner standardsymbolet og lukker det aktuelle dokument. Købte supportersymboler forbliver tilgængelige."
+          }
         }
       }
     },
@@ -25392,6 +28020,18 @@
             "state": "translated",
             "value": "Bu işlem uygulama ayarlarını sıfırlar."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dette tilbakestiller appinnstillingene."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dette nulstiller appindstillingerne."
+          }
         }
       }
     },
@@ -25515,6 +28155,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sıfırla"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbakestill"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nulstil"
           }
         }
       }
@@ -25641,6 +28293,18 @@
             "state": "translated",
             "value": "Satın Alımları Geri Yükle"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjenopprett kjøp"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gendan køb"
+          }
         }
       }
     },
@@ -25765,6 +28429,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Satın alımlar geri yüklenemedi. Lütfen tekrar deneyin."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjøp kunne ikke gjenopprettes. Prøv igjen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Køb kunne ikke gendannes. Prøv igen."
           }
         }
       }
@@ -25891,6 +28567,18 @@
             "state": "translated",
             "value": "Satın Alımlar Geri Yükleniyor…"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjenoppretter kjøp…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gendanner køb…"
+          }
         }
       }
     },
@@ -26009,6 +28697,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Örnek PDF’lere Göz At"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bla gjennom eksempel-PDF-er"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gennemse eksempel-PDF'er"
           }
         }
       }
@@ -26129,6 +28829,18 @@
             "state": "translated",
             "value": "Örnek PDF listesi yüklenemedi."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke laste inn listen over eksempel-PDF-er."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listen over eksempel-PDF'er kunne ikke indlæses."
+          }
         }
       }
     },
@@ -26247,6 +28959,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu PDF %@ boyutunda. İndirmek mobil veri kullanır."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne PDF-filen er %@. Nedlasting bruker mobildata."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne PDF er %@. Download bruger mobildata."
           }
         }
       }
@@ -26367,6 +29091,18 @@
             "state": "translated",
             "value": "Mobil Veri ile İndirilsin mi?"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laste ned med mobildata?"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download via mobildata?"
+          }
         }
       }
     },
@@ -26485,6 +29221,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "İndirilen PDF bütünlük kontrolünden geçemedi."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den nedlastede PDF-filen bestod ikke integritetskontrollen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den downloadede PDF bestod ikke integritetskontrollen."
           }
         }
       }
@@ -26605,6 +29353,18 @@
             "state": "translated",
             "value": "Silmeden önce bu PDF’i kapatın."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lukk denne PDF-filen før du sletter den."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luk denne PDF, før du sletter den."
+          }
         }
       }
     },
@@ -26723,6 +29483,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sil"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slett"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slet"
           }
         }
       }
@@ -26843,6 +29615,18 @@
             "state": "translated",
             "value": "Örnek PDF silinemedi."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke slette eksempel-PDF-en."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksempel-PDF'en kunne ikke slettes."
+          }
         }
       }
     },
@@ -26961,6 +29745,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ Belgeler’den silinsin mi?"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slette %@ fra Dokumenter?"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slet %@ fra Dokumenter?"
           }
         }
       }
@@ -27081,6 +29877,18 @@
             "state": "translated",
             "value": "Örnek PDF Silinsin mi?"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slette eksempel-PDF?"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slet eksempel-PDF?"
+          }
         }
       }
     },
@@ -27199,6 +30007,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Siliniyor…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sletter…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sletter…"
           }
         }
       }
@@ -27319,6 +30139,18 @@
             "state": "translated",
             "value": "İndir"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last ned"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download"
+          }
         }
       }
     },
@@ -27437,6 +30269,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Örnek PDF indirilemedi."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke laste ned eksempel-PDF-en."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksempel-PDF'en kunne ikke downloades."
           }
         }
       }
@@ -27557,6 +30401,18 @@
             "state": "translated",
             "value": "İndirildi"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lastet ned"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloadet"
+          }
         }
       }
     },
@@ -27676,6 +30532,18 @@
             "state": "translated",
             "value": "İndiriliyor…"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laster ned…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloader…"
+          }
         }
       }
     },
@@ -27794,6 +30662,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "İndirilen dosya geçerli bir PDF değil."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den nedlastede filen er ikke en gyldig PDF."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den downloadede fil er ikke en gyldig PDF."
           }
         }
       }
@@ -27919,6 +30799,18 @@
             "state": "translated",
             "value": "Çince (Geleneksel, Hong Kong)"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kinesisk (tradisjonell, Hongkong)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kinesisk (traditionelt, Hongkong)"
+          }
         }
       }
     },
@@ -28042,6 +30934,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Çince (Basitleştirilmiş)"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kinesisk (forenklet)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kinesisk (forenklet)"
           }
         }
       }
@@ -28167,6 +31071,18 @@
             "state": "translated",
             "value": "Çince (Geleneksel)"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kinesisk (tradisjonell)"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kinesisk (traditionelt)"
+          }
         }
       }
     },
@@ -28285,6 +31201,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tümü"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle"
           }
         }
       }
@@ -28405,6 +31333,18 @@
             "state": "translated",
             "value": "Dil"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Språk"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprog"
+          }
         }
       }
     },
@@ -28523,6 +31463,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lisans"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisens"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licens"
           }
         }
       }
@@ -28649,6 +31601,18 @@
             "state": "translated",
             "value": "Örnek PDF’ler"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksempel-PDF-er"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksempel-PDF'er"
+          }
         }
       }
     },
@@ -28767,6 +31731,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aç"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpne"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbn"
           }
         }
       }
@@ -28887,6 +31863,18 @@
             "state": "translated",
             "value": "Görüntülemek için indirilen bir örnek PDF’in yanındaki Aç düğmesine dokunun."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk på Åpne ved siden av en nedlastet eksempel-PDF for å vise den."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryk på Åbn ud for en downloadet eksempel-PDF for at vise den."
+          }
         }
       }
     },
@@ -29006,6 +31994,18 @@
             "state": "translated",
             "value": "Örnek PDF sunucudan indirilemedi."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke laste ned eksempel-PDF-en fra serveren."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksempel-PDF'en kunne ikke downloades fra serveren."
+          }
         }
       }
     },
@@ -29112,6 +32112,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Örnek PDF’leri Belgeler’e indirin ve dosya seçiciyle açın."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last ned eksempel-PDF-er til Dokumenter og åpne dem med filvelgeren."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download eksempel-PDF'er til Dokumenter og åbn dem med filvælgeren."
           }
         }
       }
@@ -29232,6 +32244,18 @@
             "state": "translated",
             "value": "İndirilen dosya boyutu geçersiz."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den nedlastede filstørrelsen er ugyldig."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den downloadede filstørrelse er ugyldig."
+          }
         }
       }
     },
@@ -29351,6 +32375,18 @@
             "state": "translated",
             "value": "Örnek PDF’ler"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksempel-PDF-er"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eksempel-PDF'er"
+          }
         }
       }
     },
@@ -29469,6 +32505,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Örnek PDF indirme adresi geçersiz."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nedlastingsadressen for eksempel-PDF-en er ugyldig."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloadadressen til eksempel-PDF'en er ugyldig."
           }
         }
       }
@@ -29595,6 +32643,18 @@
             "state": "translated",
             "value": "Okuma Yönü"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leseretning"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Læseretning"
+          }
         }
       }
     },
@@ -29719,6 +32779,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ara"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Søk"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Søg"
           }
         }
       }
@@ -29845,6 +32917,18 @@
             "state": "translated",
             "value": "Dosya Seç"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg fil"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vælg fil"
+          }
         }
       }
     },
@@ -29969,6 +33053,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lütfen bir PDF dosyası seçin"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg en PDF-fil"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vælg en PDF-fil"
           }
         }
       }
@@ -30095,6 +33191,18 @@
             "state": "translated",
             "value": "Ayarlar"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innstillinger"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indstillinger"
+          }
         }
       }
     },
@@ -30220,6 +33328,18 @@
             "state": "translated",
             "value": "Keskinlik"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skarphet"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skarphed"
+          }
         }
       }
     },
@@ -30332,6 +33452,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dikeyde Tek Sayfa"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Én side i stående"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Én side i stående"
           }
         }
       }
@@ -30457,6 +33589,18 @@
             "state": "translated",
             "value": "Destek ürünleri yüklenemedi. Lütfen daha sonra tekrar deneyin."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke laste inn støtteprodukter. Prøv igjen senere."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke indlæse støtteprodukter. Prøv igen senere."
+          }
         }
       }
     },
@@ -30581,6 +33725,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bahşiş seçim ekranını açar."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpner skjermen for å gi støtte."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbner skærmen til at give støtte."
           }
         }
       }
@@ -30708,6 +33864,18 @@
             "state": "translated",
             "value": "Bu uygulamanın geliştirilmesine verdiğiniz desteği tanıyan bir rozet."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Et merke som anerkjenner din støtte til utviklingen av denne appen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Et mærke, der anerkender din støtte til udviklingen af denne app."
+          }
         }
       }
     },
@@ -30832,6 +34000,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kullanımda"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I bruk"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I brug"
           }
         }
       }
@@ -30958,6 +34138,18 @@
             "state": "translated",
             "value": "Kullanmadan önce bu destekçi simgesini satın alın."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjøp dette supporterikonet før du bruker det."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Køb dette supportersymbol, før du bruger det."
+          }
         }
       }
     },
@@ -31082,6 +34274,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her satın alma ilgili destekçi simgesinin kilidini kalıcı olarak açar. Aynı Apple Hesabı ile başka bir cihazda satın alımları geri yükleyebilirsiniz."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hvert kjøp låser opp supporterikonet permanent. Gjenopprett kjøp på en annen enhet med samme Apple-konto."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hvert køb låser op for supportersymbolet permanent. Gendan køb på en anden enhed med den samme Apple-konto."
           }
         }
       }
@@ -31208,6 +34412,18 @@
             "state": "translated",
             "value": "Destekçi simgesi mağazasını açar."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpner butikken for supporterikoner."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbner butikken for supportersymboler."
+          }
         }
       }
     },
@@ -31332,6 +34548,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Menüyü göstermek için dokunun"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trykk for å vise menyen"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryk for at vise menuen"
           }
         }
       }
@@ -31458,6 +34686,18 @@
             "state": "translated",
             "value": "Altın uygulama simgesinin kilidini açar."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Låser opp gullikonet for appen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Låser op for guldsymbolet til appen."
+          }
         }
       }
     },
@@ -31582,6 +34822,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Altın"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gull"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guld"
           }
         }
       }
@@ -31708,6 +34960,18 @@
             "state": "translated",
             "value": "Bronz uygulama simgesinin kilidini açar."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Låser opp bronseikonet for appen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Låser op for bronzesymbolet til appen."
+          }
         }
       }
     },
@@ -31832,6 +35096,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bronz"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronse"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronze"
           }
         }
       }
@@ -31958,6 +35234,18 @@
             "state": "translated",
             "value": "Gümüş uygulama simgesinin kilidini açar."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Låser opp sølvikonet for appen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Låser op for sølvsymbolet til appen."
+          }
         }
       }
     },
@@ -32083,6 +35371,18 @@
             "state": "translated",
             "value": "Gümüş"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sølv"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sølv"
+          }
         }
       }
     },
@@ -32206,6 +35506,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Destek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støtte"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Støt"
           }
         }
       }
@@ -32331,6 +35643,18 @@
             "state": "translated",
             "value": "Desteğiniz için teşekkür ederiz."
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Takk for støtten din."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tak for din støtte."
+          }
         }
       }
     },
@@ -32454,6 +35778,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Desteğiniz İçin Teşekkürler!"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Takk for støtten!"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tak for din støtte!"
           }
         }
       }
@@ -32814,6 +36150,18 @@
             "state": "translated",
             "value": "total_pages"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
         }
       }
     },
@@ -32939,6 +36287,18 @@
             "state": "translated",
             "value": "Simgeyi Kullan"
           }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruk ikon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brug symbol"
+          }
         }
       }
     },
@@ -33063,6 +36423,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sürüm"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versjon"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
           }
         }
       }

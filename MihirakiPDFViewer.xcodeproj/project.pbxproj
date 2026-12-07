@@ -401,6 +401,8 @@
 				ar,
 				sv,
 				tr,
+				nb,
+				da,
 			);
 			mainGroup = EC719B142FF7726400CEB2F9;
 			minimizedProjectReferenceProxies = 1;
