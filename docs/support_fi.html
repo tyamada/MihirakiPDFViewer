@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="fi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Tuki, usein kysytyt kysymykset ja vianmääritys sovellukselle Mihiraki: Kaksisivuinen PDF.">
+    <title>MihirakiPDFViewer Tuki — Ohje ja UKK</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #172033;
+            --muted: #607085;
+            --line: #d7e0ea;
+            --accent: #1f61c4;
+            --accent-dark: #184b96;
+            --shadow: 0 18px 50px rgba(23, 32, 51, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.75;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .site-header {
+            position: static;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(18px);
+            background: rgba(244, 247, 251, 0.88);
+            border-bottom: 1px solid rgba(215, 224, 234, 0.8);
+        }
+
+        .nav,
+        .container,
+        .footer-inner {
+            width: min(1040px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 68px;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0;
+        }
+
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 72px 0 54px;
+        }
+
+        .hero-inner {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 260px;
+            align-items: center;
+            gap: 42px;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+            line-height: 1.12;
+            letter-spacing: 0;
+        }
+
+        .hero p:last-child {
+            max-width: 720px;
+            margin: 20px 0 0;
+            color: var(--muted);
+            font-size: 1.08rem;
+        }
+
+        .hero-card,
+        .quick-link,
+        .faq-category,
+        .step,
+        .contact-card,
+        .notice {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 22px;
+        }
+
+        .hero-card {
+            padding: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-card img {
+            display: block;
+            width: 92px;
+            height: 92px;
+            margin-bottom: 18px;
+            border-radius: 20px;
+        }
+
+        .hero-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .section {
+            padding: 58px 0;
+            border-top: 1px solid rgba(215, 224, 234, 0.72);
+        }
+
+        .section:nth-child(even) {
+            background: var(--surface);
+        }
+
+        .section:nth-child(even) .quick-link,
+        .section:nth-child(even) .faq-category,
+        .section:nth-child(even) .step,
+        .section:nth-child(even) .contact-card,
+        .section:nth-child(even) .notice {
+            background: var(--surface-soft);
+        }
+
+        .section-heading {
+            margin-bottom: 24px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.6rem, 3vw, 2.35rem);
+            line-height: 1.25;
+            letter-spacing: 0;
+        }
+
+        .section-heading p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .quick-links,
+        .faq-grid,
+        .steps,
+        .contact-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .quick-links {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .faq-grid,
+        .contact-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .quick-link {
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .faq-category h3,
+        .step h3,
+        .contact-card h3,
+        .notice h3 {
+            margin: 0 0 14px;
+            font-size: 1.16rem;
+            letter-spacing: 0;
+        }
+
+        details {
+            padding: 14px 0;
+            border-top: 1px solid var(--line);
+        }
+
+        details:first-of-type {
+            border-top: 0;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        details p,
+        .step p,
+        .contact-card p,
+        .notice p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .steps {
+            counter-reset: steps;
+        }
+
+        .step {
+            position: relative;
+            padding-left: 72px;
+        }
+
+        .step::before {
+            counter-increment: steps;
+            content: counter(steps);
+            position: absolute;
+            left: 22px;
+            top: 22px;
+            display: grid;
+            place-items: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            background: var(--accent);
+            color: #fff;
+            font-weight: 800;
+        }
+
+        .language-switcher {
+            min-height: 36px;
+            padding: 0 34px 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            margin-top: 16px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .button.secondary {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        .note {
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .site-footer {
+            padding: 34px 0;
+            color: var(--muted);
+            border-top: 1px solid var(--line);
+            background: var(--surface);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 860px) {
+            .site-header {
+                position: static;
+            }
+
+            .nav {
+                flex-wrap: wrap;
+                padding: 14px 0;
+            }
+
+            .nav-links,
+            .language-switcher {
+                max-width: 100%;
+            }
+
+            .nav-links > a {
+                display: none;
+            }
+
+            .hero-inner,
+            .quick-links,
+            .faq-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 46px 0 42px;
+            }
+
+            .hero-card {
+                display: none;
+            }
+
+            .section {
+                padding: 46px 0;
+            }
+        }
+
+        /* Keep text and controls reachable at narrow widths and larger text sizes. */
+        body { overflow-wrap: anywhere; }
+        .nav, .nav-links, .brand, .hero-actions { flex-wrap: wrap; }
+        .nav > *, .nav-links > *, .brand > *, .hero > *, .hero-inner > *,
+        .download > *, .footer-inner > *, .container > *,
+        .feature-grid > *, .problem-grid > *, .usecase-grid > *,
+        .summary-grid > *, .policy-grid > * { min-width: 0; }
+        .brand img { flex-shrink: 0; }
+        .language-switcher { max-width: 100%; min-width: 0; }
+        .button { max-width: 100%; white-space: normal; text-align: center; padding-top: 10px; padding-bottom: 10px; }
+        img { max-width: 100%; }
+        .release-preview { width: min(1040px, calc(100% - 32px)); margin: 24px auto; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+        .release-preview h2 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.4; }
+        .release-preview p { margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Päänavigointi">
+            <a class="brand" href="index_fi.html">
+                <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="" width="38" height="38">
+                <span>MihirakiPDFViewer</span>
+            </a>
+            <div class="nav-links">
+                <a href="#faq">FAQ</a>
+                <a href="#troubleshooting">Vianmääritys</a>
+                <a href="#contact">Yhteystiedot</a>
+                <a href="index_fi.html">Etusivu</a>
+                <select class="language-switcher" aria-label="Kieli" onchange="if (this.value) window.location.href = this.value;">
+                    <option value="support.html">English</option>
+                    <option value="support_fr.html">French</option>
+                    <option value="support_de.html">German</option>
+                    <option value="support_it.html">Italiano</option>
+                    <option value="support_pt.html">Portuguese</option>
+                    <option value="support_es.html">Spanish</option>
+                    <option value="support_ja.html">日本語</option>
+                    <option value="support_zh-Hans.html">简体中文</option>
+                    <option value="support_zh-Hant.html">繁體中文</option>
+                    <option value="support_ko.html">한국어</option>
+                    <option value="support_vi.html">Tiếng Việt</option>
+                    <option value="support_fil.html">Filipino</option>
+                    <option value="support_ne.html">नेपाली</option>
+                    <option value="support_id.html">Bahasa Indonesia</option>
+                    <option value="support_th.html">ไทย</option>
+                    <option value="support_nl.html">Nederlands</option>
+                    <option value="support_pl.html">Polski</option>
+                    <option value="support_ar.html">العربية</option>
+                    <option value="support_sv.html">Svenska</option>
+                    <option value="support_tr.html">Türkçe</option>
+                    <option value="support_nb.html">Norsk (bokmål)</option>
+                    <option value="support_da.html">Dansk</option>
+                    <option value="support_fi.html" selected>Suomi</option>
+                    <option value="support_hi.html">हिन्दी</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="release-preview" id="release-preview-notice" aria-labelledby="release-preview-heading">
+            <h2 id="release-preview-heading">Versio 1.1.12 on nyt saatavilla</h2>
+            <p>Versio 1.1.12 on saatavilla App Storessa 120 maassa ja alueella Aasiassa, Amerikoissa, Lähi-idässä, Afrikassa, Oseaniassa ja Euroopassa.</p>
+        </aside>
+
+        <section class="hero">
+            <div class="container hero-inner">
+                <div>
+                    <p class="eyebrow">Ohje ja usein kysytyt kysymykset</p>
+                    <h1>MihirakiPDFViewer Tuki</h1>
+                    <p>Kiitos MihirakiPDFViewerin käytöstä. Täältä löydät ohjeet PDF-tiedostojen avaamiseen, kaksisivuiseen näkymään, hakuun ja vianmääritykseen.</p>
+                </div>
+                <aside class="hero-card" aria-label="Sovelluksen yleiskatsaus">
+                    <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="">
+                    <p>PDF-lukija aukeamille ja oikealta vasemmalle luettaville kirjoille</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-heading"><h2 id="faq-title">FAQ</h2><p>Vastauksia yleisimpiin kysymyksiin.</p></div>
+                <div class="faq-grid">
+                    <article class="faq-category" id="basic">
+                        <h3>Perusteet</h3>
+                        <details open><summary>Mistä voin avata PDF-tiedostoja?</summary><p>Valitse PDF laitteeltasi tai iCloud Drivesta tiedostovalitsimella.</p></details>
+                        <details><summary>Valikko tai liukusäädin on piilossa.</summary><p>Napauta PDF-näyttöä tuodaksesi työkalupalkin ja liukusäätimen näkyviin.</p></details>
+                    </article>
+                    <article class="faq-category" id="viewing">
+                        <h3>Näkymä ja ohjaus</h3>
+                        <details open><summary>Tuetaanko oikealta vasemmalle luettavia PDF-tiedostoja?</summary><p>Kyllä. Sovellus lukee Direction- ja PageLayout-asetukset ja näyttää sivut oikeassa järjestyksessä.</p></details>
+                        <details><summary>Voinko vaihtaa yksi- ja kaksisivuisen näkymän välillä?</summary><p>Kyllä. Poista Yksi sivu pystyasennossa -valinta käytöstä säilyttääksesi kaksisivuisen näkymän.</p></details>
+                    </article>
+                    <article class="faq-category" id="security">
+                        <h3>Tiedot ja turvallisuus</h3>
+                        <details open><summary>Lähetetäänkö PDF-tiedostoja laitteen ulkopuolelle?</summary><p>Ei. PDF-lukeminen tapahtuu paikallisesti laitteella.</p></details>
+                        <details><summary>Ovatko sovelluksen sisäiset ostokset pakollisia?</summary><p>Eivät. Pronssi, Hopea ja Kulta ovat valinnaisia kertaostoksia vaihtoehtoisille kuvakkeille. Kaikki lukuominaisuudet ovat ilmaisia.</p></details>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+<section class="section" id="diagnostics">
+    <div class="container"><div class="section-heading"><h2>Paikallinen diagnostiikka ja lokit</h2><p>Asetusten Diagnostiikka-näkymässä voit ajaa laitetarkistuksia ja katsoa lokeja. Lokit eivät sisällä henkilötietoja, tiedostosisältöä tai salasanoja. Mitään ei lähetetä automaattisesti.</p></div></div>
+</section>
+        <section class="section" id="troubleshooting" aria-labelledby="troubleshooting-title">
+            <div class="container">
+                <div class="section-heading"><h2 id="troubleshooting-title">Vianmääritys</h2><p>Kokeile näitä vaiheita järjestyksessä, jos sovellus ei toimi odotetusti.</p></div>
+                <div class="steps">
+                    <article class="step"><h3>Käynnistä sovellus uudelleen</h3><p>Sulje sovellus kokonaan ja avaa se uudelleen.</p></article>
+                    <article class="step"><h3>Tarkista PDF-tiedosto</h3><p>Kokeile toista PDF-tiedostoa ja varmista, että tiedosto on ladattu kokonaan iCloud Drivesta.</p></article>
+                    <article class="step"><h3>Nollaa asetukset</h3><p>Palauta oletusasetukset Asetusten Nollaa-toiminnolla.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact" aria-labelledby="contact-title">
+<div class="container"><h2 id="contact-title">Vikailmoitukset ja yksityiset tiedustelut</h2>
+<p>Aloita kirjallisella kuvauksella ja toistovaiheilla. Oikeaa nimeäsi ei tarvita.</p>
+<div class="contact-grid"><article class="contact-card"><h3>Julkinen vikailmoitus (GitHub Issues)</h3>
+<p>Älä julkaise henkilötietoja, PDF-tiedostoja tai kuvakaappauksia julkisesti.</p>
+<a class="button" href="https://github.com/tyamada/MihirakiPDFViewer/issues" rel="noopener">Julkinen vikailmoitus (GitHub Issues)</a></article>
+<article class="contact-card"><h3>Yksityiset tiedustelut (sähköposti)</h3>
+<p>Lähetä kuvakaappauksia vain sähköpostitse, kun teksti ei riitä. Peitä PDF-sisältö ja nimet ennen lähettämistä.</p>
+<a class="button secondary" href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a></article></div>
+<p><a href="privacy_fi.html#support-retention">Katso tukitietojen säilytyskäytäntö</a></p>
+</div></section>
+
+<section class="section" id="privacy-access">
+    <div class="container"><h2>Tietosuojakäytäntö</h2><p>Tietosuojakäytäntö on saatavilla Asetusten yläosasta ja Sovelluksen tiedoista avaamatta PDF:ää tai tekemättä ostosta.</p></div>
+</section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <small>&copy; 2026 Takuma Yamada. All rights reserved.</small>
+            <div class="footer-links">
+                <a href="https://tyamada.github.io/manga-prompt-kit/samples/en/">Esimerkki-PDF:t</a>
+                <a href="index_fi.html">Etusivu</a>
+                <a href="support_fi.html">Tuki</a>
+                <a href="privacy_fi.html">Tietosuojakäytäntö</a>
+                <a href="README.md">README</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

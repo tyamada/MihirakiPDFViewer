@@ -45,6 +45,18 @@
             "state": "translated",
             "value": ""
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
         }
       }
     },
@@ -135,6 +147,18 @@
           }
         },
         "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "hi": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@: %2$@"
@@ -264,6 +288,18 @@
             "state": "translated",
             "value": "%1$@: %2$lld"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
         }
       }
     },
@@ -354,6 +390,18 @@
           }
         },
         "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "hi": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld / %2$lld"
@@ -476,6 +524,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "En GitHub-konto er påkrævet. Oplysningerne, du indsender, kan blive offentligt synlige."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub-tili vaaditaan. Lähettämäsi tiedot voivat olla julkisesti näkyvissä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub खाता आवश्यक है। आपके द्वारा सबमिट की गई जानकारी सार्वजनिक रूप से दिखाई दे सकती है।"
           }
         }
       }
@@ -613,6 +673,18 @@
             "state": "translated",
             "value": "Skærmbilleder modtages kun via privat e-mail til tyamada.support@gmail.com, når tekst alene ikke kan genskabe problemet, og et billede er nødvendigt."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuvakaappauksia vastaanotetaan vain yksityisellä sähköpostilla osoitteeseen tyamada.support@gmail.com, kun pelkkä teksti ei riitä ongelman toistamiseen ja kuva on tarpeen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जब केवल टेक्स्ट से समस्या को दोहराया न जा सके और छवि आवश्यक हो, तो स्क्रीनशॉट केवल tyamada.support@gmail.com पर निजी ईमेल द्वारा स्वीकार किए जाते हैं।"
+          }
         }
       }
     },
@@ -730,6 +802,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "En kort opsummering af problemet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lyhyt tiivistelmä ongelmasta"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समस्या का संक्षिप्त सारांश"
           }
         }
       }
@@ -849,6 +933,18 @@
             "state": "translated",
             "value": "Alle tests bestod."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaikki testit läpäisty."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सभी परीक्षण सफल रहे।"
+          }
         }
       }
     },
@@ -966,6 +1062,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "App"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovellus"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप"
           }
         }
       }
@@ -1085,6 +1193,18 @@
             "state": "translated",
             "value": "Appoplysninger"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluksen tiedot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप जानकारी"
+          }
         }
       }
     },
@@ -1202,6 +1322,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Applogge"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluslokit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप लॉग"
           }
         }
       }
@@ -1321,6 +1453,18 @@
             "state": "translated",
             "value": "Appoplysninger"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluksen tiedot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप जानकारी"
+          }
         }
       }
     },
@@ -1439,6 +1583,18 @@
             "state": "translated",
             "value": "Appversion"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovellusversio"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप संस्करण"
+          }
         }
       }
     },
@@ -1556,6 +1712,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Appversion: %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovellusversio: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप संस्करण: %@"
           }
         }
       }
@@ -1681,6 +1849,18 @@
             "state": "translated",
             "value": "Appversion: %1$@ (%2$@)"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovellusversio: %1$@ (%2$@)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप संस्करण: %1$@ (%2$@)"
+          }
         }
       }
     },
@@ -1798,6 +1978,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tilgængelig hukommelse"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytettävissä oleva muisti"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपलब्ध मेमोरी"
           }
         }
       }
@@ -1917,6 +2109,18 @@
             "state": "translated",
             "value": "Tilgængelig hukommelse: %@"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytettävissä oleva muisti: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपलब्ध मेमोरी: %@"
+          }
         }
       }
     },
@@ -2035,6 +2239,18 @@
             "state": "translated",
             "value": "Tilgængelig lagerplads"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytettävissä oleva tallennustila"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपलब्ध संग्रहण"
+          }
         }
       }
     },
@@ -2152,6 +2368,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tilgængelig lagerplads kunne ikke læses."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytettävissä olevaa tallennustilaa ei voitu lukea."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपलब्ध संग्रहण पढ़ा नहीं जा सका।"
           }
         }
       }
@@ -2283,6 +2511,18 @@
             "state": "translated",
             "value": "Tilgængelig lagerplads vises kun på denne enhed og udelades fra delte diagnostikresultater."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytettävissä oleva tallennustila näytetään vain tällä laitteella eikä se sisälly jaettuihin diagnostiikkatuloksiin."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपलब्ध संग्रहण केवल इस डिवाइस पर दिखाया जाता है और साझा किए गए डायग्नोस्टिक परिणामों में शामिल नहीं किया जाता।"
+          }
         }
       }
     },
@@ -2400,6 +2640,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Før du rapporterer"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ennen ilmoittamista"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रिपोर्ट करने से पहले"
           }
         }
       }
@@ -2519,6 +2771,18 @@
             "state": "translated",
             "value": "Bronzesupporter"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronssitukija"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ब्रॉन्ज़ समर्थक"
+          }
         }
       }
     },
@@ -2637,6 +2901,18 @@
             "state": "translated",
             "value": "Build"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koontiversio"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बिल्ड"
+          }
         }
       }
     },
@@ -2754,6 +3030,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cachelager"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välimuisti"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कैश संग्रहण"
           }
         }
       }
@@ -2891,6 +3179,18 @@
             "state": "translated",
             "value": "Før du sender et billede via e-mail, skal du skjule PDF-indhold, filnavne, navne, notifikationer og andre oplysninger, der ikke er nødvendige for fejlfindingen. Hvis du vedlægger diagnostik eller logge, så gennemgå indholdet og modtageren før afsendelse. Intet sendes automatisk."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ennen kuvan lähettämistä sähköpostitse peitä PDF-sisältö, tiedostonimet, nimet, ilmoitukset ja muut tiedot, joita ei tarvita selvitykseen. Jos liität diagnostiikan tai lokeja, tarkista sisältö ja vastaanottaja ennen lähettämistä. Mitään ei lähetetä automaattisesti."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ईमेल से छवि भेजने से पहले PDF सामग्री, फ़ाइल नाम, नाम, सूचनाएँ और जांच के लिए अनावश्यक अन्य जानकारी छिपाएँ। यदि आप डायग्नोस्टिक्स या लॉग शामिल करते हैं, तो भेजने से पहले सामग्री और प्राप्तकर्ता की जांच करें। कुछ भी स्वचालित रूप से नहीं भेजा जाता।"
+          }
         }
       }
     },
@@ -3008,6 +3308,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Behagelig læsning"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mukava lukeminen"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आरामदायक पठन"
           }
         }
       }
@@ -3127,6 +3439,18 @@
             "state": "translated",
             "value": "Ophavsret"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekijänoikeus"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कॉपीराइट"
+          }
         }
       }
     },
@@ -3245,6 +3569,18 @@
             "state": "translated",
             "value": "Enhedstestresultater"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laitetestin tulokset"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डिवाइस परीक्षण परिणाम"
+          }
         }
       }
     },
@@ -3357,6 +3693,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Enhedstest"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laitetestaus"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डिवाइस परीक्षण"
           }
         }
       }
@@ -3476,6 +3824,18 @@
             "state": "translated",
             "value": "Enhedstests"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laitetestit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डिवाइस परीक्षण"
+          }
         }
       }
     },
@@ -3589,6 +3949,18 @@
             "state": "translated",
             "value": "Enhedsnavn"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laitteen nimi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डिवाइस का नाम"
+          }
         }
       }
     },
@@ -3701,6 +4073,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Enhed: %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laite: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डिवाइस: %@"
           }
         }
       }
@@ -3820,6 +4204,18 @@
             "state": "translated",
             "value": "Diagnostikværktøjer"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostiikkatyökalut"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डायग्नोस्टिक उपकरण"
+          }
         }
       }
     },
@@ -3937,6 +4333,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Diagnostikoplysninger"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostiikkatiedot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डायग्नोस्टिक जानकारी"
           }
         }
       }
@@ -4056,6 +4464,18 @@
             "state": "translated",
             "value": "Diagnostikresultater og logge forbliver på denne enhed, medmindre du udtrykkeligt deler dem."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostiikkatulokset ja lokit pysyvät tällä laitteella, ellet erikseen jaa niitä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डायग्नोस्टिक परिणाम और लॉग इसी डिवाइस पर रहते हैं जब तक आप उन्हें स्वयं साझा न करें।"
+          }
         }
       }
     },
@@ -4173,6 +4593,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Diagnostik"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostiikka"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डायग्नोस्टिक्स"
           }
         }
       }
@@ -4310,6 +4742,18 @@
             "state": "translated",
             "value": "Retning"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suunta"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दिशा"
+          }
         }
       }
     },
@@ -4446,6 +4890,18 @@
             "state": "translated",
             "value": "Offentliggør ikke personoplysninger, PDF-filer eller deres indhold, filnavne eller skærmbilleder i offentlige GitHub Issues."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Älä julkaise henkilötietoja, PDF-tiedostoja tai niiden sisältöä, tiedostonimiä tai kuvakaappauksia julkisissa GitHub Issues -ilmoituksissa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सार्वजनिक GitHub Issues में व्यक्तिगत जानकारी, PDF फ़ाइलें या उनकी सामग्री, फ़ाइल नाम या स्क्रीनशॉट पोस्ट न करें।"
+          }
         }
       }
     },
@@ -4570,6 +5026,18 @@
             "state": "translated",
             "value": "Færdig"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valmis"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पूर्ण"
+          }
         }
       }
     },
@@ -4687,6 +5155,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Varighed: %lld ms"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kesto: %lld ms"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अवधि: %lld ms"
           }
         }
       }
@@ -4806,6 +5286,18 @@
             "state": "translated",
             "value": "Mislykkedes"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Epäonnistui"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "असफल"
+          }
         }
       }
     },
@@ -4923,6 +5415,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kom i gang"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aloittaminen"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शुरुआत करें"
           }
         }
       }
@@ -5042,6 +5546,18 @@
             "state": "translated",
             "value": "Guldsupporter"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kultatukija"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गोल्ड समर्थक"
+          }
         }
       }
     },
@@ -5160,6 +5676,18 @@
             "state": "translated",
             "value": "Hjælp"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohje"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सहायता"
+          }
         }
       }
     },
@@ -5277,6 +5805,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hvor ofte problemet opstår"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuinka usein ongelma esiintyy"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समस्या कितनी बार होती है"
           }
         }
       }
@@ -5414,6 +5954,18 @@
             "state": "translated",
             "value": "Start med en skriftlig beskrivelse: opsummer problemet, angiv trin til at genskabe det, og forklar hvad du forventede, og hvad der faktisk skete. Dit rigtige navn er ikke påkrævet."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aloita kirjallisella kuvauksella: tiivistä ongelma, anna toistovaiheet ja kerro, mitä odotit ja mitä todella tapahtui. Oikeaa nimeäsi ei tarvita."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लिखित विवरण से शुरुआत करें: समस्या का सारांश दें, इसे दोहराने के चरण बताएं, और समझाएं कि आपने क्या अपेक्षा की थी और वास्तव में क्या हुआ। आपका वास्तविक नाम आवश्यक नहीं है।"
+          }
         }
       }
     },
@@ -5532,6 +6084,18 @@
             "state": "translated",
             "value": "Medtag i din rapport"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sisällytä ilmoitukseen"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अपनी रिपोर्ट में शामिल करें"
+          }
         }
       }
     },
@@ -5644,6 +6208,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Koyomi-supporter"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi-tukija"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोयोमी समर्थक"
           }
         }
       }
@@ -5763,6 +6339,18 @@
             "state": "translated",
             "value": "Seneste 24 timer"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viimeiset 24 tuntia"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पिछले 24 घंटे"
+          }
         }
       }
     },
@@ -5880,6 +6468,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Licens"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisenssi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लाइसेंस"
           }
         }
       }
@@ -5999,6 +6599,18 @@
             "state": "translated",
             "value": "Indlæser logge…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladataan lokeja…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लॉग लोड हो रहे हैं…"
+          }
         }
       }
     },
@@ -6111,6 +6723,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lokalt lager"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paikallinen tallennustila"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "स्थानीय संग्रहण"
           }
         }
       }
@@ -6248,6 +6872,18 @@
             "state": "translated",
             "value": "Vælg modtager og om du vil sende. Gennemgå teksten og eventuelle tilføjede billeder. Supportbeskeder kan knyttes til din sag; deling gør dem ikke anonyme."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse vastaanottaja ja päätös lähettämisestä. Tarkista teksti ja mahdolliset kuvat. Tukiviestit voidaan yhdistää tapaukseesi; jakaminen ei tee niistä nimettömiä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्राप्तकर्ता और भेजने का निर्णय आप स्वयं चुनते हैं। टेक्स्ट और जोड़ी गई छवियों की समीक्षा करें। सहायता संदेश आपके मामले से जोड़े जा सकते हैं; साझा करने से वे अनाम नहीं हो जाते।"
+          }
         }
       }
     },
@@ -6384,6 +7020,18 @@
             "state": "translated",
             "value": "Genererede felter: app- og OS-versioner, hændelsestyper, tidsstempler, antal og behandlingstider."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luodut kentät: sovellus- ja käyttöjärjestelmäversiot, tapahtumatyypit, aikaleimat, määrät ja käsittelyajat."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जनरेट किए गए फ़ील्ड: ऐप और OS संस्करण, इवेंट प्रकार, टाइमस्टैम्प, गणना और प्रोसेसिंग अवधि।"
+          }
         }
       }
     },
@@ -6501,6 +7149,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Logge ældre end 24 timer slettes automatisk."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yli 24 tuntia vanhat lokit poistetaan automaattisesti."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24 घंटे से पुराने लॉग स्वचालित रूप से हटा दिए जाते हैं।"
           }
         }
       }
@@ -6620,6 +7280,18 @@
             "state": "translated",
             "value": "Resultater"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osumat"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "परिणाम"
+          }
         }
       }
     },
@@ -6738,6 +7410,18 @@
             "state": "translated",
             "value": "MihirakiPDFViewer-applogge"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDFViewer-sovelluslokit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDFViewer ऐप लॉग"
+          }
         }
       }
     },
@@ -6850,6 +7534,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Model"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Malli"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मॉडल"
           }
         }
       }
@@ -6981,6 +7677,18 @@
             "state": "translated",
             "value": "Modelidentifikator"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mallitunniste"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मॉडल पहचानकर्ता"
+          }
         }
       }
     },
@@ -7110,6 +7818,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modelidentifikator: %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mallitunniste: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मॉडल पहचानकर्ता: %@"
           }
         }
       }
@@ -7241,6 +7961,18 @@
             "state": "translated",
             "value": "Modelnavn"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mallinimi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मॉडल का नाम"
+          }
         }
       }
     },
@@ -7371,6 +8103,18 @@
             "state": "translated",
             "value": "Modelnavn: %@"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mallinimi: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मॉडल का नाम: %@"
+          }
         }
       }
     },
@@ -7483,6 +8227,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Model: %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Malli: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मॉडल: %@"
           }
         }
       }
@@ -7602,6 +8358,18 @@
             "state": "translated",
             "value": "Navn"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nimi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नाम"
+          }
         }
       }
     },
@@ -7719,6 +8487,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ingen mærker endnu"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei vielä merkkejä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अभी कोई बैज नहीं"
           }
         }
       }
@@ -7844,6 +8624,18 @@
             "state": "translated",
             "value": "Ingen indholdsfortegnelse"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei sisällysluetteloa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोई विषय-सूची नहीं"
+          }
         }
       }
     },
@@ -7961,6 +8753,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ingen logge"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei lokeja"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोई लॉग नहीं"
           }
         }
       }
@@ -8098,6 +8902,18 @@
             "state": "translated",
             "value": "Genererede felter: app- og OS-versioner, hændelsestyper, tidsstempler, antal og behandlingstider."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luodut kentät: sovellus- ja käyttöjärjestelmäversiot, tapahtumatyypit, aikaleimat, määrät ja käsittelyajat."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जनरेट किए गए फ़ील्ड: ऐप और OS संस्करण, इवेंट प्रकार, टाइमस्टैम्प, गणना और प्रोसेसिंग अवधि।"
+          }
         }
       }
     },
@@ -8215,6 +9031,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ikke tilgængelig"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei saatavilla"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपलब्ध नहीं"
           }
         }
       }
@@ -8334,6 +9162,18 @@
             "state": "translated",
             "value": "OS-version"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käyttöjärjestelmäversio"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS संस्करण"
+          }
         }
       }
     },
@@ -8451,6 +9291,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "OS-version: %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käyttöjärjestelmäversio: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS संस्करण: %@"
           }
         }
       }
@@ -8575,6 +9427,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "OS-version: %1$@ %2$@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käyttöjärjestelmäversio: %1$@ %2$@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS संस्करण: %1$@ %2$@"
           }
         }
       }
@@ -8712,6 +9576,18 @@
             "state": "translated",
             "value": "Offentlig fejlrapport (GitHub Issues)"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Julkinen vikailmoitus (GitHub Issues)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सार्वजनिक बग रिपोर्ट (GitHub Issues)"
+          }
         }
       }
     },
@@ -8829,6 +9705,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open source-licens"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avoimen lähdekoodin lisenssi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ओपन सोर्स लाइसेंस"
           }
         }
       }
@@ -8948,6 +9836,18 @@
             "state": "translated",
             "value": "PDF-gengivelse"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-renderöinti"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF रेंडरिंग"
+          }
         }
       }
     },
@@ -9065,6 +9965,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Side"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sivu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पृष्ठ"
           }
         }
       }
@@ -9184,6 +10096,18 @@
             "state": "translated",
             "value": "Sider"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sivut"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पृष्ठ"
+          }
         }
       }
     },
@@ -9302,6 +10226,18 @@
             "state": "translated",
             "value": "Bestået"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läpäisty"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सफल"
+          }
         }
       }
     },
@@ -9419,6 +10355,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Anonymitet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tietosuoja"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गोपनीयता"
           }
         }
       }
@@ -9549,6 +10497,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Anonymitetspolitik"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tietosuojakäytäntö"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गोपनीयता नीति"
           }
         }
       }
@@ -9686,6 +10646,18 @@
             "state": "translated",
             "value": "Private henvendelser (e-mail)"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yksityiset tiedustelut (sähköposti)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "निजी पूछताछ (ईमेल)"
+          }
         }
       }
     },
@@ -9804,6 +10776,18 @@
             "state": "translated",
             "value": "Beskyt dit privatliv"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suojaa yksityisyytesi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अपनी गोपनीयता सुरक्षित रखें"
+          }
         }
       }
     },
@@ -9921,6 +10905,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Opdater"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivitä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रीफ़्रेश करें"
           }
         }
       }
@@ -10058,6 +11054,18 @@
             "state": "translated",
             "value": "Rapporter et problem"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ilmoita ongelmasta"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समस्या की रिपोर्ट करें"
+          }
         }
       }
     },
@@ -10175,6 +11183,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Resultat: %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tulos: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "परिणाम: %@"
           }
         }
       }
@@ -10294,6 +11314,18 @@
             "state": "translated",
             "value": "Resultater"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tulokset"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "परिणाम"
+          }
         }
       }
     },
@@ -10412,6 +11444,18 @@
             "state": "translated",
             "value": "Opbevaring: 24 timer"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Säilytysaika: 24 tuntia"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अवधारण: 24 घंटे"
+          }
         }
       }
     },
@@ -10524,6 +11568,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kør kontroller på enheden, gennemse privatlivssikre logge og forbered oplysninger til en fejlrapport fra skærmen Diagnostik."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suorita laitetarkistukset, tarkastele yksityisyyttä suojaavia lokeja ja valmistele tiedot ongelmailmoitusta varten Diagnostiikka-näytössä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डायग्नोस्टिक्स स्क्रीन से डिवाइस जांच चलाएँ, गोपनीयता-सुरक्षित लॉग देखें और समस्या रिपोर्ट के लिए जानकारी तैयार करें।"
           }
         }
       }
@@ -10643,6 +11699,18 @@
             "state": "translated",
             "value": "Kør tests igen"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suorita testit uudelleen"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "परीक्षण फिर से चलाएँ"
+          }
         }
       }
     },
@@ -10760,6 +11828,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kør tests på denne enhed"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suorita testit tällä laitteella"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस डिवाइस पर परीक्षण चलाएँ"
           }
         }
       }
@@ -10879,6 +11959,18 @@
             "state": "translated",
             "value": "Kører tests…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suoritetaan testejä…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "परीक्षण चल रहे हैं…"
+          }
         }
       }
     },
@@ -10996,6 +12088,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Indstillingsguide"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asetusopas"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सेटिंग्स गाइड"
           }
         }
       }
@@ -11115,6 +12219,18 @@
             "state": "translated",
             "value": "Del"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jaa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "साझा करें"
+          }
         }
       }
     },
@@ -11232,6 +12348,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sølvsupporter"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hopeatukija"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सिल्वर समर्थक"
           }
         }
       }
@@ -11351,6 +12479,18 @@
             "state": "translated",
             "value": "Nogle tests mislykkedes."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osa testeistä epäonnistui."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कुछ परीक्षण असफल रहे।"
+          }
         }
       }
     },
@@ -11468,6 +12608,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Trin der genskaber problemet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaiheet ongelman toistamiseksi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समस्या को दोहराने के चरण"
           }
         }
       }
@@ -11587,6 +12739,18 @@
             "state": "translated",
             "value": "Støt udvikleren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tue kehittäjää"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डेवलपर का समर्थन करें"
+          }
         }
       }
     },
@@ -11705,6 +12869,18 @@
             "state": "translated",
             "value": "Støt udvikleren for at låse op for et supportermærke."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tue kehittäjää avataksesi tukijamerkin."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समर्थक बैज अनलॉक करने के लिए डेवलपर का समर्थन करें।"
+          }
         }
       }
     },
@@ -11822,6 +12998,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Supportermærker"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tukijamerkit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समर्थक बैज"
           }
         }
       }
@@ -11947,6 +13135,18 @@
             "state": "translated",
             "value": "Indholdsfortegnelse"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sisällysluettelo"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "विषय-सूची"
+          }
         }
       }
     },
@@ -12064,6 +13264,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Testdato"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testipäivä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "परीक्षण तिथि"
           }
         }
       }
@@ -12183,6 +13395,18 @@
             "state": "translated",
             "value": "Testdato: %@"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testipäivä: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "परीक्षण तिथि: %@"
+          }
         }
       }
     },
@@ -12300,6 +13524,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Testoplysninger"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testitiedot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "परीक्षण जानकारी"
           }
         }
       }
@@ -12437,6 +13673,18 @@
             "state": "translated",
             "value": "Delte resultater indeholder app- og OS-versioner, enhedsmodel, hukommelse, testdato og kontrolresultater. Vælg modtager og om du vil sende. Gennemgå tilføjet tekst eller billeder; supportbeskeder kan knyttes til din sag."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jaetut tulokset sisältävät sovellus- ja käyttöjärjestelmäversiot, laitemallin, muistin, testipäivän ja tarkistustulokset. Valitse vastaanottaja ja päätös lähettämisestä. Tarkista lisätty teksti tai kuvat; tukiviestit voidaan yhdistää tapaukseesi."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "साझा परिणामों में ऐप और OS संस्करण, डिवाइस मॉडल, मेमोरी, परीक्षण तिथि और जांच परिणाम शामिल होते हैं। प्राप्तकर्ता और भेजने का निर्णय स्वयं करें। जोड़े गए टेक्स्ट या छवियों की समीक्षा करें; सहायता संदेश आपके मामले से जोड़े जा सकते हैं।"
+          }
         }
       }
     },
@@ -12555,6 +13803,18 @@
             "state": "translated",
             "value": "Appversionen kunne ikke læses."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovellusversiota ei voitu lukea."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप संस्करण पढ़ा नहीं जा सका।"
+          }
         }
       }
     },
@@ -12672,6 +13932,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Den genererede PDF kunne ikke læses."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luotua PDF-tiedostoa ei voitu lukea."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जनरेट की गई PDF पढ़ी नहीं जा सकी।"
           }
         }
       }
@@ -12802,6 +14074,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Anonymitetspolitikken er tilgængelig fra Indstillinger og Appoplysninger uden at åbne en PDF eller foretage et køb."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tietosuojakäytäntö on saatavilla Asetuksista ja Sovelluksen tiedoista avaamatta PDF-tiedostoa tai tekemättä ostosta."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गोपनीयता नीति बिना PDF खोले या खरीदारी किए सेटिंग्स और ऐप जानकारी से उपलब्ध है।"
           }
         }
       }
@@ -12939,6 +14223,18 @@
             "state": "translated",
             "value": "Cachelageret kunne ikke kontrolleres."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välimuistia ei voitu tarkistaa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कैश संग्रहण की जांच नहीं हो सकी।"
+          }
         }
       }
     },
@@ -13056,6 +14352,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Der er ingen logge fra de seneste 24 timer."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viimeisen 24 tunnin ajalta ei ole lokeja."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पिछले 24 घंटों में कोई लॉग नहीं हैं।"
           }
         }
       }
@@ -13181,6 +14489,18 @@
             "state": "translated",
             "value": "Denne PDF indeholder ingen indholdsfortegnelse."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämä PDF ei sisällä sisällysluetteloa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस PDF में विषय-सूची की जानकारी नहीं है।"
+          }
         }
       }
     },
@@ -13299,6 +14619,18 @@
             "state": "translated",
             "value": "Samlet hukommelse"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muistia yhteensä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कुल मेमोरी"
+          }
         }
       }
     },
@@ -13416,6 +14748,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Samlet hukommelse: %@"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muistia yhteensä: %@"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कुल मेमोरी: %@"
           }
         }
       }
@@ -13553,6 +14897,18 @@
             "state": "translated",
             "value": "Standardtilstand"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vakiotila"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मानक मोड"
+          }
         }
       }
     },
@@ -13689,6 +15045,18 @@
             "state": "translated",
             "value": "Kompatibilitetstilstand"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yhteensopivuustila"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "संगतता मोड"
+          }
         }
       }
     },
@@ -13800,6 +15168,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uden titel"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nimetön"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शीर्षकहीन"
           }
         }
       }
@@ -13919,6 +15299,18 @@
             "state": "translated",
             "value": "Version"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versio"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "संस्करण"
+          }
         }
       }
     },
@@ -14036,6 +15428,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vis applogge"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä sovelluslokit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप लॉग देखें"
           }
         }
       }
@@ -14155,6 +15559,18 @@
             "state": "translated",
             "value": "Hvad du forventede, og hvad der faktisk skete"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitä odotit ja mitä todella tapahtui"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपने क्या अपेक्षा की थी और वास्तव में क्या हुआ"
+          }
         }
       }
     },
@@ -14272,6 +15688,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Din appversion, OS-version, enhed og relevante visningsindstillinger"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovellusversio, käyttöjärjestelmäversio, laite ja olennaiset näyttöasetukset"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपका ऐप संस्करण, OS संस्करण, डिवाइस और संबंधित दृश्य सेटिंग्स"
           }
         }
       }
@@ -14409,6 +15837,18 @@
             "state": "translated",
             "value": "Alternative appsymboler understøttes ikke i dette miljø."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaihtoehtoisia sovelluskuvakkeita ei tueta tässä ympäristössä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस वातावरण में वैकल्पिक ऐप आइकन समर्थित नहीं हैं।"
+          }
         }
       }
     },
@@ -14544,6 +15984,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kunne ikke ændre appsymbolet."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluskuvaketta ei voitu vaihtaa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप आइकन बदला नहीं जा सका।"
           }
         }
       }
@@ -14682,6 +16134,18 @@
             "state": "translated",
             "value": "Appinfo"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluksen tiedot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप जानकारी"
+          }
         }
       }
     },
@@ -14806,6 +16270,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Applogge"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluslokit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप लॉग"
           }
         }
       }
@@ -14944,6 +16420,18 @@
             "state": "translated",
             "value": "Mihiraki: Tosidet PDF-læser"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Kaksisivuinen PDF"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: दो-पृष्ठ PDF रीडर"
+          }
         }
       }
     },
@@ -15080,6 +16568,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Appnavn"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluksen nimi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप का नाम"
           }
         }
       }
@@ -15219,6 +16719,18 @@
             "state": "translated",
             "value": "Vis mærkedetaljer"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä merkin tiedot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बैज विवरण देखें"
+          }
         }
       }
     },
@@ -15355,6 +16867,18 @@
             "state": "translated",
             "value": "Annuller"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peruuta"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रद्द करें"
+          }
         }
       }
     },
@@ -15490,6 +17014,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Skift symbol"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaihda kuvake"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आइकन बदलें"
           }
         }
       }
@@ -15628,6 +17164,18 @@
             "state": "translated",
             "value": "Luk"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sulje"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बंद करें"
+          }
         }
       }
     },
@@ -15761,6 +17309,18 @@
           }
         },
         "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "hi": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"
@@ -15902,6 +17462,18 @@
             "state": "translated",
             "value": "Ophavsret"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekijänoikeus"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कॉपीराइट"
+          }
         }
       }
     },
@@ -16037,6 +17609,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Forsideindstilling"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kansisivuasetus"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कवर पृष्ठ सेटिंग"
           }
         }
       }
@@ -16174,6 +17758,18 @@
             "state": "translated",
             "value": "Din støtte hjælper med at holde appen opdateret. Du kan bruge alle funktioner uden at foretage et køb."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tukesi auttaa pitämään sovelluksen ajan tasalla. Voit käyttää kaikkia ominaisuuksia ilman ostosta."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपका समर्थन ऐप को अपडेट रखने में मदद करता है। आप बिना खरीदारी किए सभी सुविधाओं का उपयोग कर सकते हैं।"
+          }
         }
       }
     },
@@ -16310,6 +17906,18 @@
             "state": "translated",
             "value": "Støt udvikleren"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tue kehittäjää"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डेवलपर का समर्थन करें"
+          }
         }
       }
     },
@@ -16428,6 +18036,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Enhedstest"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laitetestaus"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डिवाइस परीक्षण"
           }
         }
       }
@@ -16566,6 +18186,18 @@
             "state": "translated",
             "value": "Venstre mod højre (L2R)"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vasemmalta oikealle (L2R)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बाएँ से दाएँ (L2R)"
+          }
         }
       }
     },
@@ -16702,6 +18334,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Højre mod venstre (R2L)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oikealta vasemmalle (R2L)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दाएँ से बाएँ (R2L)"
           }
         }
       }
@@ -16840,6 +18484,18 @@
             "state": "translated",
             "value": "Visningsindstillinger"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näyttöasetukset"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दृश्य सेटिंग्स"
+          }
         }
       }
     },
@@ -16977,6 +18633,18 @@
             "state": "translated",
             "value": "Dokumentinfo"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asiakirjan tiedot"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दस्तावेज़ जानकारी"
+          }
         }
       }
     },
@@ -17101,6 +18769,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Indtast kampagnekode"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syötä kampanjakoodi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्रमोशन कोड दर्ज करें"
           }
         }
       }
@@ -17239,6 +18919,18 @@
             "state": "translated",
             "value": "Fejl"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Virhe"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "त्रुटि"
+          }
         }
       }
     },
@@ -17376,6 +19068,18 @@
             "state": "translated",
             "value": "Der opstod en fejl."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tapahtui virhe."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक त्रुटि हुई।"
+          }
         }
       }
     },
@@ -17512,6 +19216,18 @@
             "state": "translated",
             "value": "Fejl"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Virhe"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "त्रुटि"
+          }
         }
       }
     },
@@ -17636,6 +19352,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gå til støtteskærmen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siirry tukinäyttöön"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समर्थन स्क्रीन पर जाएँ"
           }
         }
       }
@@ -17773,6 +19501,18 @@
             "state": "translated",
             "value": "Vælg modtager og om du vil sende. Gennemgå teksten og eventuelle tilføjede billeder. Supportbeskeder kan knyttes til din sag; deling gør dem ikke anonyme."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse vastaanottaja ja päätös lähettämisestä. Tarkista teksti ja mahdolliset kuvat. Tukiviestit voidaan yhdistää tapaukseesi; jakaminen ei tee niistä nimettömiä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्राप्तकर्ता और भेजने का निर्णय स्वयं चुनें। टेक्स्ट और जोड़ी गई छवियों की समीक्षा करें। सहायता संदेश आपके मामले से जोड़े जा सकते हैं; साझा करने से वे अनाम नहीं हो जाते।"
+          }
         }
       }
     },
@@ -17908,6 +19648,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Åbn Rapporter et problem fra Hjælp for de samme rapporteringsinstruktioner. Start med tekst; brug offentlige GitHub Issues eller privat e-mail. Skærmbilleder modtages kun via privat e-mail, når tekst ikke er tilstrækkeligt. Dit rigtige navn er ikke påkrævet. Gennemgå diagnostik, logge og modtager før afsendelse."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa Ilmoita ongelmasta Ohjeesta nähdäksesi samat ohjeet. Aloita tekstillä; käytä julkista GitHub Issues -palvelua tai yksityistä sähköpostia. Kuvakaappauksia vastaanotetaan vain yksityisellä sähköpostilla, kun teksti ei riitä. Oikeaa nimeäsi ei tarvita. Tarkista diagnostiikka, lokit ja vastaanottaja ennen lähettämistä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समान रिपोर्टिंग निर्देशों के लिए सहायता से समस्या की रिपोर्ट करें खोलें। टेक्स्ट से शुरुआत करें; सार्वजनिक GitHub Issues या निजी ईमेल का उपयोग करें। टेक्स्ट पर्याप्त न होने पर स्क्रीनशॉट केवल निजी ईमेल द्वारा स्वीकार किए जाते हैं। आपका वास्तविक नाम आवश्यक नहीं है। भेजने से पहले डायग्नोस्टिक्स, लॉग और प्राप्तकर्ता की जांच करें।"
           }
         }
       }
@@ -18046,6 +19798,18 @@
             "state": "translated",
             "value": "Brug diagnostikværktøjer på enheden og gennemgå privatlivsoplysninger, før du deler resultater."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytä laitteen diagnostiikkatyökaluja ja tarkista tietosuojatiedot ennen tulosten jakamista."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "परिणाम साझा करने से पहले डिवाइस डायग्नोस्टिक उपकरणों का उपयोग करें और गोपनीयता जानकारी की समीक्षा करें।"
+          }
         }
       }
     },
@@ -18182,6 +19946,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Brug layoutindstillingerne i menuen til at skifte mellem enkeltside- og tosidet visning."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaihda yksi- ja kaksisivuisen näkymän välillä valikon asetteluvalinnoista."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एकल-पृष्ठ और दो-पृष्ठ दृश्यों के बीच स्विच करने के लिए मेनू में लेआउट विकल्पों का उपयोग करें।"
           }
         }
       }
@@ -18320,6 +20096,18 @@
             "state": "translated",
             "value": "Layout"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asettelu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लेआउट"
+          }
         }
       }
     },
@@ -18456,6 +20244,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tryk på skærmen for at vise eller skjule værktøjslinjen og skyderen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napauta näyttöä tuodaksesi esiin tai piilottaaksesi työkalupalkin ja liukusäätimen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टूलबार और स्लाइडर को दिखाने या छिपाने के लिए स्क्रीन पर टैप करें।"
           }
         }
       }
@@ -18594,6 +20394,18 @@
             "state": "translated",
             "value": "Menu"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valikko"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मेनू"
+          }
         }
       }
     },
@@ -18730,6 +20542,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Skift side ved at swipe eller bruge skyderen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaihda sivua pyyhkäisemällä tai liukusäätimellä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "स्वाइप करके या स्लाइडर का उपयोग करके पृष्ठ बदलें।"
           }
         }
       }
@@ -18868,6 +20692,18 @@
             "state": "translated",
             "value": "Bladr mellem sider"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selaa sivuja"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पृष्ठ बदलें"
+          }
         }
       }
     },
@@ -19004,6 +20840,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Brug filvælgeren til at vælge en PDF-fil fra din enhed eller iCloud Drive."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse PDF-tiedosto laitteeltasi tai iCloud Drivesta tiedostovalitsimella."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अपने डिवाइस या iCloud Drive से PDF फ़ाइल चुनने के लिए फ़ाइल पिकर का उपयोग करें।"
           }
         }
       }
@@ -19142,6 +20990,18 @@
             "state": "translated",
             "value": "Åbn PDF"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa PDF"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF खोलें"
+          }
         }
       }
     },
@@ -19278,6 +21138,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gennemse eksempel-PDF'er efter sprog, download en til denne enhed, åbn den i læseren eller slet den lokale kopi, når du ikke længere har brug for den. Download via mobildata beder om bekræftelse. Når du åbner eksempellisten, tjekker appen GitHub for den seneste katalog-JSON-fil. Hvis opdateringen mislykkes, bruges den senest gemte gyldige liste eller den indbyggede liste. PDF-filer downloades kun, når du selv vælger det. Kataloganmodningen kontakter raw.githubusercontent.com, og PDF-downloads kontakter GitHub Releases. Disse tjenester kan modtage din IP-adresse og anmodningsoplysninger."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selaa esimerkki-PDF-tiedostoja kielen mukaan, lataa tiedosto tälle laitteelle, avaa se lukijassa tai poista paikallinen kopio, kun et enää tarvitse sitä. Mobiilidatalla lataaminen pyytää vahvistusta. Kun avaat esimerkkiluettelon, sovellus tarkistaa uusimman luettelo-JSON-tiedoston GitHubista. Jos päivitys epäonnistuu, käytetään viimeisintä kelvollista tallennettua luetteloa tai mukana toimitettua luetteloa. PDF-tiedostot ladataan vain valintasi mukaan. Luettelopyyntö ottaa yhteyttä osoitteeseen raw.githubusercontent.com ja PDF-lataukset GitHub Releases -palveluun. Nämä palvelut voivat saada IP-osoitteesi ja pyyntötiedot."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "भाषा के अनुसार नमूना PDF ब्राउज़ करें, इस डिवाइस पर डाउनलोड करें, व्यूअर में खोलें या आवश्यकता न रहने पर स्थानीय कॉपी हटाएँ। मोबाइल डेटा से डाउनलोड करने पर पुष्टि माँगी जाती है। नमूना सूची खोलने पर ऐप नवीनतम कैटलॉग JSON के लिए GitHub की जांच करता है। अपडेट विफल होने पर पिछली सहेजी गई मान्य सूची या बंडल सूची उपयोग होती है। PDF फ़ाइलें केवल आपके चुनने पर ही डाउनलोड होती हैं। कैटलॉग अनुरोध raw.githubusercontent.com से और PDF डाउनलोड GitHub Releases से जुड़ते हैं। ये सेवाएँ आपका IP पता और अनुरोध जानकारी प्राप्त कर सकती हैं।"
           }
         }
       }
@@ -19416,6 +21288,18 @@
             "state": "translated",
             "value": "Indtast tekst i søgefeltet for at finde bestemt indhold i PDF-filen."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirjoita tekstiä hakukenttään löytääksesi tietyn kohdan PDF-tiedostosta."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF के भीतर विशिष्ट सामग्री खोजने के लिए खोज बार में टेक्स्ट दर्ज करें।"
+          }
         }
       }
     },
@@ -19552,6 +21436,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Søg"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haku"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खोजें"
           }
         }
       }
@@ -19690,6 +21586,18 @@
             "state": "translated",
             "value": "Viser appversion, buildnummer, licens, supportermærker og støttemuligheder."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näyttää sovellusversion, koontiversion, lisenssin, tukijamerkit ja tukivaihtoehdot."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप संस्करण, बिल्ड नंबर, लाइसेंस, समर्थक बैज और समर्थन विकल्प दिखाता है।"
+          }
         }
       }
     },
@@ -19825,6 +21733,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Viser op til 2.000 poster fra de seneste 24 timer, ryddet ved læsning eller registrering. Delte logge indeholder app- og OS-versioner, hændelsestyper, tidsstempler, antal og varigheder. Vælg modtager og om du vil sende."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näyttää enintään 2 000 merkintää viimeisen 24 tunnin ajalta, karsittuna lukemisen tai tallennuksen yhteydessä. Jaetut lokit sisältävät sovellus- ja käyttöjärjestelmäversiot, tapahtumatyypit, aikaleimat, määrät ja kestot. Valitse vastaanottaja ja päätös lähettämisestä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पिछले 24 घंटों की अधिकतम 2,000 प्रविष्टियाँ दिखाता है, जिन्हें पढ़ते या रिकॉर्ड करते समय छांटा जाता है। साझा लॉग में ऐप और OS संस्करण, इवेंट प्रकार, टाइमस्टैम्प, गणना और अवधि होती है। प्राप्तकर्ता और भेजने का निर्णय स्वयं चुनें।"
           }
         }
       }
@@ -19963,6 +21883,18 @@
             "state": "translated",
             "value": "Viser den første side separat som forside i opslagsvisning."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näyttää ensimmäisen sivun erikseen kantena aukeamanäkymässä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दो-पृष्ठ दृश्य में पहले पृष्ठ को अलग कवर के रूप में दिखाता है।"
+          }
         }
       }
     },
@@ -20099,6 +22031,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vælger hvordan forsiden placeres for hver læseretning."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitsee, miten kansisivu sijoitetaan kussakin lukusuunnassa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्रत्येक पठन दिशा के लिए कवर पृष्ठ की स्थिति चुनता है।"
           }
         }
       }
@@ -20237,6 +22181,18 @@
             "state": "translated",
             "value": "Åbner den valgfrie skærm til at støtte udvikleren."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa valinnaisen tukivalintanäytön."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "वैकल्पिक टिप चयन स्क्रीन खोलता है।"
+          }
         }
       }
     },
@@ -20372,6 +22328,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Enhedstests viser kontroller af app, enhed, hukommelse, lager og PDF. Delte resultater udelader tilgængelig lagerplads og dens indvirkning på det samlede resultat. Vælg modtager og om du vil sende."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laitetestit näyttävät sovelluksen, laitteen, muistin, tallennustilan ja PDF:n tarkistukset. Jaetut tulokset eivät sisällä käytettävissä olevaa tallennustilaa tai sen vaikutusta kokonaistulokseen. Valitse vastaanottaja ja päätös lähettämisestä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डिवाइस परीक्षण ऐप, डिवाइस, मेमोरी, संग्रहण और PDF जांच दिखाते हैं। साझा परिणामों में उपलब्ध संग्रहण और समग्र परिणाम पर उसका प्रभाव शामिल नहीं होता। प्राप्तकर्ता और भेजने का निर्णय स्वयं चुनें।"
           }
         }
       }
@@ -20510,6 +22478,18 @@
             "state": "translated",
             "value": "Åbner enhedstests, applogge og værktøjer til fejlrapportering."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa laitetestit, sovelluslokit ja ongelmailmoitustyökalut."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डिवाइस परीक्षण, ऐप लॉग और समस्या रिपोर्टिंग उपकरण खोलता है।"
+          }
         }
       }
     },
@@ -20646,6 +22626,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Viser metadata, sidetal, sidelayout og læseretning for den åbne PDF."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näyttää avoimen PDF-tiedoston metatiedot, sivumäärän, sivuasettelun ja lukusuunnan."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खुली हुई PDF के मेटाडेटा, पृष्ठ संख्या, पृष्ठ लेआउट और पठन दिशा दिखाता है।"
           }
         }
       }
@@ -20784,6 +22776,18 @@
             "state": "translated",
             "value": "Åbner denne hjælpeskærm."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa tämän ohjenäytön."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह सहायता स्क्रीन खोलता है।"
+          }
         }
       }
     },
@@ -20921,6 +22925,18 @@
             "state": "translated",
             "value": "Gengiver PDF-sider i en højere opløsning."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renderöi PDF-sivut tarkemmalla resoluutiolla."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF पृष्ठों को उच्च रिज़ॉल्यूशन में रेंडर करता है।"
+          }
         }
       }
     },
@@ -21056,6 +23072,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bronze-, Sølv- og Guldsymboler er valgfrie køb. Gyldige koder og eksisterende køb kan indløses eller gendannes under Støt. Koyomi gives gratis på denne enhed frem til 31. december 2027 JST, også for eksisterende brugere. Rettigheden gemmes lokalt og forbliver efter fristen. Den kræver intet køb eller kontoopslag. Gendan køb gendanner eksisterende StoreKit-rettigheder, men kan ikke gendanne en tabt lokal gratisrettighed efter fristen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronssi-, Hopea- ja Kultakuvakkeet ovat valinnaisia ostoksia. Kelvolliset koodit ja olemassa olevat ostokset voidaan lunastaa tai palauttaa Tuki-näkymässä. Koyomi myönnetään maksutta tälle laitteelle 31.12.2027 JST saakka, myös nykyisille käyttäjille. Oikeus tallennetaan paikallisesti ja säilyy määräajan jälkeen. Se ei vaadi ostosta tai tilikyselyä. Palauta ostokset palauttaa StoreKit-oikeudet, mutta ei voi palauttaa kadonnutta paikallista ilmaisoikeutta määräajan jälkeen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ब्रॉन्ज़, सिल्वर और गोल्ड आइकन वैकल्पिक खरीदारी हैं। योग्य कोड और मौजूदा खरीदारी को समर्थन में रिडीम या पुनर्स्थापित किया जा सकता है। कोयोमी मौजूदा उपयोगकर्ताओं सहित 31 दिसंबर 2027 JST तक इस डिवाइस पर निःशुल्क दिया जाता है। यह अधिकार स्थानीय रूप से सहेजा जाता है और समय-सीमा के बाद भी बना रहता है। इसके लिए खरीदारी या खाता जांच की आवश्यकता नहीं है। खरीदारी पुनर्स्थापित करें मौजूदा StoreKit अधिकार पुनर्स्थापित करता है, लेकिन समय-सीमा के बाद खोए गए स्थानीय निःशुल्क अधिकार को पुनर्स्थापित नहीं कर सकता।"
           }
         }
       }
@@ -21194,6 +23222,18 @@
             "state": "translated",
             "value": "Nulstiller appindstillingerne og lukker det aktuelle dokument."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palauttaa sovellusasetukset ja sulkee nykyisen asiakirjan."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप सेटिंग्स रीसेट करता है और वर्तमान दस्तावेज़ बंद करता है।"
+          }
         }
       }
     },
@@ -21330,6 +23370,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vælger om sider bladres fra venstre mod højre eller fra højre mod venstre."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitsee, etenevätkö sivut vasemmalta oikealle vai oikealta vasemmalle."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "चुनता है कि पृष्ठ बाएँ से दाएँ आगे बढ़ें या दाएँ से बाएँ।"
           }
         }
       }
@@ -21468,6 +23520,18 @@
             "state": "translated",
             "value": "Justerer hvor kraftigt tekst og linjer gøres skarpere."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Säätää, kuinka voimakkaasti tekstiä ja viivoja terävöitetään."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टेक्स्ट और रेखाओं को कितना तीक्ष्ण किया जाए, यह समायोजित करता है।"
+          }
         }
       }
     },
@@ -21603,6 +23667,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Viser én side ad gangen i stående læseområder, herunder brede iPad-layouts. Slå denne indstilling fra for at bevare tosidet visning i stående format."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näyttää yhden sivun kerrallaan pystysuuntaisilla lukualueilla, myös leveillä iPad-asetteluilla. Poista tämä käytöstä säilyttääksesi kaksisivuisen näkymän pystyasennossa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "विस्तृत iPad लेआउट सहित पोर्ट्रेट पठन क्षेत्रों में एक समय में एक पृष्ठ दिखाता है। पोर्ट्रेट में दो-पृष्ठ सेटिंग बनाए रखने के लिए इसे बंद करें।"
           }
         }
       }
@@ -21741,6 +23817,18 @@
             "state": "translated",
             "value": "Viser to sider ved siden af hinanden."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näyttää kaksi sivua vierekkäin."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दो पृष्ठों को अगल-बगल दिखाता है।"
+          }
         }
       }
     },
@@ -21876,6 +23964,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bronze-, Sølv- og Guldsymboler er valgfrie køb. Gyldige koder og eksisterende køb kan indløses eller gendannes under Støt. Koyomi gives gratis på denne enhed frem til 31. december 2027 JST, også for eksisterende brugere. Rettigheden gemmes lokalt og forbliver efter fristen. Den kræver intet køb eller kontoopslag. Gendan køb gendanner eksisterende StoreKit-rettigheder, men kan ikke gendanne en tabt lokal gratisrettighed efter fristen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronssi-, Hopea- ja Kultakuvakkeet ovat valinnaisia ostoksia. Kelvolliset koodit ja olemassa olevat ostokset voidaan lunastaa tai palauttaa Tuki-näkymässä. Koyomi myönnetään maksutta tälle laitteelle 31.12.2027 JST saakka, myös nykyisille käyttäjille. Oikeus tallennetaan paikallisesti ja säilyy määräajan jälkeen. Se ei vaadi ostosta tai tilikyselyä. Palauta ostokset palauttaa StoreKit-oikeudet, mutta ei voi palauttaa kadonnutta paikallista ilmaisoikeutta määräajan jälkeen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ब्रॉन्ज़, सिल्वर और गोल्ड आइकन वैकल्पिक खरीदारी हैं। योग्य कोड और मौजूदा खरीदारी को समर्थन में रिडीम या पुनर्स्थापित किया जा सकता है। कोयोमी मौजूदा उपयोगकर्ताओं सहित 31 दिसंबर 2027 JST तक इस डिवाइस पर निःशुल्क दिया जाता है। यह अधिकार स्थानीय रूप से सहेजा जाता है और समय-सीमा के बाद भी बना रहता है। इसके लिए खरीदारी या खाता जांच की आवश्यकता नहीं है। खरीदारी पुनर्स्थापित करें मौजूदा StoreKit अधिकार पुनर्स्थापित करता है, लेकिन समय-सीमा के बाद खोए गए स्थानीय निःशुल्क अधिकार को पुनर्स्थापित नहीं कर सकता।"
           }
         }
       }
@@ -22014,6 +24114,18 @@
             "state": "translated",
             "value": "Brug Indstillinger til at tilpasse visningen, gennemgå dokumentoplysninger, få adgang til hjælp og diagnostik, se appoplysninger og støtte udvikleren."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytä Asetuksia näkymän säätämiseen, asiakirjan tietojen tarkistamiseen, ohjeen ja diagnostiikan avaamiseen, sovelluksen tietojen katseluun ja kehittäjän tukemiseen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दृश्य समायोजित करने, दस्तावेज़ जानकारी देखने, सहायता और डायग्नोस्टिक्स खोलने, ऐप जानकारी देखने और डेवलपर का समर्थन करने के लिए सेटिंग्स का उपयोग करें।"
+          }
         }
       }
     },
@@ -22150,6 +24262,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hjælp"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohje"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सहायता"
           }
         }
       }
@@ -22288,6 +24412,18 @@
             "state": "translated",
             "value": "Knib for at zoome ind eller ud. Tryk og hold og træk for at rulle, når der er zoomet ind."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lähennä tai loitonna nipistämällä. Vieritä lähennettynä painamalla pitkään ja vetämällä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ज़ूम इन या आउट करने के लिए पिंच करें। ज़ूम करने पर स्क्रॉल करने के लिए देर तक दबाकर खींचें।"
+          }
         }
       }
     },
@@ -22425,6 +24561,18 @@
             "state": "translated",
             "value": "Zoom"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoomaus"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ज़ूम"
+          }
         }
       }
     },
@@ -22560,6 +24708,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Høj kvalitet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korkea laatu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उच्च गुणवत्ता"
           }
         }
       }
@@ -22698,6 +24858,18 @@
             "state": "translated",
             "value": "Vis forside"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä kansisivu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कवर पृष्ठ दिखाएँ"
+          }
         }
       }
     },
@@ -22834,6 +25006,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tosidet visning"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaksisivuinen näkymä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दो-पृष्ठ दृश्य"
           }
         }
       }
@@ -22973,6 +25157,18 @@
             "state": "translated",
             "value": "Koyomi-mærke opnået"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi-merkki saatu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोयोमी बैज प्राप्त हुआ"
+          }
         }
       }
     },
@@ -23111,6 +25307,18 @@
             "state": "translated",
             "value": "Et Koyomi-mærke til minde om udgivelsen af denne app."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluksen julkaisua juhlistava Koyomi-merkki."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस ऐप के रिलीज़ की स्मृति में एक कोयोमी बैज।"
+          }
         }
       }
     },
@@ -23246,6 +25454,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Udgivelsesmærke Koyomi"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Julkaisun Koyomi-merkki"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रिलीज़ स्मारक कोयोमी बैज"
           }
         }
       }
@@ -23384,6 +25604,18 @@
             "state": "translated",
             "value": "Sprog"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kieli"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "भाषा"
+          }
         }
       }
     },
@@ -23520,6 +25752,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Intet dokument indlæst"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei avattua asiakirjaa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोई दस्तावेज़ लोड नहीं है"
           }
         }
       }
@@ -23658,6 +25902,18 @@
             "state": "translated",
             "value": "Der var ingen køb at gendanne."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palautettavia ostoksia ei löytynyt."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पुनर्स्थापित करने के लिए कोई खरीदारी उपलब्ध नहीं थी।"
+          }
         }
       }
     },
@@ -23794,6 +26050,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ikke tilgængelig"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei saatavilla"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपलब्ध नहीं"
           }
         }
       }
@@ -23932,6 +26200,18 @@
             "state": "translated",
             "value": "OK"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ठीक है"
+          }
         }
       }
     },
@@ -24067,6 +26347,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Indstillinger"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valinnat"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "विकल्प"
           }
         }
       }
@@ -24205,6 +26497,18 @@
             "state": "translated",
             "value": "Ejede mærker"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omistetut merkit"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "स्वामित्व वाले बैज"
+          }
         }
       }
     },
@@ -24342,6 +26646,18 @@
             "state": "translated",
             "value": "Sidelayout"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sivuasettelu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पृष्ठ लेआउट"
+          }
         }
       }
     },
@@ -24477,6 +26793,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Side"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sivu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पृष्ठ"
           }
         }
       }
@@ -24615,6 +26943,18 @@
             "state": "translated",
             "value": "Forfatter"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekijä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लेखक"
+          }
         }
       }
     },
@@ -24750,6 +27090,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kunne ikke vælge PDF-filen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-tiedostoa ei voitu valita."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF फ़ाइल चुनी नहीं जा सकी।"
           }
         }
       }
@@ -24888,6 +27240,18 @@
             "state": "translated",
             "value": "Nøgleord"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avainsanat"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कीवर्ड"
+          }
         }
       }
     },
@@ -25025,6 +27389,18 @@
             "state": "translated",
             "value": "Kunne ikke indlæse PDF-filen."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-tiedostoa ei voitu ladata."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF फ़ाइल लोड नहीं की जा सकी।"
+          }
         }
       }
     },
@@ -25161,6 +27537,18 @@
             "state": "translated",
             "value": "Side %1$lld"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sivu %1$lld"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पृष्ठ %1$lld"
+          }
         }
       }
     },
@@ -25296,6 +27684,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "PDF-side"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-sivu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF पृष्ठ"
           }
         }
       }
@@ -25434,6 +27834,18 @@
             "state": "translated",
             "value": "Indtast brugeradgangskoden til denne PDF."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syötä tämän PDF-tiedoston käyttäjäsalasana."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस PDF के लिए उपयोगकर्ता पासवर्ड दर्ज करें।"
+          }
         }
       }
     },
@@ -25570,6 +27982,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adgangskode påkrævet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salasana vaaditaan"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पासवर्ड आवश्यक"
           }
         }
       }
@@ -25708,6 +28132,18 @@
             "state": "translated",
             "value": "Adgangskoden er forkert."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salasana on virheellinen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पासवर्ड गलत है।"
+          }
         }
       }
     },
@@ -25844,6 +28280,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adgangskode"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salasana"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पासवर्ड"
           }
         }
       }
@@ -25982,6 +28430,18 @@
             "state": "translated",
             "value": "Denne PDF kræver en adgangskode."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämä PDF vaatii salasanan."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस PDF के लिए पासवर्ड आवश्यक है।"
+          }
         }
       }
     },
@@ -26118,6 +28578,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lås op"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa lukitus"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अनलॉक करें"
           }
         }
       }
@@ -26256,6 +28728,18 @@
             "state": "translated",
             "value": "Undertitel"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alaotsikko"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपशीर्षक"
+          }
         }
       }
     },
@@ -26392,6 +28876,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Titel"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otsikko"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शीर्षक"
           }
         }
       }
@@ -26530,6 +29026,18 @@
             "state": "translated",
             "value": "PDF-version"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-versio"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF संस्करण"
+          }
         }
       }
     },
@@ -26665,6 +29173,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tidligere opnået mærke"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aiemmin saatu merkki"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पहले प्राप्त बैज"
           }
         }
       }
@@ -26802,6 +29322,18 @@
             "state": "translated",
             "value": "Gyldige Bronze-, Sølv- og Guldkoder kan indløses under Støt. Nye tilbud på Koyomi-mærket er udskudt. Eksisterende mærkekøb kan gendannes."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kelvolliset Pronssi-, Hopea- ja Kultakoodit voidaan lunastaa Tuki-näkymässä. Uudet Koyomi-merkkitarjoukset ovat tauolla. Aiemmat merkkiostokset voidaan palauttaa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "योग्य ब्रॉन्ज़, सिल्वर और गोल्ड कोड समर्थन से रिडीम किए जा सकते हैं। नए कोयोमी बैज ऑफ़र स्थगित हैं। मौजूदा बैज खरीदारी पुनर्स्थापित की जा सकती है।"
+          }
         }
       }
     },
@@ -26938,6 +29470,18 @@
             "state": "translated",
             "value": "Købet kunne ikke gennemføres."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostosta ei voitu suorittaa loppuun."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खरीदारी पूरी नहीं हो सकी।"
+          }
         }
       }
     },
@@ -27073,6 +29617,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kunne ikke bekræfte købet."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostosta ei voitu vahvistaa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खरीदारी सत्यापित नहीं की जा सकी।"
           }
         }
       }
@@ -27211,6 +29767,18 @@
             "state": "translated",
             "value": "Dine køb er blevet gendannet."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostoksesi on palautettu."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपकी खरीदारी पुनर्स्थापित कर दी गई है।"
+          }
         }
       }
     },
@@ -27347,6 +29915,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Indløs kampagnekode"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lunasta kampanjakoodi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्रमोशन कोड रिडीम करें"
           }
         }
       }
@@ -27485,6 +30065,18 @@
             "state": "translated",
             "value": "Nulstilling gendanner appens standardsymbol. For at bruge et supportersymbol igen skal du foretage et nyt støttekøb."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nollaus palauttaa oletuskuvakkeen. Käyttääksesi tukijakuvaketta uudelleen sinun on tehtävä uusi tukiostos."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रीसेट करने से डिफ़ॉल्ट ऐप आइकन बहाल हो जाएगा। समर्थक आइकन का फिर से उपयोग करने के लिए आपको नई समर्थन खरीदारी करनी होगी।"
+          }
         }
       }
     },
@@ -27622,6 +30214,18 @@
             "state": "translated",
             "value": "Dette nulstiller forsideindstillingen og appsymbolet og lukker det aktuelle dokument."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämä nollaa kansisivuasetuksen ja sovelluskuvakkeen sekä sulkee nykyisen asiakirjan."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह कवर पृष्ठ सेटिंग और ऐप आइकन को रीसेट करेगा और वर्तमान दस्तावेज़ को बंद कर देगा।"
+          }
         }
       }
     },
@@ -27757,6 +30361,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nulstil indstillinger?"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nollataanko asetukset?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सेटिंग्स रीसेट करें?"
           }
         }
       }
@@ -27895,6 +30511,18 @@
             "state": "translated",
             "value": "Dette nulstiller visningsindstillingerne, gendanner standardsymbolet og lukker det aktuelle dokument. Købte supportersymboler forbliver tilgængelige."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämä nollaa näyttöasetukset, palauttaa oletuskuvakkeen ja sulkee nykyisen asiakirjan. Ostetut tukijakuvakkeet pysyvät käytettävissä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह दृश्य सेटिंग्स रीसेट करता है, डिफ़ॉल्ट ऐप आइकन बहाल करता है और वर्तमान दस्तावेज़ बंद करता है। खरीदे गए समर्थक आइकन उपलब्ध रहते हैं।"
+          }
         }
       }
     },
@@ -28032,6 +30660,18 @@
             "state": "translated",
             "value": "Dette nulstiller appindstillingerne."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämä nollaa sovellusasetukset."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह ऐप सेटिंग्स को रीसेट कर देगा।"
+          }
         }
       }
     },
@@ -28167,6 +30807,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nulstil"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nollaa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रीसेट करें"
           }
         }
       }
@@ -28305,6 +30957,18 @@
             "state": "translated",
             "value": "Gendan køb"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palauta ostokset"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खरीदारी पुनर्स्थापित करें"
+          }
         }
       }
     },
@@ -28441,6 +31105,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Køb kunne ikke gendannes. Prøv igen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostoksia ei voitu palauttaa. Yritä uudelleen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खरीदारी पुनर्स्थापित नहीं की जा सकी। कृपया पुनः प्रयास करें।"
           }
         }
       }
@@ -28579,6 +31255,18 @@
             "state": "translated",
             "value": "Gendanner køb…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palautetaan ostoksia…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खरीदारी पुनर्स्थापित की जा रही है…"
+          }
         }
       }
     },
@@ -28709,6 +31397,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gennemse eksempel-PDF'er"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selaa esimerkki-PDF-tiedostoja"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF ब्राउज़ करें"
           }
         }
       }
@@ -28841,6 +31541,18 @@
             "state": "translated",
             "value": "Listen over eksempel-PDF'er kunne ikke indlæses."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esimerkki-PDF-luetteloa ei voitu ladata."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF सूची लोड नहीं की जा सकी।"
+          }
         }
       }
     },
@@ -28971,6 +31683,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Denne PDF er %@. Download bruger mobildata."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämän PDF-tiedoston koko on %@. Lataaminen käyttää mobiilidataa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह PDF %@ की है। इसे डाउनलोड करने पर मोबाइल डेटा उपयोग होगा।"
           }
         }
       }
@@ -29103,6 +31827,18 @@
             "state": "translated",
             "value": "Download via mobildata?"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladataanko mobiilidatalla?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मोबाइल डेटा से डाउनलोड करें?"
+          }
         }
       }
     },
@@ -29233,6 +31969,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Den downloadede PDF bestod ikke integritetskontrollen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladatun PDF-tiedoston eheystarkistus epäonnistui."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डाउनलोड की गई PDF अखंडता जांच में विफल रही।"
           }
         }
       }
@@ -29365,6 +32113,18 @@
             "state": "translated",
             "value": "Luk denne PDF, før du sletter den."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sulje tämä PDF ennen sen poistamista."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "हटाने से पहले इस PDF को बंद करें।"
+          }
         }
       }
     },
@@ -29495,6 +32255,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Slet"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "हटाएँ"
           }
         }
       }
@@ -29627,6 +32399,18 @@
             "state": "translated",
             "value": "Eksempel-PDF'en kunne ikke slettes."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esimerkki-PDF-tiedostoa ei voitu poistaa."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF हटाई नहीं जा सकी।"
+          }
         }
       }
     },
@@ -29757,6 +32541,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Slet %@ fra Dokumenter?"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poistetaanko %@ Dokumentit-kansiosta?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दस्तावेज़ से %@ हटाएँ?"
           }
         }
       }
@@ -29889,6 +32685,18 @@
             "state": "translated",
             "value": "Slet eksempel-PDF?"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poistetaanko esimerkki-PDF?"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF हटाएँ?"
+          }
         }
       }
     },
@@ -30019,6 +32827,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sletter…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poistetaan…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "हटाया जा रहा है…"
           }
         }
       }
@@ -30151,6 +32971,18 @@
             "state": "translated",
             "value": "Download"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lataa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डाउनलोड करें"
+          }
         }
       }
     },
@@ -30281,6 +33113,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eksempel-PDF'en kunne ikke downloades."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esimerkki-PDF-tiedostoa ei voitu ladata."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF डाउनलोड नहीं की जा सकी।"
           }
         }
       }
@@ -30413,6 +33257,18 @@
             "state": "translated",
             "value": "Downloadet"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladattu"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डाउनलोड किया गया"
+          }
         }
       }
     },
@@ -30544,6 +33400,18 @@
             "state": "translated",
             "value": "Downloader…"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladataan…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डाउनलोड हो रहा है…"
+          }
         }
       }
     },
@@ -30674,6 +33542,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Den downloadede fil er ikke en gyldig PDF."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladattu tiedosto ei ole kelvollinen PDF."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डाउनलोड की गई फ़ाइल मान्य PDF नहीं है।"
           }
         }
       }
@@ -30811,6 +33691,18 @@
             "state": "translated",
             "value": "Kinesisk (traditionelt, Hongkong)"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiina (perinteinen, Hongkong)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "चीनी (पारंपरिक, हांगकांग)"
+          }
         }
       }
     },
@@ -30946,6 +33838,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kinesisk (forenklet)"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiina (yksinkertaistettu)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "चीनी (सरलीकृत)"
           }
         }
       }
@@ -31083,6 +33987,18 @@
             "state": "translated",
             "value": "Kinesisk (traditionelt)"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiina (perinteinen)"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "चीनी (पारंपरिक)"
+          }
         }
       }
     },
@@ -31213,6 +34129,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alle"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaikki"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सभी"
           }
         }
       }
@@ -31345,6 +34273,18 @@
             "state": "translated",
             "value": "Sprog"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kieli"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "भाषा"
+          }
         }
       }
     },
@@ -31475,6 +34415,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Licens"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisenssi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "लाइसेंस"
           }
         }
       }
@@ -31613,6 +34565,18 @@
             "state": "translated",
             "value": "Eksempel-PDF'er"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esimerkki-PDF:t"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF"
+          }
         }
       }
     },
@@ -31743,6 +34707,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Åbn"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खोलें"
           }
         }
       }
@@ -31875,6 +34851,18 @@
             "state": "translated",
             "value": "Tryk på Åbn ud for en downloadet eksempel-PDF for at vise den."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa ladattu esimerkki-PDF napauttamalla sen vieressä olevaa Avaa-painiketta."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डाउनलोड की गई नमूना PDF देखने के लिए उसके बगल में खोलें पर टैप करें।"
+          }
         }
       }
     },
@@ -32006,6 +34994,18 @@
             "state": "translated",
             "value": "Eksempel-PDF'en kunne ikke downloades fra serveren."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esimerkki-PDF-tiedostoa ei voitu ladata palvelimelta."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF सर्वर से डाउनलोड नहीं की जा सकी।"
+          }
         }
       }
     },
@@ -32124,6 +35124,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Download eksempel-PDF'er til Dokumenter og åbn dem med filvælgeren."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lataa esimerkki-PDF-tiedostoja Dokumentit-kansioon ja avaa ne tiedostovalitsimella."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF को दस्तावेज़ में डाउनलोड करें और फ़ाइल पिकर से खोलें।"
           }
         }
       }
@@ -32256,6 +35268,18 @@
             "state": "translated",
             "value": "Den downloadede filstørrelse er ugyldig."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladatun tiedoston koko on virheellinen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डाउनलोड की गई फ़ाइल का आकार अमान्य है।"
+          }
         }
       }
     },
@@ -32387,6 +35411,18 @@
             "state": "translated",
             "value": "Eksempel-PDF'er"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esimerkki-PDF:t"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF"
+          }
         }
       }
     },
@@ -32517,6 +35553,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Downloadadressen til eksempel-PDF'en er ugyldig."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esimerkki-PDF:n latausosoite on virheellinen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नमूना PDF डाउनलोड URL अमान्य है।"
           }
         }
       }
@@ -32655,6 +35703,18 @@
             "state": "translated",
             "value": "Læseretning"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lukusuunta"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पठन दिशा"
+          }
         }
       }
     },
@@ -32791,6 +35851,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Søg"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haku"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खोजें"
           }
         }
       }
@@ -32929,6 +36001,18 @@
             "state": "translated",
             "value": "Vælg fil"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse tiedosto"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "फ़ाइल चुनें"
+          }
         }
       }
     },
@@ -33065,6 +36149,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vælg en PDF-fil"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse PDF-tiedosto"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कृपया एक PDF फ़ाइल चुनें"
           }
         }
       }
@@ -33203,6 +36299,18 @@
             "state": "translated",
             "value": "Indstillinger"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asetukset"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सेटिंग्स"
+          }
         }
       }
     },
@@ -33340,6 +36448,18 @@
             "state": "translated",
             "value": "Skarphed"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terävyys"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तीक्ष्णता"
+          }
         }
       }
     },
@@ -33464,6 +36584,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Én side i stående"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yksi sivu pystyasennossa"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पोर्ट्रेट में एक पृष्ठ"
           }
         }
       }
@@ -33601,6 +36733,18 @@
             "state": "translated",
             "value": "Kunne ikke indlæse støtteprodukter. Prøv igen senere."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tukituotteita ei voitu ladata. Yritä myöhemmin uudelleen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समर्थन उत्पाद लोड नहीं किए जा सके। कृपया बाद में पुनः प्रयास करें।"
+          }
         }
       }
     },
@@ -33737,6 +36881,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Åbner skærmen til at give støtte."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa tukivalintanäytön."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टिप चयन स्क्रीन खोलता है।"
           }
         }
       }
@@ -33876,6 +37032,18 @@
             "state": "translated",
             "value": "Et mærke, der anerkender din støtte til udviklingen af denne app."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merkki kiitoksena tuestasi tämän sovelluksen kehitykselle."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इस ऐप के विकास में आपके समर्थन के लिए एक बैज।"
+          }
         }
       }
     },
@@ -34012,6 +37180,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "I brug"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytössä"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपयोग में"
           }
         }
       }
@@ -34150,6 +37330,18 @@
             "state": "translated",
             "value": "Køb dette supportersymbol, før du bruger det."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osta tämä tukijakuvake ennen sen käyttöä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "उपयोग करने से पहले यह समर्थक आइकन खरीदें।"
+          }
         }
       }
     },
@@ -34286,6 +37478,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hvert køb låser op for supportersymbolet permanent. Gendan køb på en anden enhed med den samme Apple-konto."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jokainen ostos avaa tukijakuvakkeen pysyvästi. Palauta ostokset toisella laitteella samalla Apple-tilillä."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "प्रत्येक खरीदारी अपने समर्थक आइकन को स्थायी रूप से अनलॉक करती है। उसी Apple खाते से दूसरे डिवाइस पर खरीदारी पुनर्स्थापित करें।"
           }
         }
       }
@@ -34424,6 +37628,18 @@
             "state": "translated",
             "value": "Åbner butikken for supportersymboler."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa tukijakuvakkeiden kaupan."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समर्थक आइकन स्टोर खोलता है।"
+          }
         }
       }
     },
@@ -34560,6 +37776,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tryk for at vise menuen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Näytä valikko napauttamalla"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "मेनू दिखाने के लिए टैप करें"
           }
         }
       }
@@ -34698,6 +37926,18 @@
             "state": "translated",
             "value": "Låser op for guldsymbolet til appen."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa sovelluksen kultakuvakkeen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गोल्ड ऐप आइकन अनलॉक करता है।"
+          }
         }
       }
     },
@@ -34834,6 +38074,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Guld"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kulta"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गोल्ड"
           }
         }
       }
@@ -34972,6 +38224,18 @@
             "state": "translated",
             "value": "Låser op for bronzesymbolet til appen."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa sovelluksen pronssikuvakkeen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ब्रॉन्ज़ ऐप आइकन अनलॉक करता है।"
+          }
         }
       }
     },
@@ -35108,6 +38372,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bronze"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronssi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ब्रॉन्ज़"
           }
         }
       }
@@ -35246,6 +38522,18 @@
             "state": "translated",
             "value": "Låser op for sølvsymbolet til appen."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaa sovelluksen hopeakuvakkeen."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सिल्वर ऐप आइकन अनलॉक करता है।"
+          }
         }
       }
     },
@@ -35383,6 +38671,18 @@
             "state": "translated",
             "value": "Sølv"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hopea"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सिल्वर"
+          }
         }
       }
     },
@@ -35518,6 +38818,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Støt"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuki"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "समर्थन"
           }
         }
       }
@@ -35655,6 +38967,18 @@
             "state": "translated",
             "value": "Tak for din støtte."
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiitos tuestasi."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपके समर्थन के लिए धन्यवाद।"
+          }
         }
       }
     },
@@ -35790,6 +39114,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tak for din støtte!"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiitos tuestasi!"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपके समर्थन के लिए धन्यवाद!"
           }
         }
       }
@@ -36162,6 +39498,18 @@
             "state": "translated",
             "value": "total_pages"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
         }
       }
     },
@@ -36299,6 +39647,18 @@
             "state": "translated",
             "value": "Brug symbol"
           }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käytä kuvaketta"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आइकन उपयोग करें"
+          }
         }
       }
     },
@@ -36435,6 +39795,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Version"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versio"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "संस्करण"
           }
         }
       }
