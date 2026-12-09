@@ -57,6 +57,18 @@
             "state": "translated",
             "value": ""
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
         }
       }
     },
@@ -159,6 +171,18 @@
           }
         },
         "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "el": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@: %2$@"
@@ -300,6 +324,18 @@
             "state": "translated",
             "value": "%1$@: %2$lld"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
         }
       }
     },
@@ -402,6 +438,18 @@
           }
         },
         "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "el": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld / %2$lld"
@@ -536,6 +584,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "GitHub खाता आवश्यक है। आपके द्वारा सबमिट की गई जानकारी सार्वजनिक रूप से दिखाई दे सकती है।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je vyžadován účet GitHub. Odeslané informace mohou být veřejně viditelné."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Απαιτείται λογαριασμός GitHub. Οι πληροφορίες που υποβάλλετε ενδέχεται να είναι δημόσια ορατές."
           }
         }
       }
@@ -685,6 +745,18 @@
             "state": "translated",
             "value": "जब केवल टेक्स्ट से समस्या को दोहराया न जा सके और छवि आवश्यक हो, तो स्क्रीनशॉट केवल tyamada.support@gmail.com पर निजी ईमेल द्वारा स्वीकार किए जाते हैं।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snímky obrazovky přijímáme pouze soukromým e-mailem na tyamada.support@gmail.com, pokud samotný text nestačí k reprodukci problému a obrázek je nutný."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Στιγμιότυπα οθόνης γίνονται δεκτά μόνο μέσω ιδιωτικού email στο tyamada.support@gmail.com όταν το κείμενο μόνο του δεν αρκεί για την αναπαραγωγή του προβλήματος."
+          }
         }
       }
     },
@@ -814,6 +886,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "समस्या का संक्षिप्त सारांश"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stručné shrnutí problému"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σύντομη περίληψη του προβλήματος"
           }
         }
       }
@@ -945,6 +1029,18 @@
             "state": "translated",
             "value": "सभी परीक्षण सफल रहे।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Všechny testy prošly."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όλες οι δοκιμές πέρασαν."
+          }
         }
       }
     },
@@ -1074,6 +1170,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ऐप"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikace"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εφαρμογή"
           }
         }
       }
@@ -1205,6 +1313,18 @@
             "state": "translated",
             "value": "ऐप जानकारी"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informace o aplikaci"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πληροφορίες εφαρμογής"
+          }
         }
       }
     },
@@ -1334,6 +1454,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ऐप लॉग"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protokoly aplikace"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αρχεία καταγραφής"
           }
         }
       }
@@ -1465,6 +1597,18 @@
             "state": "translated",
             "value": "ऐप जानकारी"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informace o aplikaci"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πληροφορίες εφαρμογής"
+          }
         }
       }
     },
@@ -1595,6 +1739,18 @@
             "state": "translated",
             "value": "ऐप संस्करण"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze aplikace"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση εφαρμογής"
+          }
         }
       }
     },
@@ -1724,6 +1880,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ऐप संस्करण: %@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze aplikace: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση εφαρμογής: %@"
           }
         }
       }
@@ -1861,6 +2029,18 @@
             "state": "translated",
             "value": "ऐप संस्करण: %1$@ (%2$@)"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze aplikace: %1$@ (%2$@)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση εφαρμογής: %1$@ (%2$@)"
+          }
         }
       }
     },
@@ -1990,6 +2170,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "उपलब्ध मेमोरी"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostupná paměť"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαθέσιμη μνήμη"
           }
         }
       }
@@ -2121,6 +2313,18 @@
             "state": "translated",
             "value": "उपलब्ध मेमोरी: %@"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostupná paměť: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαθέσιμη μνήμη: %@"
+          }
         }
       }
     },
@@ -2251,6 +2455,18 @@
             "state": "translated",
             "value": "उपलब्ध संग्रहण"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostupné úložiště"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαθέσιμος χώρος"
+          }
         }
       }
     },
@@ -2380,6 +2596,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "उपलब्ध संग्रहण पढ़ा नहीं जा सका।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostupné úložiště se nepodařilo načíst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η ανάγνωση του διαθέσιμου χώρου."
           }
         }
       }
@@ -2523,6 +2751,18 @@
             "state": "translated",
             "value": "उपलब्ध संग्रहण केवल इस डिवाइस पर दिखाया जाता है और साझा किए गए डायग्नोस्टिक परिणामों में शामिल नहीं किया जाता।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostupné úložiště se zobrazuje pouze na tomto zařízení a není součástí sdílených diagnostických výsledků."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο διαθέσιμος χώρος εμφανίζεται μόνο σε αυτήν τη συσκευή και εξαιρείται από τα κοινόχρηστα διαγνωστικά αποτελέσματα."
+          }
         }
       }
     },
@@ -2652,6 +2892,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "रिपोर्ट करने से पहले"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Před nahlášením"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πριν την αναφορά"
           }
         }
       }
@@ -2783,6 +3035,18 @@
             "state": "translated",
             "value": "ब्रॉन्ज़ समर्थक"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronzový podporovatel"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χάλκινος υποστηρικτής"
+          }
         }
       }
     },
@@ -2913,6 +3177,18 @@
             "state": "translated",
             "value": "बिल्ड"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sestavení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δομή"
+          }
         }
       }
     },
@@ -3042,6 +3318,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "कैश संग्रहण"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mezipaměť"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προσωρινή μνήμη"
           }
         }
       }
@@ -3191,6 +3479,18 @@
             "state": "translated",
             "value": "ईमेल से छवि भेजने से पहले PDF सामग्री, फ़ाइल नाम, नाम, सूचनाएँ और जांच के लिए अनावश्यक अन्य जानकारी छिपाएँ। यदि आप डायग्नोस्टिक्स या लॉग शामिल करते हैं, तो भेजने से पहले सामग्री और प्राप्तकर्ता की जांच करें। कुछ भी स्वचालित रूप से नहीं भेजा जाता।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Před odesláním obrázku e-mailem skryjte obsah PDF, názvy souborů, jména, oznámení a další údaje nepotřebné pro vyšetření. Pokud přikládáte diagnostiku nebo protokoly, před odesláním zkontrolujte obsah i příjemce. Nic se neodesílá automaticky."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πριν στείλετε εικόνα με email, κρύψτε περιεχόμενο PDF, ονόματα αρχείων, ονόματα, ειδοποιήσεις και περιττές πληροφορίες. Αν συμπεριλάβετε διαγνωστικά ή αρχεία καταγραφής, ελέγξτε το περιεχόμενο και τον παραλήπτη πριν την αποστολή. Τίποτα δεν αποστέλλεται αυτόματα."
+          }
         }
       }
     },
@@ -3320,6 +3620,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "आरामदायक पठन"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pohodlné čtení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άνετη ανάγνωση"
           }
         }
       }
@@ -3451,6 +3763,18 @@
             "state": "translated",
             "value": "कॉपीराइट"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorská práva"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πνευματικά δικαιώματα"
+          }
         }
       }
     },
@@ -3581,6 +3905,18 @@
             "state": "translated",
             "value": "डिवाइस परीक्षण परिणाम"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Výsledky testu zařízení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποτελέσματα δοκιμών συσκευής"
+          }
         }
       }
     },
@@ -3705,6 +4041,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "डिवाइस परीक्षण"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testování zařízení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δοκιμή συσκευής"
           }
         }
       }
@@ -3836,6 +4184,18 @@
             "state": "translated",
             "value": "डिवाइस परीक्षण"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testy zařízení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δοκιμές συσκευής"
+          }
         }
       }
     },
@@ -3961,6 +4321,18 @@
             "state": "translated",
             "value": "डिवाइस का नाम"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Název zařízení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όνομα συσκευής"
+          }
         }
       }
     },
@@ -4085,6 +4457,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "डिवाइस: %@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zařízení: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συσκευή: %@"
           }
         }
       }
@@ -4216,6 +4600,18 @@
             "state": "translated",
             "value": "डायग्नोस्टिक उपकरण"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostické nástroje"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγνωστικά εργαλεία"
+          }
         }
       }
     },
@@ -4345,6 +4741,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "डायग्नोस्टिक जानकारी"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostické informace"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγνωστικές πληροφορίες"
           }
         }
       }
@@ -4476,6 +4884,18 @@
             "state": "translated",
             "value": "डायग्नोस्टिक परिणाम और लॉग इसी डिवाइस पर रहते हैं जब तक आप उन्हें स्वयं साझा न करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Výsledky diagnostiky a protokoly zůstávají v tomto zařízení, pokud je výslovně nesdílíte."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τα διαγνωστικά αποτελέσματα και τα αρχεία καταγραφής παραμένουν σε αυτήν τη συσκευή εκτός αν τα κοινοποιήσετε ρητά."
+          }
         }
       }
     },
@@ -4605,6 +5025,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "डायग्नोस्टिक्स"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostika"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγνωστικά"
           }
         }
       }
@@ -4754,6 +5186,18 @@
             "state": "translated",
             "value": "दिशा"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Směr"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κατεύθυνση"
+          }
         }
       }
     },
@@ -4902,6 +5346,18 @@
             "state": "translated",
             "value": "सार्वजनिक GitHub Issues में व्यक्तिगत जानकारी, PDF फ़ाइलें या उनकी सामग्री, फ़ाइल नाम या स्क्रीनशॉट पोस्ट न करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ve veřejných GitHub Issues nezveřejňujte osobní údaje, soubory PDF ani jejich obsah, názvy souborů ani snímky obrazovky."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μην δημοσιεύετε προσωπικά δεδομένα, αρχεία PDF ή το περιεχόμενό τους, ονόματα αρχείων ή στιγμιότυπα οθόνης σε δημόσια GitHub Issues."
+          }
         }
       }
     },
@@ -5038,6 +5494,18 @@
             "state": "translated",
             "value": "पूर्ण"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotovo"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τέλος"
+          }
         }
       }
     },
@@ -5167,6 +5635,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "अवधि: %lld ms"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trvání: %lld ms"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διάρκεια: %lld ms"
           }
         }
       }
@@ -5298,6 +5778,18 @@
             "state": "translated",
             "value": "असफल"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selhalo"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Απέτυχε"
+          }
         }
       }
     },
@@ -5427,6 +5919,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "शुरुआत करें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Začínáme"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ξεκινώντας"
           }
         }
       }
@@ -5558,6 +6062,18 @@
             "state": "translated",
             "value": "गोल्ड समर्थक"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zlatý podporovatel"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρυσός υποστηρικτής"
+          }
         }
       }
     },
@@ -5688,6 +6204,18 @@
             "state": "translated",
             "value": "सहायता"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nápověda"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βοήθεια"
+          }
         }
       }
     },
@@ -5817,6 +6345,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "समस्या कितनी बार होती है"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak často se problém vyskytuje"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πόσο συχνά εμφανίζεται το πρόβλημα"
           }
         }
       }
@@ -5966,6 +6506,18 @@
             "state": "translated",
             "value": "लिखित विवरण से शुरुआत करें: समस्या का सारांश दें, इसे दोहराने के चरण बताएं, और समझाएं कि आपने क्या अपेक्षा की थी और वास्तव में क्या हुआ। आपका वास्तविक नाम आवश्यक नहीं है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Začněte písemným popisem: shrňte problém, uveďte kroky k jeho reprodukci a vysvětlete, co jste očekávali a co se skutečně stalo. Vaše skutečné jméno není vyžadováno."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ξεκινήστε με γραπτή περιγραφή: συνοψίστε το πρόβλημα, δώστε βήματα αναπαραγωγής και εξηγήστε τι περιμένατε και τι συνέβη. Δεν απαιτείται το πραγματικό σας όνομα."
+          }
         }
       }
     },
@@ -6096,6 +6648,18 @@
             "state": "translated",
             "value": "अपनी रिपोर्ट में शामिल करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zahrnout do hlášení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συμπεριλάβετε στην αναφορά σας"
+          }
         }
       }
     },
@@ -6220,6 +6784,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "कोयोमी समर्थक"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podporovatel Koyomi"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Υποστηρικτής Koyomi"
           }
         }
       }
@@ -6351,6 +6927,18 @@
             "state": "translated",
             "value": "पिछले 24 घंटे"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posledních 24 hodin"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τελευταίες 24 ώρες"
+          }
         }
       }
     },
@@ -6480,6 +7068,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "लाइसेंस"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άδεια"
           }
         }
       }
@@ -6611,6 +7211,18 @@
             "state": "translated",
             "value": "लॉग लोड हो रहे हैं…"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Načítání protokolů…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Φόρτωση αρχείων καταγραφής…"
+          }
         }
       }
     },
@@ -6735,6 +7347,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "स्थानीय संग्रहण"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Místní úložiště"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τοπικός χώρος"
           }
         }
       }
@@ -6884,6 +7508,18 @@
             "state": "translated",
             "value": "प्राप्तकर्ता और भेजने का निर्णय आप स्वयं चुनते हैं। टेक्स्ट और जोड़ी गई छवियों की समीक्षा करें। सहायता संदेश आपके मामले से जोड़े जा सकते हैं; साझा करने से वे अनाम नहीं हो जाते।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyberete příjemce a zda zprávu odešlete. Zkontrolujte text a případné obrázky. Zprávy podpory mohou být spojeny s vaším případem; sdílením se nestávají anonymními."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εσείς επιλέγετε τον παραλήπτη και αν θα στείλετε. Ελέγξτε το κείμενο και τυχόν εικόνες. Τα μηνύματα υποστήριξης ενδέχεται να συνδεθούν με την υπόθεσή σας."
+          }
         }
       }
     },
@@ -7032,6 +7668,18 @@
             "state": "translated",
             "value": "जनरेट किए गए फ़ील्ड: ऐप और OS संस्करण, इवेंट प्रकार, टाइमस्टैम्प, गणना और प्रोसेसिंग अवधि।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generovaná pole: verze aplikace a OS, typy událostí, časová razítka, počty a doby zpracování."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δημιουργούμενα πεδία: εκδόσεις εφαρμογής και OS, τύποι συμβάντων, χρονικές σημάνσεις, πλήθη και χρόνοι επεξεργασίας."
+          }
         }
       }
     },
@@ -7161,6 +7809,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "24 घंटे से पुराने लॉग स्वचालित रूप से हटा दिए जाते हैं।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protokoly starší než 24 hodin se automaticky mažou."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τα αρχεία καταγραφής παλαιότερα των 24 ωρών διαγράφονται αυτόματα."
           }
         }
       }
@@ -7292,6 +7952,18 @@
             "state": "translated",
             "value": "परिणाम"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shody"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποτελέσματα"
+          }
         }
       }
     },
@@ -7422,6 +8094,18 @@
             "state": "translated",
             "value": "MihirakiPDFViewer ऐप लॉग"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protokoly aplikace MihirakiPDFViewer"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αρχεία καταγραφής MihirakiPDFViewer"
+          }
         }
       }
     },
@@ -7546,6 +8230,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "मॉडल"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μοντέλο"
           }
         }
       }
@@ -7689,6 +8385,18 @@
             "state": "translated",
             "value": "मॉडल पहचानकर्ता"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identifikátor modelu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναγνωριστικό μοντέλου"
+          }
         }
       }
     },
@@ -7830,6 +8538,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "मॉडल पहचानकर्ता: %@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identifikátor modelu: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναγνωριστικό μοντέλου: %@"
           }
         }
       }
@@ -7973,6 +8693,18 @@
             "state": "translated",
             "value": "मॉडल का नाम"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Název modelu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όνομα μοντέλου"
+          }
         }
       }
     },
@@ -8115,6 +8847,18 @@
             "state": "translated",
             "value": "मॉडल का नाम: %@"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Název modelu: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όνομα μοντέλου: %@"
+          }
         }
       }
     },
@@ -8239,6 +8983,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "मॉडल: %@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μοντέλο: %@"
           }
         }
       }
@@ -8370,6 +9126,18 @@
             "state": "translated",
             "value": "नाम"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Název"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όνομα"
+          }
         }
       }
     },
@@ -8499,6 +9267,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "अभी कोई बैज नहीं"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zatím žádné odznaky"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν υπάρχουν σήματα ακόμη"
           }
         }
       }
@@ -8636,6 +9416,18 @@
             "state": "translated",
             "value": "कोई विषय-सूची नहीं"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Žádný obsah"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χωρίς πίνακα περιεχομένων"
+          }
         }
       }
     },
@@ -8765,6 +9557,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "कोई लॉग नहीं"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Žádné protokoly"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χωρίς καταγραφές"
           }
         }
       }
@@ -8914,6 +9718,18 @@
             "state": "translated",
             "value": "जनरेट किए गए फ़ील्ड: ऐप और OS संस्करण, इवेंट प्रकार, टाइमस्टैम्प, गणना और प्रोसेसिंग अवधि।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generovaná pole: verze aplikace a OS, typy událostí, časová razítka, počty a doby zpracování."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δημιουργούμενα πεδία: εκδόσεις εφαρμογής και OS, τύποι συμβάντων, χρονικές σημάνσεις, πλήθη και χρόνοι επεξεργασίας."
+          }
         }
       }
     },
@@ -9043,6 +9859,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "उपलब्ध नहीं"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Není k dispozici"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μη διαθέσιμο"
           }
         }
       }
@@ -9174,6 +10002,18 @@
             "state": "translated",
             "value": "OS संस्करण"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze OS"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση OS"
+          }
         }
       }
     },
@@ -9303,6 +10143,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "OS संस्करण: %@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze OS: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση OS: %@"
           }
         }
       }
@@ -9439,6 +10291,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "OS संस्करण: %1$@ %2$@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze OS: %1$@ %2$@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση OS: %1$@ %2$@"
           }
         }
       }
@@ -9588,6 +10452,18 @@
             "state": "translated",
             "value": "सार्वजनिक बग रिपोर्ट (GitHub Issues)"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veřejné hlášení chyby (GitHub Issues)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δημόσια αναφορά σφάλματος (GitHub Issues)"
+          }
         }
       }
     },
@@ -9717,6 +10593,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ओपन सोर्स लाइसेंस"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open-source licence"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άδεια ανοιχτού κώδικα"
           }
         }
       }
@@ -9848,6 +10736,18 @@
             "state": "translated",
             "value": "PDF रेंडरिंग"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vykreslování PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Απόδοση PDF"
+          }
         }
       }
     },
@@ -9977,6 +10877,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "पृष्ठ"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strana"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σελίδα"
           }
         }
       }
@@ -10108,6 +11020,18 @@
             "state": "translated",
             "value": "पृष्ठ"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strany"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σελίδες"
+          }
         }
       }
     },
@@ -10238,6 +11162,18 @@
             "state": "translated",
             "value": "सफल"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Úspěšné"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιτυχής"
+          }
         }
       }
     },
@@ -10367,6 +11303,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "गोपनीयता"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soukromí"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Απόρρητο"
           }
         }
       }
@@ -10509,6 +11457,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "गोपनीयता नीति"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zásady ochrany soukromí"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πολιτική απορρήτου"
           }
         }
       }
@@ -10658,6 +11618,18 @@
             "state": "translated",
             "value": "निजी पूछताछ (ईमेल)"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soukromé dotazy (e-mail)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ιδιωτικά ερωτήματα (email)"
+          }
         }
       }
     },
@@ -10788,6 +11760,18 @@
             "state": "translated",
             "value": "अपनी गोपनीयता सुरक्षित रखें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chraňte své soukromí"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προστατέψτε το απόρρητό σας"
+          }
         }
       }
     },
@@ -10917,6 +11901,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "रीफ़्रेश करें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnovit"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανανέωση"
           }
         }
       }
@@ -11066,6 +12062,18 @@
             "state": "translated",
             "value": "समस्या की रिपोर्ट करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nahlásit problém"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναφορά προβλήματος"
+          }
         }
       }
     },
@@ -11195,6 +12203,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "परिणाम: %@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Výsledek: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποτέλεσμα: %@"
           }
         }
       }
@@ -11326,6 +12346,18 @@
             "state": "translated",
             "value": "परिणाम"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Výsledky"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποτελέσματα"
+          }
         }
       }
     },
@@ -11456,6 +12488,18 @@
             "state": "translated",
             "value": "अवधारण: 24 घंटे"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uchování: 24 hodin"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διατήρηση: 24 ώρες"
+          }
         }
       }
     },
@@ -11580,6 +12624,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "डायग्नोस्टिक्स स्क्रीन से डिवाइस जांच चलाएँ, गोपनीयता-सुरक्षित लॉग देखें और समस्या रिपोर्ट के लिए जानकारी तैयार करें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Na obrazovce Diagnostika spusťte kontroly na zařízení, prohlédněte si bezpečné protokoly a připravte informace pro hlášení problému."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εκτελέστε ελέγχους στη συσκευή, ελέγξτε ασφαλή αρχεία καταγραφής και ετοιμάστε πληροφορίες αναφοράς από την οθόνη Διαγνωστικά."
           }
         }
       }
@@ -11711,6 +12767,18 @@
             "state": "translated",
             "value": "परीक्षण फिर से चलाएँ"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spustit testy znovu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εκτέλεση δοκιμών ξανά"
+          }
         }
       }
     },
@@ -11840,6 +12908,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "इस डिवाइस पर परीक्षण चलाएँ"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spustit testy na tomto zařízení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εκτέλεση δοκιμών σε αυτήν τη συσκευή"
           }
         }
       }
@@ -11971,6 +13051,18 @@
             "state": "translated",
             "value": "परीक्षण चल रहे हैं…"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spouštění testů…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εκτέλεση δοκιμών…"
+          }
         }
       }
     },
@@ -12100,6 +13192,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "सेटिंग्स गाइड"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Průvodce nastavením"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Οδηγός ρυθμίσεων"
           }
         }
       }
@@ -12231,6 +13335,18 @@
             "state": "translated",
             "value": "साझा करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sdílet"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κοινοποίηση"
+          }
         }
       }
     },
@@ -12360,6 +13476,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "सिल्वर समर्थक"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stříbrný podporovatel"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ασημένιος υποστηρικτής"
           }
         }
       }
@@ -12491,6 +13619,18 @@
             "state": "translated",
             "value": "कुछ परीक्षण असफल रहे।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Některé testy selhaly."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ορισμένες δοκιμές απέτυχαν."
+          }
         }
       }
     },
@@ -12620,6 +13760,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "समस्या को दोहराने के चरण"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kroky k reprodukci problému"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βήματα αναπαραγωγής του προβλήματος"
           }
         }
       }
@@ -12751,6 +13903,18 @@
             "state": "translated",
             "value": "डेवलपर का समर्थन करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podpořit vývojáře"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Υποστηρίξτε τον προγραμματιστή"
+          }
         }
       }
     },
@@ -12881,6 +14045,18 @@
             "state": "translated",
             "value": "समर्थक बैज अनलॉक करने के लिए डेवलपर का समर्थन करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podpořte vývojáře a odemkněte odznak podporovatele."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Υποστηρίξτε τον προγραμματιστή για να ξεκλειδώσετε ένα σήμα υποστηρικτή."
+          }
         }
       }
     },
@@ -13010,6 +14186,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "समर्थक बैज"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odznaky podporovatele"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σήματα υποστηρικτή"
           }
         }
       }
@@ -13147,6 +14335,18 @@
             "state": "translated",
             "value": "विषय-सूची"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obsah"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πίνακας περιεχομένων"
+          }
         }
       }
     },
@@ -13276,6 +14476,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "परीक्षण तिथि"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datum testu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ημερομηνία δοκιμής"
           }
         }
       }
@@ -13407,6 +14619,18 @@
             "state": "translated",
             "value": "परीक्षण तिथि: %@"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datum testu: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ημερομηνία δοκιμής: %@"
+          }
         }
       }
     },
@@ -13536,6 +14760,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "परीक्षण जानकारी"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informace o testu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πληροφορίες δοκιμής"
           }
         }
       }
@@ -13685,6 +14921,18 @@
             "state": "translated",
             "value": "साझा परिणामों में ऐप और OS संस्करण, डिवाइस मॉडल, मेमोरी, परीक्षण तिथि और जांच परिणाम शामिल होते हैं। प्राप्तकर्ता और भेजने का निर्णय स्वयं करें। जोड़े गए टेक्स्ट या छवियों की समीक्षा करें; सहायता संदेश आपके मामले से जोड़े जा सकते हैं।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sdílené výsledky obsahují verze aplikace a OS, model zařízení, paměť, datum testu a výsledky kontrol. Vyberete příjemce a zda odešlete. Zkontrolujte přidaný text nebo obrázky; zprávy podpory mohou být spojeny s vaším případem."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τα κοινόχρηστα αποτελέσματα περιλαμβάνουν εκδόσεις εφαρμογής/OS, μοντέλο, μνήμη, ημερομηνία και αποτελέσματα ελέγχων. Εσείς επιλέγετε τον παραλήπτη και την αποστολή."
+          }
         }
       }
     },
@@ -13815,6 +15063,18 @@
             "state": "translated",
             "value": "ऐप संस्करण पढ़ा नहीं जा सका।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzi aplikace se nepodařilo načíst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η ανάγνωση της έκδοσης εφαρμογής."
+          }
         }
       }
     },
@@ -13944,6 +15204,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "जनरेट की गई PDF पढ़ी नहीं जा सकी।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vygenerované PDF se nepodařilo načíst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η ανάγνωση του παραγόμενου PDF."
           }
         }
       }
@@ -14086,6 +15358,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "गोपनीयता नीति बिना PDF खोले या खरीदारी किए सेटिंग्स और ऐप जानकारी से उपलब्ध है।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zásady ochrany soukromí jsou dostupné z Nastavení a Informací o aplikaci bez otevření PDF nebo nákupu."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η πολιτική απορρήτου είναι διαθέσιμη από τις Ρυθμίσεις και τις Πληροφορίες εφαρμογής χωρίς άνοιγμα PDF ή αγορά."
           }
         }
       }
@@ -14235,6 +15519,18 @@
             "state": "translated",
             "value": "कैश संग्रहण की जांच नहीं हो सकी।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mezipaměť se nepodařilo zkontrolovat."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατός ο έλεγχος της προσωρινής μνήμης."
+          }
         }
       }
     },
@@ -14364,6 +15660,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "पिछले 24 घंटों में कोई लॉग नहीं हैं।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Za posledních 24 hodin nejsou žádné protokoly."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν υπάρχουν καταγραφές από τις τελευταίες 24 ώρες."
           }
         }
       }
@@ -14501,6 +15809,18 @@
             "state": "translated",
             "value": "इस PDF में विषय-सूची की जानकारी नहीं है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toto PDF neobsahuje informace o obsahu."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτό το PDF δεν περιέχει πίνακα περιεχομένων."
+          }
         }
       }
     },
@@ -14631,6 +15951,18 @@
             "state": "translated",
             "value": "कुल मेमोरी"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Celková paměť"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συνολική μνήμη"
+          }
         }
       }
     },
@@ -14760,6 +16092,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "कुल मेमोरी: %@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Celková paměť: %@"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συνολική μνήμη: %@"
           }
         }
       }
@@ -14909,6 +16253,18 @@
             "state": "translated",
             "value": "मानक मोड"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardní režim"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τυπική λειτουργία"
+          }
         }
       }
     },
@@ -15057,6 +16413,18 @@
             "state": "translated",
             "value": "संगतता मोड"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Režim kompatibility"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λειτουργία συμβατότητας"
+          }
         }
       }
     },
@@ -15180,6 +16548,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "शीर्षकहीन"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez názvu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χωρίς τίτλο"
           }
         }
       }
@@ -15311,6 +16691,18 @@
             "state": "translated",
             "value": "संस्करण"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση"
+          }
         }
       }
     },
@@ -15440,6 +16832,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ऐप लॉग देखें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazit protokoly aplikace"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προβολή καταγραφών"
           }
         }
       }
@@ -15571,6 +16975,18 @@
             "state": "translated",
             "value": "आपने क्या अपेक्षा की थी और वास्तव में क्या हुआ"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Co jste očekávali a co se skutečně stalo"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τι περιμένατε και τι συνέβη στην πραγματικότητα"
+          }
         }
       }
     },
@@ -15700,6 +17116,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "आपका ऐप संस्करण, OS संस्करण, डिवाइस और संबंधित दृश्य सेटिंग्स"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze aplikace, verze OS, zařízení a příslušná nastavení zobrazení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση εφαρμογής, έκδοση OS, συσκευή και σχετικές ρυθμίσεις προβολής"
           }
         }
       }
@@ -15849,6 +17277,18 @@
             "state": "translated",
             "value": "इस वातावरण में वैकल्पिक ऐप आइकन समर्थित नहीं हैं।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternativní ikony aplikace nejsou v tomto prostředí podporovány."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τα εναλλακτικά εικονίδια δεν υποστηρίζονται σε αυτό το περιβάλλον."
+          }
         }
       }
     },
@@ -15996,6 +17436,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ऐप आइकन बदला नहीं जा सका।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikonu aplikace se nepodařilo změnit."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η αλλαγή εικονιδίου."
           }
         }
       }
@@ -16146,6 +17598,18 @@
             "state": "translated",
             "value": "ऐप जानकारी"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info o aplikaci"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πληροφορίες"
+          }
         }
       }
     },
@@ -16282,6 +17746,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ऐप लॉग"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protokoly aplikace"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Καταγραφές"
           }
         }
       }
@@ -16432,6 +17908,18 @@
             "state": "translated",
             "value": "Mihiraki: दो-पृष्ठ PDF रीडर"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Dvoustránkové PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Δισέλιδο PDF"
+          }
         }
       }
     },
@@ -16580,6 +18068,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ऐप का नाम"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Název aplikace"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όνομα εφαρμογής"
           }
         }
       }
@@ -16731,6 +18231,18 @@
             "state": "translated",
             "value": "बैज विवरण देखें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazit podrobnosti odznaku"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προβολή λεπτομερειών σήματος"
+          }
         }
       }
     },
@@ -16879,6 +18391,18 @@
             "state": "translated",
             "value": "रद्द करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zrušit"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ακύρωση"
+          }
         }
       }
     },
@@ -17026,6 +18550,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "आइकन बदलें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Změnit ikonu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αλλαγή εικονιδίου"
           }
         }
       }
@@ -17176,6 +18712,18 @@
             "state": "translated",
             "value": "बंद करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zavřít"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κλείσιμο"
+          }
         }
       }
     },
@@ -17321,6 +18869,18 @@
           }
         },
         "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "el": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"
@@ -17474,6 +19034,18 @@
             "state": "translated",
             "value": "कॉपीराइट"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorská práva"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πνευματικά δικαιώματα"
+          }
         }
       }
     },
@@ -17621,6 +19193,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "कवर पृष्ठ सेटिंग"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nastavení obálky"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ρύθμιση εξωφύλλου"
           }
         }
       }
@@ -17770,6 +19354,18 @@
             "state": "translated",
             "value": "आपका समर्थन ऐप को अपडेट रखने में मदद करता है। आप बिना खरीदारी किए सभी सुविधाओं का उपयोग कर सकते हैं।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaše podpora pomáhá udržovat aplikaci aktuální. Všechny funkce můžete používat bez nákupu."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η υποστήριξή σας βοηθά στη συνεχή ενημέρωση της εφαρμογής. Μπορείτε να χρησιμοποιείτε όλες τις λειτουργίες χωρίς αγορά."
+          }
         }
       }
     },
@@ -17918,6 +19514,18 @@
             "state": "translated",
             "value": "डेवलपर का समर्थन करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podpořit vývojáře"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Υποστήριξη προγραμματιστή"
+          }
         }
       }
     },
@@ -18048,6 +19656,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "डिवाइस परीक्षण"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testování zařízení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δοκιμή συσκευής"
           }
         }
       }
@@ -18190,13 +19810,25 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vasemmalta oikealle (L2R)"
+            "value": "Vasemmalta oikealle"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
             "value": "बाएँ से दाएँ (L2R)"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zleva doprava (L2R)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αριστερά προς δεξιά"
           }
         }
       }
@@ -18339,13 +19971,25 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oikealta vasemmalle (R2L)"
+            "value": "Oikealta vasemmalle"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
             "value": "दाएँ से बाएँ (R2L)"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zprava doleva (R2L)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεξιά προς αριστερά"
           }
         }
       }
@@ -18496,6 +20140,18 @@
             "state": "translated",
             "value": "दृश्य सेटिंग्स"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nastavení zobrazení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ρυθμίσεις εμφάνισης"
+          }
         }
       }
     },
@@ -18645,6 +20301,18 @@
             "state": "translated",
             "value": "दस्तावेज़ जानकारी"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info o dokumentu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πληροφορίες εγγράφου"
+          }
         }
       }
     },
@@ -18781,6 +20449,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "प्रमोशन कोड दर्ज करें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadat promo kód"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εισαγωγή κωδικού προσφοράς"
           }
         }
       }
@@ -18931,6 +20611,18 @@
             "state": "translated",
             "value": "त्रुटि"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chyba"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σφάλμα"
+          }
         }
       }
     },
@@ -19080,6 +20772,18 @@
             "state": "translated",
             "value": "एक त्रुटि हुई।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Došlo k chybě."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Παρουσιάστηκε σφάλμα."
+          }
         }
       }
     },
@@ -19228,6 +20932,18 @@
             "state": "translated",
             "value": "त्रुटि"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chyba"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σφάλμα"
+          }
         }
       }
     },
@@ -19364,6 +21080,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "समर्थन स्क्रीन पर जाएँ"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přejít na obrazovku podpory"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μετάβαση στην υποστήριξη"
           }
         }
       }
@@ -19513,6 +21241,18 @@
             "state": "translated",
             "value": "प्राप्तकर्ता और भेजने का निर्णय स्वयं चुनें। टेक्स्ट और जोड़ी गई छवियों की समीक्षा करें। सहायता संदेश आपके मामले से जोड़े जा सकते हैं; साझा करने से वे अनाम नहीं हो जाते।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyberete příjemce a zda odešlete. Zkontrolujte text a případné obrázky. Zprávy podpory mohou být spojeny s vaším případem; sdílením se nestávají anonymními."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εσείς επιλέγετε τον παραλήπτη και την αποστολή. Ελέγξτε το κείμενο και τυχόν εικόνες. Τα μηνύματα υποστήριξης ενδέχεται να συνδεθούν με την υπόθεσή σας."
+          }
         }
       }
     },
@@ -19660,6 +21400,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "समान रिपोर्टिंग निर्देशों के लिए सहायता से समस्या की रिपोर्ट करें खोलें। टेक्स्ट से शुरुआत करें; सार्वजनिक GitHub Issues या निजी ईमेल का उपयोग करें। टेक्स्ट पर्याप्त न होने पर स्क्रीनशॉट केवल निजी ईमेल द्वारा स्वीकार किए जाते हैं। आपका वास्तविक नाम आवश्यक नहीं है। भेजने से पहले डायग्नोस्टिक्स, लॉग और प्राप्तकर्ता की जांच करें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevřete Nahlásit problém v Nápovědě pro stejné pokyny. Začněte textem; použijte veřejné GitHub Issues nebo soukromý e-mail. Snímky obrazovky přijímáme jen soukromým e-mailem, když text nestačí. Skutečné jméno není vyžadováno. Před odesláním zkontrolujte diagnostiku, protokoly a příjemce."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίξτε την Αναφορά προβλήματος από τη Βοήθεια για τις ίδιες οδηγίες. Ξεκινήστε με κείμενο στο GitHub Issues ή με ιδιωτικό email. Στιγμιότυπα γίνονται δεκτά μόνο με email όταν το κείμενο δεν αρκεί."
           }
         }
       }
@@ -19810,6 +21562,18 @@
             "state": "translated",
             "value": "परिणाम साझा करने से पहले डिवाइस डायग्नोस्टिक उपकरणों का उपयोग करें और गोपनीयता जानकारी की समीक्षा करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Před sdílením výsledků použijte diagnostické nástroje v zařízení a zkontrolujte informace o soukromí."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρησιμοποιήστε τα διαγνωστικά εργαλεία της συσκευής και ελέγξτε τις πληροφορίες απορρήτου πριν την κοινοποίηση."
+          }
         }
       }
     },
@@ -19958,6 +21722,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "एकल-पृष्ठ और दो-पृष्ठ दृश्यों के बीच स्विच करने के लिए मेनू में लेआउट विकल्पों का उपयोग करें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pomocí možností rozvržení v nabídce přepínejte mezi jednostránkovým a dvoustránkovým zobrazením."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρησιμοποιήστε τις επιλογές διάταξης στο μενού για εναλλαγή μεταξύ μονής και διπλής σελίδας."
           }
         }
       }
@@ -20108,6 +21884,18 @@
             "state": "translated",
             "value": "लेआउट"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozvržení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διάταξη"
+          }
         }
       }
     },
@@ -20256,6 +22044,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "टूलबार और स्लाइडर को दिखाने या छिपाने के लिए स्क्रीन पर टैप करें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klepnutím na obrazovku zobrazíte nebo skryjete panel nástrojů a posuvník."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αγγίξτε την οθόνη για εμφάνιση ή απόκρυψη της γραμμής εργαλείων και του ρυθμιστικού."
           }
         }
       }
@@ -20406,6 +22206,18 @@
             "state": "translated",
             "value": "मेनू"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nabídka"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μενού"
+          }
         }
       }
     },
@@ -20554,6 +22366,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "स्वाइप करके या स्लाइडर का उपयोग करके पृष्ठ बदलें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stránky přepínejte přejetím prstem nebo pomocí posuvníku."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αλλάξτε σελίδα με σάρωση ή χρησιμοποιώντας το ρυθμιστικό."
           }
         }
       }
@@ -20704,6 +22528,18 @@
             "state": "translated",
             "value": "पृष्ठ बदलें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procházení stránek"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πλοήγηση σελίδων"
+          }
         }
       }
     },
@@ -20852,6 +22688,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "अपने डिवाइस या iCloud Drive से PDF फ़ाइल चुनने के लिए फ़ाइल पिकर का उपयोग करें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pomocí výběru souborů vyberte soubor PDF ze zařízení nebo iCloud Drive."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρησιμοποιήστε τον επιλογέα αρχείων για να επιλέξετε PDF από τη συσκευή σας ή το iCloud Drive."
           }
         }
       }
@@ -21002,6 +22850,18 @@
             "state": "translated",
             "value": "PDF खोलें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevřít PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άνοιγμα PDF"
+          }
         }
       }
     },
@@ -21150,6 +23010,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "भाषा के अनुसार नमूना PDF ब्राउज़ करें, इस डिवाइस पर डाउनलोड करें, व्यूअर में खोलें या आवश्यकता न रहने पर स्थानीय कॉपी हटाएँ। मोबाइल डेटा से डाउनलोड करने पर पुष्टि माँगी जाती है। नमूना सूची खोलने पर ऐप नवीनतम कैटलॉग JSON के लिए GitHub की जांच करता है। अपडेट विफल होने पर पिछली सहेजी गई मान्य सूची या बंडल सूची उपयोग होती है। PDF फ़ाइलें केवल आपके चुनने पर ही डाउनलोड होती हैं। कैटलॉग अनुरोध raw.githubusercontent.com से और PDF डाउनलोड GitHub Releases से जुड़ते हैं। ये सेवाएँ आपका IP पता और अनुरोध जानकारी प्राप्त कर सकती हैं।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procházejte ukázková PDF podle jazyka, stáhněte si jedno do zařízení, otevřete jej v prohlížeči nebo odstraňte místní kopii, když ji už nepotřebujete. Stahování přes mobilní data vyžaduje potvrzení. Při otevření seznamu ukázek aplikace zkontroluje na GitHubu nejnovější katalog JSON. Pokud aktualizace selže, použije se poslední uložený platný seznam nebo vestavěný seznam. Soubory PDF se stahují pouze na vaši volbu. Požadavek na katalog kontaktuje raw.githubusercontent.com a stahování PDF kontaktuje GitHub Releases. Tyto služby mohou obdržet vaši IP adresu a údaje o požadavku."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Περιηγηθείτε σε δείγματα PDF ανά γλώσσα, κατεβάστε ένα στη συσκευή, ανοίξτε το ή διαγράψτε το τοπικό αντίγραφο όταν δεν το χρειάζεστε. Οι λήψεις μέσω δεδομένων κινητής ζητούν επιβεβαίωση. Κατά το άνοιγμα της λίστας η εφαρμογή ελέγχει το raw.githubusercontent.com για τον τελευταίο κατάλογο JSON, ενώ τα αρχεία PDF κατεβαίνουν από το GitHub Releases μόνο κατ' επιλογή σας. Αυτές οι υπηρεσίες ενδέχεται να λάβουν τη διεύθυνση IP σας."
           }
         }
       }
@@ -21300,6 +23172,18 @@
             "state": "translated",
             "value": "PDF के भीतर विशिष्ट सामग्री खोजने के लिए खोज बार में टेक्स्ट दर्ज करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadejte text do vyhledávacího pole pro nalezení konkrétního obsahu v PDF."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πληκτρολογήστε κείμενο στη γραμμή αναζήτησης για να βρείτε περιεχόμενο στο PDF."
+          }
         }
       }
     },
@@ -21448,6 +23332,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "खोजें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hledat"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναζήτηση"
           }
         }
       }
@@ -21598,6 +23494,18 @@
             "state": "translated",
             "value": "ऐप संस्करण, बिल्ड नंबर, लाइसेंस, समर्थक बैज और समर्थन विकल्प दिखाता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazuje verzi aplikace, číslo sestavení, licenci, odznaky podporovatele a možnosti podpory."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εμφανίζει έκδοση εφαρμογής, αριθμό δομής, άδεια, σήματα υποστηρικτή και επιλογές υποστήριξης."
+          }
         }
       }
     },
@@ -21745,6 +23653,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "पिछले 24 घंटों की अधिकतम 2,000 प्रविष्टियाँ दिखाता है, जिन्हें पढ़ते या रिकॉर्ड करते समय छांटा जाता है। साझा लॉग में ऐप और OS संस्करण, इवेंट प्रकार, टाइमस्टैम्प, गणना और अवधि होती है। प्राप्तकर्ता और भेजने का निर्णय स्वयं चुनें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazuje až 2 000 záznamů za posledních 24 hodin, ořezávaných při čtení nebo zápisu. Sdílené protokoly obsahují verze aplikace a OS, typy událostí, časová razítka, počty a doby trvání. Vyberete příjemce a zda odešlete."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εμφανίζει έως 2.000 καταχωρίσεις των τελευταίων 24 ωρών. Οι κοινόχρηστες καταγραφές περιέχουν εκδόσεις εφαρμογής/OS, τύπους συμβάντων, χρονικές σημάνσεις, πλήθη και διάρκειες."
           }
         }
       }
@@ -21895,6 +23815,18 @@
             "state": "translated",
             "value": "दो-पृष्ठ दृश्य में पहले पृष्ठ को अलग कवर के रूप में दिखाता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V dvoustránkovém zobrazení zobrazí první stranu samostatně jako obálku."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εμφανίζει την πρώτη σελίδα ξεχωριστά ως εξώφυλλο στη διπλή προβολή."
+          }
         }
       }
     },
@@ -22043,6 +23975,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "प्रत्येक पठन दिशा के लिए कवर पृष्ठ की स्थिति चुनता है।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Určuje umístění obálky pro jednotlivé směry čtení."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιλέγει πώς τοποθετείται το εξώφυλλο για κάθε κατεύθυνση ανάγνωσης."
           }
         }
       }
@@ -22193,6 +24137,18 @@
             "state": "translated",
             "value": "वैकल्पिक टिप चयन स्क्रीन खोलता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevře volitelnou obrazovku pro podporu vývojáře."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίγει την προαιρετική οθόνη υποστήριξης."
+          }
         }
       }
     },
@@ -22340,6 +24296,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "डिवाइस परीक्षण ऐप, डिवाइस, मेमोरी, संग्रहण और PDF जांच दिखाते हैं। साझा परिणामों में उपलब्ध संग्रहण और समग्र परिणाम पर उसका प्रभाव शामिल नहीं होता। प्राप्तकर्ता और भेजने का निर्णय स्वयं चुनें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testy zařízení zobrazují kontroly aplikace, zařízení, paměti, úložiště a PDF. Sdílené výsledky nezahrnují dostupné úložiště ani jeho vliv na celkový výsledek. Vyberete příjemce a zda odešlete."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Οι δοκιμές συσκευής ελέγχουν εφαρμογή, συσκευή, μνήμη, χώρο και PDF. Τα κοινόχρηστα αποτελέσματα εξαιρούν τον διαθέσιμο χώρο αποθήκευσης."
           }
         }
       }
@@ -22490,6 +24458,18 @@
             "state": "translated",
             "value": "डिवाइस परीक्षण, ऐप लॉग और समस्या रिपोर्टिंग उपकरण खोलता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevře testy zařízení, protokoly aplikace a nástroje pro hlášení problémů."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίγει δοκιμές συσκευής, αρχεία καταγραφής και εργαλεία αναφοράς προβλημάτων."
+          }
         }
       }
     },
@@ -22638,6 +24618,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "खुली हुई PDF के मेटाडेटा, पृष्ठ संख्या, पृष्ठ लेआउट और पठन दिशा दिखाता है।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazuje metadata, počet stran, rozvržení stránek a směr čtení otevřeného PDF."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εμφανίζει μεταδεδομένα, αριθμό σελίδων, διάταξη και κατεύθυνση ανάγνωσης του ανοιχτού PDF."
           }
         }
       }
@@ -22788,6 +24780,18 @@
             "state": "translated",
             "value": "यह सहायता स्क्रीन खोलता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevře tuto obrazovku nápovědy."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίγει αυτήν την οθόνη βοήθειας."
+          }
         }
       }
     },
@@ -22937,6 +24941,18 @@
             "state": "translated",
             "value": "PDF पृष्ठों को उच्च रिज़ॉल्यूशन में रेंडर करता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vykresluje stránky PDF ve vyšším rozlišení."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποδίδει τις σελίδες PDF σε υψηλότερη ανάλυση."
+          }
         }
       }
     },
@@ -23084,6 +25100,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ब्रॉन्ज़, सिल्वर और गोल्ड आइकन वैकल्पिक खरीदारी हैं। योग्य कोड और मौजूदा खरीदारी को समर्थन में रिडीम या पुनर्स्थापित किया जा सकता है। कोयोमी मौजूदा उपयोगकर्ताओं सहित 31 दिसंबर 2027 JST तक इस डिवाइस पर निःशुल्क दिया जाता है। यह अधिकार स्थानीय रूप से सहेजा जाता है और समय-सीमा के बाद भी बना रहता है। इसके लिए खरीदारी या खाता जांच की आवश्यकता नहीं है। खरीदारी पुनर्स्थापित करें मौजूदा StoreKit अधिकार पुनर्स्थापित करता है, लेकिन समय-सीमा के बाद खोए गए स्थानीय निःशुल्क अधिकार को पुनर्स्थापित नहीं कर सकता।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikony Bronz, Stříbro a Zlato jsou volitelné nákupy. Platné kódy a stávající nákupy lze uplatnit nebo obnovit v Podpoře. Koyomi je udělen zdarma na tomto zařízení do 31. prosince 2027 JST, včetně stávajících uživatelů. Nárok je uložen místně a zůstává i po termínu. Nevyžaduje nákup ani kontrolu účtu. Obnovit nákupy obnoví stávající práva StoreKit, ale nemůže po termínu obnovit ztracený místní bezplatný nárok."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τα εικονίδια Χάλκινο, Ασημένιο και Χρυσό είναι προαιρετικές αγορές. Επιλέξιμοι κωδικοί και υπάρχουσες αγορές μπορούν να εξαργυρωθούν ή να επαναφερθούν στην Υποστήριξη. Το Koyomi παρέχεται δωρεάν σε αυτήν τη συσκευή έως τις 31 Δεκεμβρίου 2027 JST, συμπεριλαμβανομένων των υπαρχόντων χρηστών, και διατηρείται τοπικά και μετά τη λήξη. Η Επαναφορά αγορών επαναφέρει δικαιώματα StoreKit αλλά όχι χαμένη τοπική δωρεάν παροχή μετά τη λήξη."
           }
         }
       }
@@ -23234,6 +25262,18 @@
             "state": "translated",
             "value": "ऐप सेटिंग्स रीसेट करता है और वर्तमान दस्तावेज़ बंद करता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnoví výchozí nastavení aplikace a zavře aktuální dokument."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επαναφέρει τις ρυθμίσεις της εφαρμογής και κλείνει το τρέχον έγγραφο."
+          }
         }
       }
     },
@@ -23382,6 +25422,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "चुनता है कि पृष्ठ बाएँ से दाएँ आगे बढ़ें या दाएँ से बाएँ।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Určuje, zda stránky postupují zleva doprava nebo zprava doleva."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιλέγει αν οι σελίδες προχωρούν από αριστερά προς τα δεξιά ή αντίστροφα."
           }
         }
       }
@@ -23532,6 +25584,18 @@
             "state": "translated",
             "value": "टेक्स्ट और रेखाओं को कितना तीक्ष्ण किया जाए, यह समायोजित करता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nastavuje sílu doostření textu a čar."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ρυθμίζει την ένταση όξυνσης κειμένου και γραμμών."
+          }
         }
       }
     },
@@ -23679,6 +25743,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "विस्तृत iPad लेआउट सहित पोर्ट्रेट पठन क्षेत्रों में एक समय में एक पृष्ठ दिखाता है। पोर्ट्रेट में दो-पृष्ठ सेटिंग बनाए रखने के लिए इसे बंद करें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazuje jednu stranu v oblastech na výšku, včetně širokých rozvržení iPadu. Vypněte tuto možnost, chcete-li zachovat dvoustránkové zobrazení na výšku."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εμφανίζει μία σελίδα κάθε φορά σε κατακόρυφη προβολή, συμπεριλαμβανομένων ευρειών διατάξεων iPad. Απενεργοποιήστε το για διπλή σελίδα σε κατακόρυφη θέση."
           }
         }
       }
@@ -23829,6 +25905,18 @@
             "state": "translated",
             "value": "दो पृष्ठों को अगल-बगल दिखाता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazuje dvě strany vedle sebe."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εμφανίζει δύο σελίδες δίπλα-δίπλα."
+          }
         }
       }
     },
@@ -23976,6 +26064,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ब्रॉन्ज़, सिल्वर और गोल्ड आइकन वैकल्पिक खरीदारी हैं। योग्य कोड और मौजूदा खरीदारी को समर्थन में रिडीम या पुनर्स्थापित किया जा सकता है। कोयोमी मौजूदा उपयोगकर्ताओं सहित 31 दिसंबर 2027 JST तक इस डिवाइस पर निःशुल्क दिया जाता है। यह अधिकार स्थानीय रूप से सहेजा जाता है और समय-सीमा के बाद भी बना रहता है। इसके लिए खरीदारी या खाता जांच की आवश्यकता नहीं है। खरीदारी पुनर्स्थापित करें मौजूदा StoreKit अधिकार पुनर्स्थापित करता है, लेकिन समय-सीमा के बाद खोए गए स्थानीय निःशुल्क अधिकार को पुनर्स्थापित नहीं कर सकता।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikony Bronz, Stříbro a Zlato jsou volitelné nákupy. Platné kódy a stávající nákupy lze uplatnit nebo obnovit v Podpoře. Koyomi je udělen zdarma na tomto zařízení do 31. prosince 2027 JST, včetně stávajících uživatelů. Nárok je uložen místně a zůstává i po termínu. Nevyžaduje nákup ani kontrolu účtu. Obnovit nákupy obnoví stávající práva StoreKit, ale nemůže po termínu obnovit ztracený místní bezplatný nárok."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τα εικονίδια Χάλκινο, Ασημένιο και Χρυσό είναι προαιρετικές αγορές. Επιλέξιμοι κωδικοί και υπάρχουσες αγορές μπορούν να εξαργυρωθούν ή να επαναφερθούν στην Υποστήριξη. Το Koyomi παρέχεται δωρεάν σε αυτήν τη συσκευή έως τις 31 Δεκεμβρίου 2027 JST, συμπεριλαμβανομένων των υπαρχόντων χρηστών, και διατηρείται τοπικά και μετά τη λήξη. Η Επαναφορά αγορών επαναφέρει δικαιώματα StoreKit αλλά όχι χαμένη τοπική δωρεάν παροχή μετά τη λήξη."
           }
         }
       }
@@ -24126,6 +26226,18 @@
             "state": "translated",
             "value": "दृश्य समायोजित करने, दस्तावेज़ जानकारी देखने, सहायता और डायग्नोस्टिक्स खोलने, ऐप जानकारी देखने और डेवलपर का समर्थन करने के लिए सेटिंग्स का उपयोग करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V Nastavení upravte zobrazení, zkontrolujte informace o dokumentu, otevřete nápovědu a diagnostiku, zobrazte informace o aplikaci a podpořte vývojáře."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρησιμοποιήστε τις Ρυθμίσεις για προσαρμογή προβολής, πληροφορίες εγγράφου, βοήθεια, διαγνωστικά, πληροφορίες εφαρμογής και υποστήριξη."
+          }
         }
       }
     },
@@ -24274,6 +26386,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "सहायता"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nápověda"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Βοήθεια"
           }
         }
       }
@@ -24424,6 +26548,18 @@
             "state": "translated",
             "value": "ज़ूम इन या आउट करने के लिए पिंच करें। ज़ूम करने पर स्क्रॉल करने के लिए देर तक दबाकर खींचें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přiblížení nebo oddálení proveďte sevřením prstů. Při přiblížení posouvejte podržením a tažením."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τσιμπήστε για μεγέθυνση ή σμίκρυνση. Πατήστε παρατεταμένα και σύρετε για κύλιση όταν είστε σε μεγέθυνση."
+          }
         }
       }
     },
@@ -24573,6 +26709,18 @@
             "state": "translated",
             "value": "ज़ूम"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přiblížení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ζουμ"
+          }
         }
       }
     },
@@ -24720,6 +26868,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "उच्च गुणवत्ता"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vysoká kvalita"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Υψηλή ποιότητα"
           }
         }
       }
@@ -24870,6 +27030,18 @@
             "state": "translated",
             "value": "कवर पृष्ठ दिखाएँ"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zobrazit obálku"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εμφάνιση εξωφύλλου"
+          }
         }
       }
     },
@@ -25018,6 +27190,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "दो-पृष्ठ दृश्य"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dvoustránkové zobrazení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προβολή δύο σελίδων"
           }
         }
       }
@@ -25169,6 +27353,18 @@
             "state": "translated",
             "value": "कोयोमी बैज प्राप्त हुआ"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odznak Koyomi získán"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αποκτήθηκε σήμα Koyomi"
+          }
         }
       }
     },
@@ -25319,6 +27515,18 @@
             "state": "translated",
             "value": "इस ऐप के रिलीज़ की स्मृति में एक कोयोमी बैज।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odznak Koyomi připomínající vydání této aplikace."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ένα σήμα Koyomi για τον εορτασμό της κυκλοφορίας της εφαρμογής."
+          }
         }
       }
     },
@@ -25466,6 +27674,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "रिलीज़ स्मारक कोयोमी बैज"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pamětní odznak Koyomi"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναμνηστικό σήμα Koyomi"
           }
         }
       }
@@ -25616,6 +27836,18 @@
             "state": "translated",
             "value": "भाषा"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jazyk"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Γλώσσα"
+          }
         }
       }
     },
@@ -25764,6 +27996,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "कोई दस्तावेज़ लोड नहीं है"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Žádný dokument není načten"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν έχει φορτωθεί έγγραφο"
           }
         }
       }
@@ -25914,6 +28158,18 @@
             "state": "translated",
             "value": "पुनर्स्थापित करने के लिए कोई खरीदारी उपलब्ध नहीं थी।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nebyly nalezeny žádné nákupy k obnovení."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν βρέθηκαν αγορές για επαναφορά."
+          }
         }
       }
     },
@@ -26062,6 +28318,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "उपलब्ध नहीं"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Není k dispozici"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μη διαθέσιμο"
           }
         }
       }
@@ -26212,6 +28480,18 @@
             "state": "translated",
             "value": "ठीक है"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
         }
       }
     },
@@ -26359,6 +28639,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "विकल्प"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Možnosti"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιλογές"
           }
         }
       }
@@ -26509,6 +28801,18 @@
             "state": "translated",
             "value": "स्वामित्व वाले बैज"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vlastněné odznaky"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κεκτημένα σήματα"
+          }
         }
       }
     },
@@ -26658,6 +28962,18 @@
             "state": "translated",
             "value": "पृष्ठ लेआउट"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozvržení stránek"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διάταξη σελίδας"
+          }
         }
       }
     },
@@ -26805,6 +29121,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "पृष्ठ"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strana"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σελίδα"
           }
         }
       }
@@ -26955,6 +29283,18 @@
             "state": "translated",
             "value": "लेखक"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autor"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συγγραφέας"
+          }
         }
       }
     },
@@ -27102,6 +29442,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "PDF फ़ाइल चुनी नहीं जा सकी।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soubor PDF se nepodařilo vybrat."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η επιλογή του PDF."
           }
         }
       }
@@ -27252,6 +29604,18 @@
             "state": "translated",
             "value": "कीवर्ड"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klíčová slova"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λέξεις-κλειδιά"
+          }
         }
       }
     },
@@ -27401,6 +29765,18 @@
             "state": "translated",
             "value": "PDF फ़ाइल लोड नहीं की जा सकी।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soubor PDF se nepodařilo načíst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η φόρτωση του PDF."
+          }
         }
       }
     },
@@ -27549,6 +29925,18 @@
             "state": "translated",
             "value": "पृष्ठ %1$lld"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strana %1$lld"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σελίδα %1$lld"
+          }
         }
       }
     },
@@ -27696,6 +30084,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "PDF पृष्ठ"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strana PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σελίδα PDF"
           }
         }
       }
@@ -27846,6 +30246,18 @@
             "state": "translated",
             "value": "इस PDF के लिए उपयोगकर्ता पासवर्ड दर्ज करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadejte uživatelské heslo pro toto PDF."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εισαγάγετε τον κωδικό πρόσβασης χρήστη για αυτό το PDF."
+          }
         }
       }
     },
@@ -27994,6 +30406,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "पासवर्ड आवश्यक"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyžadováno heslo"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Απαιτείται κωδικός"
           }
         }
       }
@@ -28144,6 +30568,18 @@
             "state": "translated",
             "value": "पासवर्ड गलत है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heslo je nesprávné."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο κωδικός είναι λανθασμένος."
+          }
         }
       }
     },
@@ -28292,6 +30728,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "पासवर्ड"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heslo"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κωδικός"
           }
         }
       }
@@ -28442,6 +30890,18 @@
             "state": "translated",
             "value": "इस PDF के लिए पासवर्ड आवश्यक है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toto PDF vyžaduje heslo."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτό το PDF απαιτεί κωδικό πρόσβασης."
+          }
         }
       }
     },
@@ -28590,6 +31050,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "अनलॉक करें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odemknout"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ξεκλείδωμα"
           }
         }
       }
@@ -28740,6 +31212,18 @@
             "state": "translated",
             "value": "उपशीर्षक"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podtitul"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Υπότιτλος"
+          }
         }
       }
     },
@@ -28888,6 +31372,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "शीर्षक"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Název"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τίτλος"
           }
         }
       }
@@ -29038,6 +31534,18 @@
             "state": "translated",
             "value": "PDF संस्करण"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση PDF"
+          }
         }
       }
     },
@@ -29185,6 +31693,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "पहले प्राप्त बैज"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dříve získaný odznak"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προηγουμένως αποκτηθέν σήμα"
           }
         }
       }
@@ -29334,6 +31854,18 @@
             "state": "translated",
             "value": "योग्य ब्रॉन्ज़, सिल्वर और गोल्ड कोड समर्थन से रिडीम किए जा सकते हैं। नए कोयोमी बैज ऑफ़र स्थगित हैं। मौजूदा बैज खरीदारी पुनर्स्थापित की जा सकती है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Platné kódy Bronz, Stříbro a Zlato lze uplatnit v Podpoře. Nové nabídky odznaku Koyomi jsou odloženy. Stávající nákupy odznaků lze obnovit."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιλέξιμοι κωδικοί Χάλκινου, Ασημένιου και Χρυσού μπορούν να εξαργυρωθούν στην Υποστήριξη. Νέες προσφορές Koyomi έχουν αναβληθεί. Υπάρχουσες αγορές σημάτων μπορούν να επαναφερθούν."
+          }
         }
       }
     },
@@ -29482,6 +32014,18 @@
             "state": "translated",
             "value": "खरीदारी पूरी नहीं हो सकी।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nákup se nepodařilo dokončit."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η ολοκλήρωση της αγοράς."
+          }
         }
       }
     },
@@ -29629,6 +32173,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "खरीदारी सत्यापित नहीं की जा सकी।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nákup se nepodařilo ověřit."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η επαλήθευση της αγοράς."
           }
         }
       }
@@ -29779,6 +32335,18 @@
             "state": "translated",
             "value": "आपकी खरीदारी पुनर्स्थापित कर दी गई है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaše nákupy byly obnoveny."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Οι αγορές σας επαναφέρθηκαν."
+          }
         }
       }
     },
@@ -29927,6 +32495,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "प्रमोशन कोड रिडीम करें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uplatnit promo kód"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εξαργύρωση κωδικού προσφοράς"
           }
         }
       }
@@ -30077,6 +32657,18 @@
             "state": "translated",
             "value": "रीसेट करने से डिफ़ॉल्ट ऐप आइकन बहाल हो जाएगा। समर्थक आइकन का फिर से उपयोग करने के लिए आपको नई समर्थन खरीदारी करनी होगी।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resetováním se obnoví výchozí ikona aplikace. Chcete-li znovu použít ikonu podporovatele, bude třeba provést nový nákup podpory."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η επαναφορά θα επαναφέρει το προεπιλεγμένο εικονίδιο. Για να χρησιμοποιήσετε ξανά εικονίδιο υποστηρικτή θα χρειαστεί νέα αγορά."
+          }
         }
       }
     },
@@ -30226,6 +32818,18 @@
             "state": "translated",
             "value": "यह कवर पृष्ठ सेटिंग और ऐप आइकन को रीसेट करेगा और वर्तमान दस्तावेज़ को बंद कर देगा।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tímto se resetuje nastavení obálky a ikona aplikace a zavře se aktuální dokument."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτό θα επαναφέρει τη ρύθμιση εξωφύλλου και το εικονίδιο και θα κλείσει το τρέχον έγγραφο."
+          }
         }
       }
     },
@@ -30373,6 +32977,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "सेटिंग्स रीसेट करें?"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resetovat nastavení?"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επαναφορά ρυθμίσεων;"
           }
         }
       }
@@ -30523,6 +33139,18 @@
             "state": "translated",
             "value": "यह दृश्य सेटिंग्स रीसेट करता है, डिफ़ॉल्ट ऐप आइकन बहाल करता है और वर्तमान दस्तावेज़ बंद करता है। खरीदे गए समर्थक आइकन उपलब्ध रहते हैं।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tímto se resetují nastavení zobrazení, obnoví výchozí ikona aplikace a zavře aktuální dokument. Zakoupené ikony podporovatele zůstávají k dispozici."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτό επαναφέρει τις ρυθμίσεις προβολής, το προεπιλεγμένο εικονίδιο και κλείνει το τρέχον έγγραφο. Τα αγορασμένα εικονίδια παραμένουν διαθέσιμα."
+          }
         }
       }
     },
@@ -30672,6 +33300,18 @@
             "state": "translated",
             "value": "यह ऐप सेटिंग्स को रीसेट कर देगा।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tímto se resetují nastavení aplikace."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτό θα επαναφέρει τις ρυθμίσεις της εφαρμογής."
+          }
         }
       }
     },
@@ -30819,6 +33459,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "रीसेट करें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resetovat"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επαναφορά"
           }
         }
       }
@@ -30969,6 +33621,18 @@
             "state": "translated",
             "value": "खरीदारी पुनर्स्थापित करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnovit nákupy"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επαναφορά αγορών"
+          }
         }
       }
     },
@@ -31117,6 +33781,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "खरीदारी पुनर्स्थापित नहीं की जा सकी। कृपया पुनः प्रयास करें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nákupy se nepodařilo obnovit. Zkuste to znovu."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η επαναφορά αγορών. Δοκιμάστε ξανά."
           }
         }
       }
@@ -31267,6 +33943,18 @@
             "state": "translated",
             "value": "खरीदारी पुनर्स्थापित की जा रही है…"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnovování nákupů…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επαναφορά αγορών…"
+          }
         }
       }
     },
@@ -31409,6 +34097,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "नमूना PDF ब्राउज़ करें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procházet ukázková PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Περιήγηση σε δείγματα PDF"
           }
         }
       }
@@ -31553,6 +34253,18 @@
             "state": "translated",
             "value": "नमूना PDF सूची लोड नहीं की जा सकी।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seznam ukázkových PDF se nepodařilo načíst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η φόρτωση της λίστας δειγμάτων PDF."
+          }
         }
       }
     },
@@ -31695,6 +34407,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "यह PDF %@ की है। इसे डाउनलोड करने पर मोबाइल डेटा उपयोग होगा।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toto PDF má velikost %@. Stažení využije mobilní data."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αυτό το PDF είναι %@. Η λήψη θα χρησιμοποιήσει δεδομένα κινητής."
           }
         }
       }
@@ -31839,6 +34563,18 @@
             "state": "translated",
             "value": "मोबाइल डेटा से डाउनलोड करें?"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stáhnout přes mobilní data?"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λήψη μέσω δεδομένων κινητής;"
+          }
         }
       }
     },
@@ -31981,6 +34717,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "डाउनलोड की गई PDF अखंडता जांच में विफल रही।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stažené PDF neprošlo kontrolou integrity."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το ληφθέν PDF απέτυχε στον έλεγχο ακεραιότητας."
           }
         }
       }
@@ -32125,6 +34873,18 @@
             "state": "translated",
             "value": "हटाने से पहले इस PDF को बंद करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Před smazáním toto PDF zavřete."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κλείστε αυτό το PDF πριν το διαγράψετε."
+          }
         }
       }
     },
@@ -32267,6 +35027,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "हटाएँ"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smazat"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγραφή"
           }
         }
       }
@@ -32411,6 +35183,18 @@
             "state": "translated",
             "value": "नमूना PDF हटाई नहीं जा सकी।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukázkové PDF se nepodařilo smazat."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η διαγραφή του δείγματος PDF."
+          }
         }
       }
     },
@@ -32553,6 +35337,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "दस्तावेज़ से %@ हटाएँ?"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smazat %@ z Dokumentů?"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγραφή του %@ από τα Έγγραφα;"
           }
         }
       }
@@ -32697,6 +35493,18 @@
             "state": "translated",
             "value": "नमूना PDF हटाएँ?"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smazat ukázkové PDF?"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγραφή δείγματος PDF;"
+          }
         }
       }
     },
@@ -32839,6 +35647,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "हटाया जा रहा है…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mazání…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγραφή…"
           }
         }
       }
@@ -32983,6 +35803,18 @@
             "state": "translated",
             "value": "डाउनलोड करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stáhnout"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λήψη"
+          }
         }
       }
     },
@@ -33125,6 +35957,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "नमूना PDF डाउनलोड नहीं की जा सकी।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukázkové PDF se nepodařilo stáhnout."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η λήψη του δείγματος PDF."
           }
         }
       }
@@ -33269,6 +36113,18 @@
             "state": "translated",
             "value": "डाउनलोड किया गया"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staženo"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ελήφθη"
+          }
         }
       }
     },
@@ -33412,6 +36268,18 @@
             "state": "translated",
             "value": "डाउनलोड हो रहा है…"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stahování…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λήψη…"
+          }
         }
       }
     },
@@ -33554,6 +36422,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "डाउनलोड की गई फ़ाइल मान्य PDF नहीं है।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stažený soubor není platné PDF."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το ληφθέν αρχείο δεν είναι έγκυρο PDF."
           }
         }
       }
@@ -33703,6 +36583,18 @@
             "state": "translated",
             "value": "चीनी (पारंपरिक, हांगकांग)"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čínština (tradiční, Hongkong)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κινεζικά (Παραδοσιακά, Χονγκ Κονγκ)"
+          }
         }
       }
     },
@@ -33850,6 +36742,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "चीनी (सरलीकृत)"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čínština (zjednodušená)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κινεζικά (Απλοποιημένα)"
           }
         }
       }
@@ -33999,6 +36903,18 @@
             "state": "translated",
             "value": "चीनी (पारंपरिक)"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čínština (tradiční)"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κινεζικά (Παραδοσιακά)"
+          }
         }
       }
     },
@@ -34141,6 +37057,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "सभी"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vše"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Όλες"
           }
         }
       }
@@ -34285,6 +37213,18 @@
             "state": "translated",
             "value": "भाषा"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jazyk"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Γλώσσα"
+          }
         }
       }
     },
@@ -34427,6 +37367,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "लाइसेंस"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άδεια"
           }
         }
       }
@@ -34577,6 +37529,18 @@
             "state": "translated",
             "value": "नमूना PDF"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukázková PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δείγματα PDF"
+          }
         }
       }
     },
@@ -34719,6 +37683,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "खोलें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevřít"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άνοιγμα"
           }
         }
       }
@@ -34863,6 +37839,18 @@
             "state": "translated",
             "value": "डाउनलोड की गई नमूना PDF देखने के लिए उसके बगल में खोलें पर टैप करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klepnutím na Otevřít vedle staženého ukázkového PDF jej zobrazíte."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πατήστε Άνοιγμα δίπλα σε ένα ληφθέν δείγμα PDF για προβολή."
+          }
         }
       }
     },
@@ -35006,6 +37994,18 @@
             "state": "translated",
             "value": "नमूना PDF सर्वर से डाउनलोड नहीं की जा सकी।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukázkové PDF se nepodařilo stáhnout ze serveru."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η λήψη του δείγματος PDF από τον διακομιστή."
+          }
         }
       }
     },
@@ -35136,6 +38136,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "नमूना PDF को दस्तावेज़ में डाउनलोड करें और फ़ाइल पिकर से खोलें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stáhněte ukázková PDF do Dokumentů a otevřete je pomocí výběru souborů."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κατεβάστε δείγματα PDF στα Έγγραφα και ανοίξτε τα με τον επιλογέα αρχείων."
           }
         }
       }
@@ -35280,6 +38292,18 @@
             "state": "translated",
             "value": "डाउनलोड की गई फ़ाइल का आकार अमान्य है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velikost staženého souboru je neplatná."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το μέγεθος του ληφθέντος αρχείου δεν είναι έγκυρο."
+          }
         }
       }
     },
@@ -35423,6 +38447,18 @@
             "state": "translated",
             "value": "नमूना PDF"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukázková PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δείγματα PDF"
+          }
         }
       }
     },
@@ -35565,6 +38601,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "नमूना PDF डाउनलोड URL अमान्य है।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresa URL pro stažení ukázkového PDF je neplatná."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η διεύθυνση λήψης του δείγματος PDF δεν είναι έγκυρη."
           }
         }
       }
@@ -35715,6 +38763,18 @@
             "state": "translated",
             "value": "पठन दिशा"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Směr čtení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κατεύθυνση ανάγνωσης"
+          }
         }
       }
     },
@@ -35863,6 +38923,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "खोजें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hledat"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αναζήτηση"
           }
         }
       }
@@ -36013,6 +39085,18 @@
             "state": "translated",
             "value": "फ़ाइल चुनें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vybrat soubor"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιλογή αρχείου"
+          }
         }
       }
     },
@@ -36161,6 +39245,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "कृपया एक PDF फ़ाइल चुनें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyberte prosím soubor PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιλέξτε ένα αρχείο PDF"
           }
         }
       }
@@ -36311,6 +39407,18 @@
             "state": "translated",
             "value": "सेटिंग्स"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nastavení"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ρυθμίσεις"
+          }
         }
       }
     },
@@ -36460,6 +39568,18 @@
             "state": "translated",
             "value": "तीक्ष्णता"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostrost"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Οξύτητα"
+          }
         }
       }
     },
@@ -36596,6 +39716,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "पोर्ट्रेट में एक पृष्ठ"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jedna strana na výšku"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Μία σελίδα σε κατακόρυφη"
           }
         }
       }
@@ -36745,6 +39877,18 @@
             "state": "translated",
             "value": "समर्थन उत्पाद लोड नहीं किए जा सके। कृपया बाद में पुनः प्रयास करें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Produkty podpory se nepodařilo načíst. Zkuste to později."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν ήταν δυνατή η φόρτωση προϊόντων υποστήριξης. Δοκιμάστε αργότερα."
+          }
         }
       }
     },
@@ -36893,6 +40037,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "टिप चयन स्क्रीन खोलता है।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevře obrazovku výběru podpory."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίγει την οθόνη υποστήριξης."
           }
         }
       }
@@ -37044,6 +40200,18 @@
             "state": "translated",
             "value": "इस ऐप के विकास में आपके समर्थन के लिए एक बैज।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odznak jako poděkování za vaši podporu vývoje této aplikace."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ένα σήμα αναγνώρισης για την υποστήριξή σας στην ανάπτυξη αυτής της εφαρμογής."
+          }
         }
       }
     },
@@ -37192,6 +40360,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "उपयोग में"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Používá se"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Σε χρήση"
           }
         }
       }
@@ -37342,6 +40522,18 @@
             "state": "translated",
             "value": "उपयोग करने से पहले यह समर्थक आइकन खरीदें।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Před použitím tuto ikonu podporovatele zakupte."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αγοράστε αυτό το εικονίδιο υποστηρικτή πριν το χρησιμοποιήσετε."
+          }
         }
       }
     },
@@ -37490,6 +40682,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "प्रत्येक खरीदारी अपने समर्थक आइकन को स्थायी रूप से अनलॉक करती है। उसी Apple खाते से दूसरे डिवाइस पर खरीदारी पुनर्स्थापित करें।"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Každý nákup trvale odemkne příslušnou ikonu podporovatele. Nákupy můžete obnovit na jiném zařízení se stejným účtem Apple."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κάθε αγορά ξεκλειδώνει μόνιμα το εικονίδιο υποστηρικτή. Επαναφέρετε αγορές σε άλλη συσκευή με τον ίδιο λογαριασμό Apple."
           }
         }
       }
@@ -37640,6 +40844,18 @@
             "state": "translated",
             "value": "समर्थक आइकन स्टोर खोलता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevře obchod s ikonami podporovatele."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίγει το κατάστημα εικονιδίων υποστηρικτή."
+          }
         }
       }
     },
@@ -37788,6 +41004,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "मेनू दिखाने के लिए टैप करें"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klepnutím zobrazíte nabídku"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αγγίξτε για εμφάνιση του μενού"
           }
         }
       }
@@ -37938,6 +41166,18 @@
             "state": "translated",
             "value": "गोल्ड ऐप आइकन अनलॉक करता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odemkne zlatou ikonu aplikace."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ξεκλειδώνει το χρυσό εικονίδιο της εφαρμογής."
+          }
         }
       }
     },
@@ -38086,6 +41326,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "गोल्ड"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zlato"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρυσό"
           }
         }
       }
@@ -38236,6 +41488,18 @@
             "state": "translated",
             "value": "ब्रॉन्ज़ ऐप आइकन अनलॉक करता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odemkne bronzovou ikonu aplikace."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ξεκλειδώνει το χάλκινο εικονίδιο της εφαρμογής."
+          }
         }
       }
     },
@@ -38384,6 +41648,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "ब्रॉन्ज़"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronz"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χάλκινο"
           }
         }
       }
@@ -38534,6 +41810,18 @@
             "state": "translated",
             "value": "सिल्वर ऐप आइकन अनलॉक करता है।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odemkne stříbrnou ikonu aplikace."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ξεκλειδώνει το ασημένιο εικονίδιο της εφαρμογής."
+          }
         }
       }
     },
@@ -38683,6 +41971,18 @@
             "state": "translated",
             "value": "सिल्वर"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stříbro"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ασημένιο"
+          }
         }
       }
     },
@@ -38830,6 +42130,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "समर्थन"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podpora"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Υποστήριξη"
           }
         }
       }
@@ -38979,6 +42291,18 @@
             "state": "translated",
             "value": "आपके समर्थन के लिए धन्यवाद।"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Děkujeme za vaši podporu."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ευχαριστούμε για την υποστήριξή σας."
+          }
         }
       }
     },
@@ -39126,6 +42450,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "आपके समर्थन के लिए धन्यवाद!"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Děkujeme za vaši podporu!"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ευχαριστούμε για την υποστήριξή σας!"
           }
         }
       }
@@ -39510,6 +42846,18 @@
             "state": "translated",
             "value": "total_pages"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
         }
       }
     },
@@ -39659,6 +43007,18 @@
             "state": "translated",
             "value": "आइकन उपयोग करें"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Použít ikonu"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Χρήση εικονιδίου"
+          }
         }
       }
     },
@@ -39807,6 +43167,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "संस्करण"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verze"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Έκδοση"
           }
         }
       }

@@ -9,7 +9,16 @@ def select_simulator(devices):
     for runtime, entries in devices.items():
         if not runtime.startswith("com.apple.CoreSimulator.SimRuntime.iOS-"):
             continue
-        version = tuple(int(part) for part in runtime.split("iOS-")[1].split("-"))
+        raw_parts = runtime.split("iOS-")[1].split("-")
+        numeric_parts = []
+        for part in raw_parts:
+            if part.isdigit():
+                numeric_parts.append(int(part))
+            else:
+                break
+        if len(numeric_parts) < 2:
+            continue
+        version = tuple(numeric_parts)
         if version < (26, 5):
             continue
         for device in entries:

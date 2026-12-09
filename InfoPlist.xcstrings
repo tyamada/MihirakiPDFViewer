@@ -147,6 +147,18 @@
             "state": "translated",
             "value": "Mihiraki: दो-पृष्ठ PDF रीडर"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Dvoustránkové PDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Δισέλιδο PDF"
+          }
         }
       }
     },
@@ -296,6 +308,18 @@
             "state": "translated",
             "value": "MihirakiPDF"
           }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
         }
       }
     },
@@ -406,6 +430,18 @@
           }
         },
         "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "el": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"
