@@ -2252,4 +2252,104 @@ final class MihirakiPDFViewerUITests: XCTestCase {
         }
     }
 
+    @MainActor
+    func testWaveCAndWaveDFullCapture() throws {
+        let pdfPath = "/tmp/duo_ep1_pdfs/en.pdf"
+        XCTAssertTrue(FileManager.default.fileExists(atPath: pdfPath), "Missing \(pdfPath)")
+
+        let items: [(tag: String, lang: String, appleLocale: String)] = [
+            ("he", "he", "he_IL"),
+            ("sk", "sk", "sk_SK"),
+            ("hr", "hr", "hr_HR"),
+            ("ca", "ca", "ca_ES")
+        ]
+
+        func attach(_ name: String) {
+            let attachment = XCTAttachment(screenshot: app.screenshot())
+            attachment.name = name
+            attachment.lifetime = .keepAlways
+            add(attachment)
+        }
+
+        for item in items {
+            app = XCUIApplication()
+            app.launchArguments = [
+                "-uiTestResetReadingSession",
+                "-uiTestResetRenderingPreferences",
+                "-AppleLanguages", "(\(item.lang))",
+                "-AppleLocale", item.appleLocale
+            ]
+            app.launch()
+            XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 10))
+            attach("\(item.tag)__01-empty")
+
+            let settingsButton = app.buttons["settingsButton"]
+            XCTAssertTrue(settingsButton.waitForExistence(timeout: 5))
+            settingsButton.tap()
+            XCTAssertTrue(element("settingsScreen").waitForExistence(timeout: 5))
+            attach("\(item.tag)__02-settings")
+
+            let helpButton = app.buttons["helpButton"]
+            XCTAssertTrue(helpButton.waitForExistence(timeout: 5))
+            helpButton.tap()
+            XCTAssertTrue(element("helpScreen").waitForExistence(timeout: 5))
+            attach("\(item.tag)__03-help")
+            app.terminate()
+
+            app.launch()
+            XCTAssertTrue(element("emptyStateView").waitForExistence(timeout: 10))
+            let samplesButton = app.buttons["samplePDFsButton"]
+            if samplesButton.waitForExistence(timeout: 5) {
+                samplesButton.tap()
+                if element("samplePDFListScreen").waitForExistence(timeout: 5) {
+                    sleep(1)
+                    attach("\(item.tag)__04-samples")
+                }
+            }
+            app.terminate()
+
+            app = XCUIApplication()
+            app.launchArguments = [
+                "-uiTestResetReadingSession",
+                "-uiTestPDFPath", pdfPath,
+                "-AppleLanguages", "(\(item.lang))",
+                "-AppleLocale", item.appleLocale
+            ]
+            app.launch()
+            let pdfViewer = element("pdfViewerScreen")
+            XCTAssertTrue(pdfViewer.waitForExistence(timeout: 15))
+            sleep(1)
+            pdfViewer.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+            let sb = app.buttons["settingsButton"]
+            XCTAssertTrue(sb.waitForExistence(timeout: 5))
+            sb.tap()
+            XCTAssertTrue(element("settingsScreen").waitForExistence(timeout: 5))
+            let spreadToggle = app.switches.element(boundBy: 1)
+            XCTAssertTrue(spreadToggle.waitForExistence(timeout: 5))
+            if spreadToggle.value as? String != "1" { spreadToggle.tap() }
+            let singlePortraitToggle = app.switches["singlePageInPortraitToggle"]
+            for _ in 0..<2 where !(singlePortraitToggle.exists && singlePortraitToggle.isHittable) {
+                app.swipeUp()
+            }
+            if singlePortraitToggle.waitForExistence(timeout: 5), singlePortraitToggle.value as? String == "1" {
+                singlePortraitToggle.tap()
+            }
+            app.buttons["settingsCloseButton"].tap()
+            XCTAssertTrue(pdfViewer.waitForExistence(timeout: 5))
+            sleep(1)
+            if element("pageSlider").exists {
+                pdfViewer.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+                sleep(1)
+            }
+            pdfViewer.swipeRight()
+            sleep(1)
+            attach("\(item.tag)__05-spread")
+            pdfViewer.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+            _ = element("pageSlider").waitForExistence(timeout: 5)
+            sleep(1)
+            attach("\(item.tag)__06-spread-controls")
+            app.terminate()
+        }
+    }
+
 }

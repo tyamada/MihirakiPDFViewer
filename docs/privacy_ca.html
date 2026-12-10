@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="ca">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Política de privacitat de Mihiraki: Lector PDF Doble.">
+    <title>Política de privacitat de MihirakiPDFViewer</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #172033;
+            --muted: #607085;
+            --line: #d7e0ea;
+            --accent: #1f61c4;
+            --accent-dark: #184b96;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.75;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .site-header {
+            position: static;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(18px);
+            background: rgba(244, 247, 251, 0.88);
+            border-bottom: 1px solid rgba(215, 224, 234, 0.8);
+        }
+
+        .nav,
+        .container,
+        .footer-inner {
+            width: min(1040px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 68px;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0;
+        }
+
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 72px 0 54px;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+            line-height: 1.12;
+            letter-spacing: 0;
+        }
+
+        .lead {
+            max-width: 760px;
+            margin: 20px 0 0;
+            color: var(--muted);
+            font-size: 1.08rem;
+        }
+
+        .section {
+            padding: 58px 0;
+            border-top: 1px solid rgba(215, 224, 234, 0.72);
+        }
+
+        .section:nth-child(even) {
+            background: var(--surface);
+        }
+
+        .section-heading {
+            margin-bottom: 24px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.6rem, 3vw, 2.35rem);
+            line-height: 1.25;
+            letter-spacing: 0;
+        }
+
+        .section-heading p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .summary-grid,
+        .policy-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .summary-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .policy-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .card,
+        .notice {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 22px;
+        }
+
+        .section:nth-child(even) .card,
+        .section:nth-child(even) .notice {
+            background: var(--surface-soft);
+        }
+
+        .card h3,
+        .notice h3 {
+            margin: 0 0 12px;
+            font-size: 1.16rem;
+            letter-spacing: 0;
+        }
+
+        .card p,
+        .notice p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .card ul,
+        .notice ul {
+            margin: 10px 0 0;
+            padding-left: 1.2em;
+            color: var(--muted);
+        }
+
+        .card li + li,
+        .notice li + li {
+            margin-top: 6px;
+        }
+
+        .language-switcher {
+            min-height: 36px;
+            padding: 0 34px 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            margin-top: 16px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .site-footer {
+            padding: 30px 0;
+            color: var(--muted);
+            border-top: 1px solid rgba(215, 224, 234, 0.9);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .site-header {
+                position: static;
+            }
+
+            .nav {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 14px 0;
+            }
+
+            .nav-links,
+            .footer-inner {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .summary-grid,
+            .policy-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero,
+            .section {
+                padding: 46px 0;
+            }
+        }
+
+        /* Keep text and controls reachable at narrow widths and larger text sizes. */
+        body { overflow-wrap: anywhere; }
+        .nav, .nav-links, .brand, .hero-actions { flex-wrap: wrap; }
+        .nav > *, .nav-links > *, .brand > *, .hero > *, .hero-inner > *,
+        .download > *, .footer-inner > *, .container > *,
+        .feature-grid > *, .problem-grid > *, .usecase-grid > *,
+        .summary-grid > *, .policy-grid > * { min-width: 0; }
+        .brand img { flex-shrink: 0; }
+        .language-switcher { max-width: 100%; min-width: 0; }
+        .button { max-width: 100%; white-space: normal; text-align: center; padding-top: 10px; padding-bottom: 10px; }
+        img { max-width: 100%; }
+        .release-preview { width: min(1040px, calc(100% - 32px)); margin: 24px auto; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+        .release-preview h2 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.4; }
+        .release-preview p { margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Navegació principal">
+            <a class="brand" href="index_ca.html">
+                <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="" width="38" height="38">
+                <span>MihirakiPDFViewer</span>
+            </a>
+            <div class="nav-links" aria-label="Navegació principal">
+                <a href="#summary">Resum</a>
+                <a href="#policy">Gestió de dades</a>
+                <a href="#contact">Contacte</a>
+                <a href="support_ca.html">Suport</a>
+                <select class="language-switcher" aria-label="Idioma" onchange="if (this.value) window.location.href = this.value;">
+                    <option value="privacy.html">English</option>
+                    <option value="privacy_fr.html">French</option>
+                    <option value="privacy_de.html">German</option>
+                    <option value="privacy_it.html">Italiano</option>
+                    <option value="privacy_pt.html">Portuguese</option>
+                    <option value="privacy_es.html">Spanish</option>
+                    <option value="privacy_ja.html">日本語</option>
+                    <option value="privacy_zh-Hans.html">简体中文</option>
+                    <option value="privacy_zh-Hant.html">繁體中文</option>
+                    <option value="privacy_ko.html">한국어</option>
+                    <option value="privacy_vi.html">Tiếng Việt</option>
+                    <option value="privacy_fil.html">Filipino</option>
+                    <option value="privacy_ne.html">नेपाली</option>
+                    <option value="privacy_id.html">Bahasa Indonesia</option>
+                    <option value="privacy_th.html">ไทย</option>
+                    <option value="privacy_nl.html">Nederlands</option>
+                    <option value="privacy_pl.html">Polski</option>
+                    <option value="privacy_ar.html">العربية</option>
+                    <option value="privacy_sv.html">Svenska</option>
+                    <option value="privacy_tr.html">Türkçe</option>
+                    <option value="privacy_nb.html">Norsk (bokmål)</option>
+                    <option value="privacy_da.html">Dansk</option>
+                    <option value="privacy_fi.html">Suomi</option>
+                    <option value="privacy_hi.html">हिन्दी</option>
+                    <option value="privacy_cs.html">Čeština</option>
+                    <option value="privacy_el.html">Ελληνικά</option>
+                    <option value="privacy_ro.html">Română</option>
+                    <option value="privacy_hu.html">Magyar</option>
+                    <option value="privacy_uk.html">Українська</option>
+                    <option value="privacy_ms.html">Bahasa Melayu</option>
+                    <option value="privacy_he.html">עברית</option>
+                    <option value="privacy_sk.html">Slovenčina</option>
+                    <option value="privacy_hr.html">Hrvatski</option>
+                    <option value="privacy_ca.html" selected>Català</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="release-preview" id="release-preview-notice" aria-labelledby="release-preview-heading">
+            <h2 id="release-preview-heading">La versió 1.1.14 ja és disponible</h2>
+            <p>La versió 1.1.14 és disponible a l’App Store a 172 països i regions d’Àsia, Amèrica, Orient Mitjà, Àfrica, Oceania i Europa.</p>
+        </aside>
+
+        <section class="hero"><div class="container"><p class="eyebrow">Política de privacitat</p><h1>Política de privacitat</h1><p class="lead">MihirakiPDFViewer està dissenyat per llegir PDF de manera segura i local al vostre dispositiu.</p></div></section>
+
+        <section id="summary" class="section">
+            <div class="container">
+                <div class="section-heading"><h2>Resum</h2><p>Principis clau de privacitat de l’app.</p></div>
+                <div class="summary-grid">
+                    <article class="card"><h3>El contingut del PDF no s’envia</h3><p>La visualització, cerca i anàlisi de pàgines es fan localment al dispositiu.</p></article>
+                    <article class="card"><h3>Sense anuncis ni SDK de seguiment</h3><p>L’app no inclou SDK publicitaris ni d’analítica de tercers.</p></article>
+                    <article class="card"><h3>Les compres les gestiona Apple</h3><p>Les compres es processen mitjançant Apple StoreKit sense accés a dades de pagament.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section id="policy" class="section">
+            <div class="container">
+                <div class="section-heading"><h2>Gestió de dades</h2><p>Abast de les dades emprades per les funcions de l’app.</p></div>
+                <div class="policy-grid">
+                    <article class="card"><h3>PDF</h3><p>La visualització, cerca i anàlisi de pàgines es fan localment al dispositiu.</p></article>
+                    <article class="card"><h3>Diagnòstic i registres locals</h3><p>Des de la pantalla Diagnòstic a Configuració podeu executar proves al dispositiu i consultar registres segurs. No s’envia res automàticament.</p></article>
+                </div>
+            </div>
+        </section>
+
+<section class="section" id="diagnostics"><div class="container"><div class="section-heading"><h2>Diagnòstic i registres locals</h2><p>Des de la pantalla Diagnòstic a Configuració podeu executar proves al dispositiu i consultar registres segurs. No s’envia res automàticament.</p></div></div></section>
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-heading"><h2>Contacte</h2><p>Comenceu amb una descripció escrita i passos per reproduir-lo. No cal el vostre nom real.</p></div>
+                <article class="notice"><h3>Consultes privades (correu)</h3><p><a href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a></p><a class="button" href="support_ca.html#contact">Suport</a></article>
+            </div>
+        </section>
+
+<section class="section" id="privacy-access"><div class="container"><h2>Política de privacitat</h2><p>La política de privacitat és disponible a la part superior de Configuració i a Informació de l’app sense obrir cap PDF ni comprar res.</p><p data-policy-topic="local-retention">La visualització i cerca funcionen localment. Desinstal·lar l’app elimina totes les dades locals.</p></div></section>
+<section class="section" id="sample-catalog-network"><div class="container"><p data-policy-topic="sample-catalog-network" style="overflow-wrap:anywhere">En obrir la llista de mostres l’app obté el catàleg JSON de raw.githubusercontent.com i baixa PDF de GitHub Releases només quan ho trieu.</p></div></section>
+    <section class="section" id="support-retention"><div class="container"><h2>Dades de suport i termini de conservació</h2><p>La informació enviada al suport només s’utilitza per respondre i corregir errors.</p><p>Els correus i imatges originals s’eliminen uns 60–90 dies després de tancar el cas o abans si ho demaneu.</p><p><a href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a></p></div></section>
+</main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>&copy; 2026 Takuma Yamada. All rights reserved.</span>
+            <div class="footer-links" aria-label="Navegació principal">
+                <a href="index_ca.html">Inici</a>
+                <a href="support_ca.html">Suport</a>
+                <a href="privacy_ca.html">Política de privacitat</a>
+                <a href="README.md">README</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

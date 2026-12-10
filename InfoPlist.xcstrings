@@ -183,6 +183,30 @@
             "state": "translated",
             "value": "Mihiraki: Pembaca PDF 2 Hal."
           }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: קורא PDF כפול"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Dvojstranové PDF"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Dvostrani PDF"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Lector PDF Doble"
+          }
         }
       }
     },
@@ -364,6 +388,30 @@
           }
         },
         "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "ca": {
           "stringUnit": {
             "state": "translated",
             "value": "MihirakiPDF"

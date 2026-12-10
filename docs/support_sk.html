@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="sk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Podpora a riešenie problémov pre Mihiraki: Dvojstranové PDF.">
+    <title>MihirakiPDFViewer Podpora — Pomocník a FAQ</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f7fb;
+            --surface: #ffffff;
+            --surface-soft: #eef3f8;
+            --text: #172033;
+            --muted: #607085;
+            --line: #d7e0ea;
+            --accent: #1f61c4;
+            --accent-dark: #184b96;
+            --shadow: 0 18px 50px rgba(23, 32, 51, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.75;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .site-header {
+            position: static;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(18px);
+            background: rgba(244, 247, 251, 0.88);
+            border-bottom: 1px solid rgba(215, 224, 234, 0.8);
+        }
+
+        .nav,
+        .container,
+        .footer-inner {
+            width: min(1040px, calc(100% - 32px));
+            margin: 0 auto;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 68px;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0;
+        }
+
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 9px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            color: var(--muted);
+            font-size: 0.94rem;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 72px 0 54px;
+        }
+
+        .hero-inner {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 260px;
+            align-items: center;
+            gap: 42px;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+            line-height: 1.12;
+            letter-spacing: 0;
+        }
+
+        .hero p:last-child {
+            max-width: 720px;
+            margin: 20px 0 0;
+            color: var(--muted);
+            font-size: 1.08rem;
+        }
+
+        .hero-card,
+        .quick-link,
+        .faq-category,
+        .step,
+        .contact-card,
+        .notice {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 22px;
+        }
+
+        .hero-card {
+            padding: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-card img {
+            display: block;
+            width: 92px;
+            height: 92px;
+            margin-bottom: 18px;
+            border-radius: 20px;
+        }
+
+        .hero-card p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .section {
+            padding: 58px 0;
+            border-top: 1px solid rgba(215, 224, 234, 0.72);
+        }
+
+        .section:nth-child(even) {
+            background: var(--surface);
+        }
+
+        .section:nth-child(even) .quick-link,
+        .section:nth-child(even) .faq-category,
+        .section:nth-child(even) .step,
+        .section:nth-child(even) .contact-card,
+        .section:nth-child(even) .notice {
+            background: var(--surface-soft);
+        }
+
+        .section-heading {
+            margin-bottom: 24px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-size: clamp(1.6rem, 3vw, 2.35rem);
+            line-height: 1.25;
+            letter-spacing: 0;
+        }
+
+        .section-heading p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .quick-links,
+        .faq-grid,
+        .steps,
+        .contact-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .quick-links {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .faq-grid,
+        .contact-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .quick-link {
+            color: var(--text);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .faq-category h3,
+        .step h3,
+        .contact-card h3,
+        .notice h3 {
+            margin: 0 0 14px;
+            font-size: 1.16rem;
+            letter-spacing: 0;
+        }
+
+        details {
+            padding: 14px 0;
+            border-top: 1px solid var(--line);
+        }
+
+        details:first-of-type {
+            border-top: 0;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        details p,
+        .step p,
+        .contact-card p,
+        .notice p {
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .steps {
+            counter-reset: steps;
+        }
+
+        .step {
+            position: relative;
+            padding-left: 72px;
+        }
+
+        .step::before {
+            counter-increment: steps;
+            content: counter(steps);
+            position: absolute;
+            left: 22px;
+            top: 22px;
+            display: grid;
+            place-items: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            background: var(--accent);
+            color: #fff;
+            font-weight: 800;
+        }
+
+        .language-switcher {
+            min-height: 36px;
+            padding: 0 34px 0 12px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+            font-weight: 600;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            margin-top: 16px;
+            padding: 0 18px;
+            border-radius: 8px;
+            border: 1px solid var(--accent);
+            background: var(--accent);
+            color: #fff;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .button.secondary {
+            background: transparent;
+            color: var(--accent);
+        }
+
+        .note {
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .site-footer {
+            padding: 34px 0;
+            color: var(--muted);
+            border-top: 1px solid var(--line);
+            background: var(--surface);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 860px) {
+            .site-header {
+                position: static;
+            }
+
+            .nav {
+                flex-wrap: wrap;
+                padding: 14px 0;
+            }
+
+            .nav-links,
+            .language-switcher {
+                max-width: 100%;
+            }
+
+            .nav-links > a {
+                display: none;
+            }
+
+            .hero-inner,
+            .quick-links,
+            .faq-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 46px 0 42px;
+            }
+
+            .hero-card {
+                display: none;
+            }
+
+            .section {
+                padding: 46px 0;
+            }
+        }
+
+        /* Keep text and controls reachable at narrow widths and larger text sizes. */
+        body { overflow-wrap: anywhere; }
+        .nav, .nav-links, .brand, .hero-actions { flex-wrap: wrap; }
+        .nav > *, .nav-links > *, .brand > *, .hero > *, .hero-inner > *,
+        .download > *, .footer-inner > *, .container > *,
+        .feature-grid > *, .problem-grid > *, .usecase-grid > *,
+        .summary-grid > *, .policy-grid > * { min-width: 0; }
+        .brand img { flex-shrink: 0; }
+        .language-switcher { max-width: 100%; min-width: 0; }
+        .button { max-width: 100%; white-space: normal; text-align: center; padding-top: 10px; padding-bottom: 10px; }
+        img { max-width: 100%; }
+        .release-preview { width: min(1040px, calc(100% - 32px)); margin: 24px auto; padding: 20px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); }
+        .release-preview h2 { margin: 0 0 8px; font-size: 1.25rem; line-height: 1.4; }
+        .release-preview p { margin: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Hlavná navigácia">
+            <a class="brand" href="index_sk.html">
+                <img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt="" width="38" height="38">
+                <span>MihirakiPDFViewer</span>
+            </a>
+            <div class="nav-links">
+                <a href="#faq">FAQ</a>
+                <a href="#troubleshooting">Riešenie problémov</a>
+                <a href="#contact">Kontakt</a>
+                <a href="index_sk.html">Domov</a>
+                <select class="language-switcher" aria-label="Jazyk" onchange="if (this.value) window.location.href = this.value;">
+                    <option value="support.html">English</option>
+                    <option value="support_fr.html">French</option>
+                    <option value="support_de.html">German</option>
+                    <option value="support_it.html">Italiano</option>
+                    <option value="support_pt.html">Portuguese</option>
+                    <option value="support_es.html">Spanish</option>
+                    <option value="support_ja.html">日本語</option>
+                    <option value="support_zh-Hans.html">简体中文</option>
+                    <option value="support_zh-Hant.html">繁體中文</option>
+                    <option value="support_ko.html">한국어</option>
+                    <option value="support_vi.html">Tiếng Việt</option>
+                    <option value="support_fil.html">Filipino</option>
+                    <option value="support_ne.html">नेपाली</option>
+                    <option value="support_id.html">Bahasa Indonesia</option>
+                    <option value="support_th.html">ไทย</option>
+                    <option value="support_nl.html">Nederlands</option>
+                    <option value="support_pl.html">Polski</option>
+                    <option value="support_ar.html">العربية</option>
+                    <option value="support_sv.html">Svenska</option>
+                    <option value="support_tr.html">Türkçe</option>
+                    <option value="support_nb.html">Norsk (bokmål)</option>
+                    <option value="support_da.html">Dansk</option>
+                    <option value="support_fi.html">Suomi</option>
+                    <option value="support_hi.html">हिन्दी</option>
+                    <option value="support_cs.html">Čeština</option>
+                    <option value="support_el.html">Ελληνικά</option>
+                    <option value="support_ro.html">Română</option>
+                    <option value="support_hu.html">Magyar</option>
+                    <option value="support_uk.html">Українська</option>
+                    <option value="support_ms.html">Bahasa Melayu</option>
+                    <option value="support_he.html">עברית</option>
+                    <option value="support_sk.html" selected>Slovenčina</option>
+                    <option value="support_hr.html">Hrvatski</option>
+                    <option value="support_ca.html">Català</option>
+                </select>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="release-preview" id="release-preview-notice" aria-labelledby="release-preview-heading">
+            <h2 id="release-preview-heading">Verzia 1.1.14 je teraz dostupná</h2>
+            <p>Verzia 1.1.14 je dostupná v App Store v 172 krajinách a regiónoch v Ázii, Amerike, na Blízkom východe, v Afrike, Oceánii a Európe.</p>
+        </aside>
+
+        <section class="hero">
+            <div class="container hero-inner">
+                <div><p class="eyebrow">Pomocník a časté otázky</p><h1>MihirakiPDFViewer Podpora</h1><p>Ďakujeme za používanie MihirakiPDFViewer. Tu nájdete pokyny na otváranie PDF, dvojstranové zobrazenie, vyhľadávanie a riešenie problémov.</p></div>
+                <aside class="hero-card" aria-label="Prehľad aplikácie"><img src="assets/icons/MihirakiPDFViewer-AppIcon.png" alt=""><p>Čítačka PDF pre dvojstrany a knihy čítané sprava doľava</p></aside>
+            </div>
+        </section>
+
+        <section class="section" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-heading"><h2 id="faq-title">FAQ</h2><p>Odpovede na časté otázky.</p></div>
+                <div class="faq-grid">
+                    <article class="faq-category" id="basic"><h3>Základy</h3><details open><summary>Odkiaľ môžem otvárať súbory PDF?</summary><p>Vyberte PDF zo zariadenia alebo iCloud Drive pomocou výberu súborov.</p></details><details><summary>Ponuka alebo posuvník nie sú viditeľné.</summary><p>Ťuknutím na obrazovku PDF zobrazíte alebo skryjete panel nástrojov.</p></details></article>
+                    <article class="faq-category" id="viewing"><h3>Zobrazenie a ovládanie</h3><details open><summary>Sú podporované PDF čítané sprava doľava?</summary><p>Áno, aplikácia číta Direction a PageLayout a zobrazí strany v správnom poradí.</p></details><details><summary>Môžem prepínať medzi jednou a dvoma stranami?</summary><p>Áno, vypnite voľbu Jedna strana na výšku na zachovanie dvojstrán.</p></details></article>
+                    <article class="faq-category" id="security"><h3>Údaje a bezpečnosť</h3><details open><summary>Odosielajú sa súbory PDF mimo zariadenia?</summary><p>Nie, čítanie PDF prebieha výhradne lokálne v zariadení.</p></details><details><summary>Sú potrebné nákupy v aplikácii?</summary><p>Nie, Bronz, Striebro a Zlato sú voliteľné nákupy ikon. Všetky funkcie čítania sú zadarmo.</p></details></article>
+                </div>
+            </div>
+        </section>
+
+<section class="section" id="diagnostics"><div class="container"><div class="section-heading"><h2>Miestna diagnostika a protokoly</h2><p>Na obrazovke Diagnostika v Nastaveniach môžete spúšťať kontroly zariadenia a prezerať bezpečné protokoly. Nič sa neodosiela automaticky.</p></div></div></section>
+        <section class="section" id="troubleshooting" aria-labelledby="troubleshooting-title">
+            <div class="container">
+                <div class="section-heading"><h2 id="troubleshooting-title">Riešenie problémov</h2><p>Ak aplikácia nefunguje podľa očakávania, vyskúšajte tieto kroky.</p></div>
+                <div class="steps">
+                    <article class="step"><h3>Reštartujte aplikáciu</h3><p>Zavrite aplikáciu a znova ju otvorte.</p></article>
+                    <article class="step"><h3>Skontrolujte súbor PDF</h3><p>Skúste iné PDF a overte, že je súbor úplne stiahnutý z iCloud Drive.</p></article>
+                    <article class="step"><h3>Obnovte nastavenia</h3><p>Použite možnosť Obnoviť v Nastaveniach.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact" aria-labelledby="contact-title">
+<div class="container"><h2 id="contact-title">Hlásenie chýb a súkromné otázky</h2><p>Začnite písomným popisom a krokmi na reprodukovanie. Skutočné meno nie je potrebné.</p>
+<div class="contact-grid"><article class="contact-card"><h3>Verejné hlásenie chyby (GitHub Issues)</h3><p>Verejne nezdieľajte osobné údaje, PDF ani snímky obrazovky.</p><a class="button" href="https://github.com/tyamada/MihirakiPDFViewer/issues" rel="noopener">Verejné hlásenie chyby (GitHub Issues)</a></article>
+<article class="contact-card"><h3>Súkromné otázky (e-mail)</h3><p>Snímky obrazovky posielajte len e-mailom, keď text nestačí. Pred odoslaním skryte obsah PDF a mená.</p><a class="button secondary" href="mailto:tyamada.support@gmail.com">tyamada.support@gmail.com</a></article></div>
+<p><a href="privacy_sk.html#support-retention">Zobraziť zásady uchovávania údajov podpory</a></p>
+</div></section>
+
+<section class="section" id="privacy-access"><div class="container"><h2>Zásady ochrany súkromia</h2><p>Zásady ochrany súkromia sú dostupné v hornej časti Nastavení a v Informáciách o aplikácii bez otvorenia PDF alebo nákupu.</p></div></section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <small>&copy; 2026 Takuma Yamada. All rights reserved.</small>
+            <div class="footer-links">
+                <a href="https://tyamada.github.io/manga-prompt-kit/samples/en/">Ukážkové PDF</a>
+                <a href="index_sk.html">Domov</a>
+                <a href="support_sk.html">Podpora</a>
+                <a href="privacy_sk.html">Zásady ochrany súkromia</a>
+                <a href="README.md">README</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
