@@ -4,7 +4,7 @@ import UIKit
 @testable import MihirakiPDFViewer
 
 struct ReleaseIdentityTests {
-    private let locales = ["ar", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "id", "it", "ja", "ko", "nb", "ne", "nl", "pl", "pt-BR", "sv", "th", "tr", "vi", "zh-Hans", "zh-Hant"]
+    private let locales = ["ar", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hu", "id", "it", "ja", "ko", "nb", "ne", "nl", "pl", "pt-BR", "ro", "sv", "th", "tr", "vi", "zh-Hans", "zh-Hant"]
     // Adopted Android naming policy; expectations are independent of the catalogs.
     private let displayNames = [
         "ar": "Mihiraki: قارئ PDF صفحتين",
@@ -17,6 +17,7 @@ struct ReleaseIdentityTests {
         "fi": "Mihiraki: Kaksisivuinen PDF",
         "fr": "Mihiraki : Lecteur PDF Double Page",
         "hi": "Mihiraki: दो-पृष्ठ PDF रीडर",
+        "hu": "Mihiraki: Kétoldalas PDF",
         "id": "Mihiraki: Pembaca PDF 2 Hal.",
         "it": "Mihiraki: PDF Doppia Pagina",
         "ja": "見開きPDFビューア",
@@ -25,6 +26,7 @@ struct ReleaseIdentityTests {
         "nl": "Mihiraki: Dubbele PDF-lezer",
         "pl": "Mihiraki: Czytnik PDF 2 str.",
         "pt-BR": "Mihiraki: Leitor PDF Duplo",
+        "ro": "Mihiraki: Cititor PDF",
         "sv": "Mihiraki: Dubbelsidig PDF",
         "th": "Mihiraki: อ่าน PDF สองหน้าคู่",
         "tr": "Mihiraki: Çift Sayfa PDF",
@@ -65,7 +67,9 @@ struct ReleaseIdentityTests {
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["hi", "ja", "en"]).first == "hi")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["cs", "ja", "en"]).first == "cs")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["el", "ja", "en"]).first == "el")
-        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["ro", "ja", "en"]).first == "ja")
+        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["ro", "ja", "en"]).first == "ro")
+        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["hu", "ja", "en"]).first == "hu")
+        #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["uk", "ja", "en"]).first == "ja")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["it", "ja", "en"]).first == "it")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["de", "ja", "en"]).first == "de")
         #expect(Bundle.preferredLocalizations(from: locales, forPreferences: ["en-US"]).first == "en")

@@ -159,6 +159,18 @@
             "state": "translated",
             "value": "Mihiraki: Δισέλιδο PDF"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Cititor PDF"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Kétoldalas PDF"
+          }
         }
       }
     },
@@ -316,6 +328,18 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "hu": {
           "stringUnit": {
             "state": "translated",
             "value": "MihirakiPDF"

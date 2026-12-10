@@ -69,6 +69,18 @@
             "state": "translated",
             "value": ""
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
         }
       }
     },
@@ -183,6 +195,18 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "hu": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@: %2$@"
@@ -336,6 +360,18 @@
             "state": "translated",
             "value": "%1$@: %2$lld"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
         }
       }
     },
@@ -450,6 +486,18 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "hu": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld / %2$lld"
@@ -596,6 +644,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Απαιτείται λογαριασμός GitHub. Οι πληροφορίες που υποβάλλετε ενδέχεται να είναι δημόσια ορατές."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este necesar un cont GitHub. Informațiile trimise pot fi vizibile public."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub-fiók szükséges. A beküldött adatok nyilvánosan láthatók lehetnek."
           }
         }
       }
@@ -757,6 +817,18 @@
             "state": "translated",
             "value": "Στιγμιότυπα οθόνης γίνονται δεκτά μόνο μέσω ιδιωτικού email στο tyamada.support@gmail.com όταν το κείμενο μόνο του δεν αρκεί για την αναπαραγωγή του προβλήματος."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capturile de ecran sunt acceptate numai prin e-mail privat la tyamada.support@gmail.com atunci când textul singur nu poate reproduce problema și este necesară o imagine."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Képernyőképeket csak privát e-mailben fogadunk a tyamada.support@gmail.com címen, ha a szöveg önmagában nem elegendő a hiba reprodukálásához és kép szükséges."
+          }
         }
       }
     },
@@ -898,6 +970,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Σύντομη περίληψη του προβλήματος"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un scurt rezumat al problemei"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A probléma rövid összefoglalása"
           }
         }
       }
@@ -1041,6 +1125,18 @@
             "state": "translated",
             "value": "Όλες οι δοκιμές πέρασαν."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toate testele au trecut."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minden teszt sikeres."
+          }
         }
       }
     },
@@ -1182,6 +1278,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Εφαρμογή"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicație"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazás"
           }
         }
       }
@@ -1325,6 +1433,18 @@
             "state": "translated",
             "value": "Πληροφορίες εφαρμογής"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informații aplicație"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazás adatai"
+          }
         }
       }
     },
@@ -1466,6 +1586,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αρχεία καταγραφής"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jurnale aplicație"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazásnaplók"
           }
         }
       }
@@ -1609,6 +1741,18 @@
             "state": "translated",
             "value": "Πληροφορίες εφαρμογής"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informații aplicație"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazás adatai"
+          }
         }
       }
     },
@@ -1751,6 +1895,18 @@
             "state": "translated",
             "value": "Έκδοση εφαρμογής"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiune aplicație"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazás verziója"
+          }
         }
       }
     },
@@ -1892,6 +2048,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Έκδοση εφαρμογής: %@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiune aplicație: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazás verziója: %@"
           }
         }
       }
@@ -2041,6 +2209,18 @@
             "state": "translated",
             "value": "Έκδοση εφαρμογής: %1$@ (%2$@)"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiune aplicație: %1$@ (%2$@)"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazás verziója: %1$@ (%2$@)"
+          }
         }
       }
     },
@@ -2182,6 +2362,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Διαθέσιμη μνήμη"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memorie disponibilă"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elérhető memória"
           }
         }
       }
@@ -2325,6 +2517,18 @@
             "state": "translated",
             "value": "Διαθέσιμη μνήμη: %@"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memorie disponibilă: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elérhető memória: %@"
+          }
         }
       }
     },
@@ -2467,6 +2671,18 @@
             "state": "translated",
             "value": "Διαθέσιμος χώρος"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spațiu disponibil"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elérhető tárhely"
+          }
         }
       }
     },
@@ -2608,6 +2824,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν ήταν δυνατή η ανάγνωση του διαθέσιμου χώρου."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spațiul de stocare disponibil nu a putut fi citit."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az elérhető tárhely nem olvasható ki."
           }
         }
       }
@@ -2763,6 +2991,18 @@
             "state": "translated",
             "value": "Ο διαθέσιμος χώρος εμφανίζεται μόνο σε αυτήν τη συσκευή και εξαιρείται από τα κοινόχρηστα διαγνωστικά αποτελέσματα."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spațiul disponibil este afișat numai pe acest dispozitiv și este exclus din rezultatele de diagnosticare partajate."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az elérhető tárhely csak ezen az eszközön látható, és nem kerül bele a megosztott diagnosztikai eredményekbe."
+          }
         }
       }
     },
@@ -2904,6 +3144,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Πριν την αναφορά"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Înainte de raportare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bejelentés előtt"
           }
         }
       }
@@ -3047,6 +3299,18 @@
             "state": "translated",
             "value": "Χάλκινος υποστηρικτής"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susținător Bronz"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronz támogató"
+          }
         }
       }
     },
@@ -3189,6 +3453,18 @@
             "state": "translated",
             "value": "Δομή"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build"
+          }
         }
       }
     },
@@ -3330,6 +3606,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Προσωρινή μνήμη"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stocare cache"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gyorsítótár"
           }
         }
       }
@@ -3491,6 +3779,18 @@
             "state": "translated",
             "value": "Πριν στείλετε εικόνα με email, κρύψτε περιεχόμενο PDF, ονόματα αρχείων, ονόματα, ειδοποιήσεις και περιττές πληροφορίες. Αν συμπεριλάβετε διαγνωστικά ή αρχεία καταγραφής, ελέγξτε το περιεχόμενο και τον παραλήπτη πριν την αποστολή. Τίποτα δεν αποστέλλεται αυτόματα."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Înainte de a trimite o imagine prin e-mail, ascundeți conținutul PDF, numele fișierelor, numele, notificările și alte informații care nu sunt necesare pentru investigare. Dacă includeți diagnostice sau jurnale, verificați conținutul și destinatarul înainte de trimitere. Nimic nu este trimis automat."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kép e-mailben történő elküldése előtt rejtse el a PDF-tartalmat, a fájlneveket, a neveket, az értesítéseket és minden, a vizsgálathoz nem szükséges adatot. Ha diagnosztikát vagy naplót mellékel, küldés előtt ellenőrizze a tartalmat és a címzettet. Semmi sem kerül automatikusan elküldésre."
+          }
         }
       }
     },
@@ -3632,6 +3932,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Άνετη ανάγνωση"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lectură confortabilă"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kényelmes olvasás"
           }
         }
       }
@@ -3775,6 +4087,18 @@
             "state": "translated",
             "value": "Πνευματικά δικαιώματα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drepturi de autor"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szerzői jog"
+          }
         }
       }
     },
@@ -3917,6 +4241,18 @@
             "state": "translated",
             "value": "Αποτελέσματα δοκιμών συσκευής"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rezultate teste dispozitiv"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eszközteszt eredményei"
+          }
         }
       }
     },
@@ -4053,6 +4389,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δοκιμή συσκευής"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testare dispozitiv"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eszköztesztelés"
           }
         }
       }
@@ -4196,6 +4544,18 @@
             "state": "translated",
             "value": "Δοκιμές συσκευής"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teste dispozitiv"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eszköztesztek"
+          }
         }
       }
     },
@@ -4333,6 +4693,18 @@
             "state": "translated",
             "value": "Όνομα συσκευής"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nume dispozitiv"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eszköz neve"
+          }
         }
       }
     },
@@ -4469,6 +4841,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Συσκευή: %@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispozitiv: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eszköz: %@"
           }
         }
       }
@@ -4612,6 +4996,18 @@
             "state": "translated",
             "value": "Διαγνωστικά εργαλεία"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instrumente de diagnosticare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnosztikai eszközök"
+          }
         }
       }
     },
@@ -4753,6 +5149,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Διαγνωστικές πληροφορίες"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informații de diagnosticare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnosztikai adatok"
           }
         }
       }
@@ -4896,6 +5304,18 @@
             "state": "translated",
             "value": "Τα διαγνωστικά αποτελέσματα και τα αρχεία καταγραφής παραμένουν σε αυτήν τη συσκευή εκτός αν τα κοινοποιήσετε ρητά."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rezultatele de diagnosticare și jurnalele rămân pe acest dispozitiv dacă nu le partajați explicit."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A diagnosztikai eredmények és naplók ezen az eszközön maradnak, amíg kifejezetten meg nem osztja őket."
+          }
         }
       }
     },
@@ -5037,6 +5457,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Διαγνωστικά"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnosticare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnosztika"
           }
         }
       }
@@ -5198,6 +5630,18 @@
             "state": "translated",
             "value": "Κατεύθυνση"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direcție"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Irány"
+          }
         }
       }
     },
@@ -5358,6 +5802,18 @@
             "state": "translated",
             "value": "Μην δημοσιεύετε προσωπικά δεδομένα, αρχεία PDF ή το περιεχόμενό τους, ονόματα αρχείων ή στιγμιότυπα οθόνης σε δημόσια GitHub Issues."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu postați informații personale, fișiere PDF sau conținutul acestora, nume de fișiere sau capturi de ecran în GitHub Issues publice."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne tegyen közzé személyes adatokat, PDF-fájlokat vagy azok tartalmát, fájlneveket vagy képernyőképeket nyilvános GitHub Issues bejegyzésekben."
+          }
         }
       }
     },
@@ -5506,6 +5962,18 @@
             "state": "translated",
             "value": "Τέλος"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gata"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kész"
+          }
         }
       }
     },
@@ -5647,6 +6115,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Διάρκεια: %lld ms"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durată: %lld ms"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Időtartam: %lld ms"
           }
         }
       }
@@ -5790,6 +6270,18 @@
             "state": "translated",
             "value": "Απέτυχε"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eșuat"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sikertelen"
+          }
         }
       }
     },
@@ -5931,6 +6423,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ξεκινώντας"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primii pași"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kezdeti lépések"
           }
         }
       }
@@ -6074,6 +6578,18 @@
             "state": "translated",
             "value": "Χρυσός υποστηρικτής"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susținător Aur"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arany támogató"
+          }
         }
       }
     },
@@ -6216,6 +6732,18 @@
             "state": "translated",
             "value": "Βοήθεια"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajutor"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Súgó"
+          }
         }
       }
     },
@@ -6357,6 +6885,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Πόσο συχνά εμφανίζεται το πρόβλημα"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cât de des apare problema"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Milyen gyakran fordul elő a probléma"
           }
         }
       }
@@ -6518,6 +7058,18 @@
             "state": "translated",
             "value": "Ξεκινήστε με γραπτή περιγραφή: συνοψίστε το πρόβλημα, δώστε βήματα αναπαραγωγής και εξηγήστε τι περιμένατε και τι συνέβη. Δεν απαιτείται το πραγματικό σας όνομα."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Începeți cu o descriere scrisă: rezumați problema, indicați pașii pentru reproducere și explicați ce vă așteptați să se întâmple și ce s-a întâmplat de fapt. Numele dvs. real nu este necesar."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kezdje írásos leírással: foglalja össze a problémát, adja meg a reprodukálás lépéseit, valamint hogy mit várt és mi történt valójában. A valódi neve nem szükséges."
+          }
         }
       }
     },
@@ -6660,6 +7212,18 @@
             "state": "translated",
             "value": "Συμπεριλάβετε στην αναφορά σας"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Includeți în raport"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foglalja bele a jelentésbe"
+          }
         }
       }
     },
@@ -6796,6 +7360,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Υποστηρικτής Koyomi"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susținător Koyomi"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi támogató"
           }
         }
       }
@@ -6939,6 +7515,18 @@
             "state": "translated",
             "value": "Τελευταίες 24 ώρες"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ultimele 24 de ore"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elmúlt 24 óra"
+          }
         }
       }
     },
@@ -7080,6 +7668,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Άδεια"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licență"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenc"
           }
         }
       }
@@ -7223,6 +7823,18 @@
             "state": "translated",
             "value": "Φόρτωση αρχείων καταγραφής…"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se încarcă jurnalele…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naplók betöltése…"
+          }
         }
       }
     },
@@ -7359,6 +7971,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Τοπικός χώρος"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stocare locală"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Helyi tárhely"
           }
         }
       }
@@ -7520,6 +8144,18 @@
             "state": "translated",
             "value": "Εσείς επιλέγετε τον παραλήπτη και αν θα στείλετε. Ελέγξτε το κείμενο και τυχόν εικόνες. Τα μηνύματα υποστήριξης ενδέχεται να συνδεθούν με την υπόθεσή σας."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alegeți destinatarul și dacă doriți să trimiteți. Verificați textul și eventualele imagini adăugate. Mesajele de asistență pot fi asociate cazului dvs.; partajarea nu le face anonime."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Válassza ki a címzettet és hogy elküldi-e. Ellenőrizze a szöveget és a csatolt képeket. A támogatási üzenetek összekapcsolhatók az ügyével; a megosztás nem teszi őket névtelenné."
+          }
         }
       }
     },
@@ -7680,6 +8316,18 @@
             "state": "translated",
             "value": "Δημιουργούμενα πεδία: εκδόσεις εφαρμογής και OS, τύποι συμβάντων, χρονικές σημάνσεις, πλήθη και χρόνοι επεξεργασίας."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Câmpuri generate: versiunile aplicației și OS, tipuri de evenimente, marcaje temporale, contoare și durate de procesare."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generált mezők: alkalmazás- és OS-verziók, eseménytípusok, időbélyegek, darabszámok és feldolgozási idők."
+          }
         }
       }
     },
@@ -7821,6 +8469,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Τα αρχεία καταγραφής παλαιότερα των 24 ωρών διαγράφονται αυτόματα."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jurnalele mai vechi de 24 de ore sunt șterse automat."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A 24 óránál régebbi naplók automatikusan törlődnek."
           }
         }
       }
@@ -7964,6 +8624,18 @@
             "state": "translated",
             "value": "Αποτελέσματα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potriviri"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Találatok"
+          }
         }
       }
     },
@@ -8106,6 +8778,18 @@
             "state": "translated",
             "value": "Αρχεία καταγραφής MihirakiPDFViewer"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jurnale MihirakiPDFViewer"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDFViewer naplók"
+          }
         }
       }
     },
@@ -8242,6 +8926,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Μοντέλο"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modell"
           }
         }
       }
@@ -8397,6 +9093,18 @@
             "state": "translated",
             "value": "Αναγνωριστικό μοντέλου"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identificator model"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modellazonosító"
+          }
         }
       }
     },
@@ -8550,6 +9258,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αναγνωριστικό μοντέλου: %@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identificator model: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modellazonosító: %@"
           }
         }
       }
@@ -8705,6 +9425,18 @@
             "state": "translated",
             "value": "Όνομα μοντέλου"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nume model"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modellnév"
+          }
         }
       }
     },
@@ -8859,6 +9591,18 @@
             "state": "translated",
             "value": "Όνομα μοντέλου: %@"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nume model: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modellnév: %@"
+          }
         }
       }
     },
@@ -8995,6 +9739,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Μοντέλο: %@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modell: %@"
           }
         }
       }
@@ -9138,6 +9894,18 @@
             "state": "translated",
             "value": "Όνομα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nume"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Név"
+          }
         }
       }
     },
@@ -9279,6 +10047,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν υπάρχουν σήματα ακόμη"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicio insignă încă"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Még nincsenek jelvények"
           }
         }
       }
@@ -9428,6 +10208,18 @@
             "state": "translated",
             "value": "Χωρίς πίνακα περιεχομένων"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fără cuprins"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nincs tartalomjegyzék"
+          }
         }
       }
     },
@@ -9569,6 +10361,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Χωρίς καταγραφές"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fără jurnale"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nincsenek naplók"
           }
         }
       }
@@ -9730,6 +10534,18 @@
             "state": "translated",
             "value": "Δημιουργούμενα πεδία: εκδόσεις εφαρμογής και OS, τύποι συμβάντων, χρονικές σημάνσεις, πλήθη και χρόνοι επεξεργασίας."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Câmpuri generate: versiunile aplicației și OS, tipuri de evenimente, marcaje temporale, contoare și durate de procesare."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generált mezők: alkalmazás- és OS-verziók, eseménytípusok, időbélyegek, darabszámok és feldolgozási idők."
+          }
         }
       }
     },
@@ -9871,6 +10687,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Μη διαθέσιμο"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indisponibil"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nem elérhető"
           }
         }
       }
@@ -10014,6 +10842,18 @@
             "state": "translated",
             "value": "Έκδοση OS"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiune OS"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS verzió"
+          }
         }
       }
     },
@@ -10155,6 +10995,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Έκδοση OS: %@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiune OS: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS verzió: %@"
           }
         }
       }
@@ -10303,6 +11155,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Έκδοση OS: %1$@ %2$@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiune OS: %1$@ %2$@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OS verzió: %1$@ %2$@"
           }
         }
       }
@@ -10464,6 +11328,18 @@
             "state": "translated",
             "value": "Δημόσια αναφορά σφάλματος (GitHub Issues)"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raport public de eroare (GitHub Issues)"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nyilvános hibajelentés (GitHub Issues)"
+          }
         }
       }
     },
@@ -10605,6 +11481,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Άδεια ανοιχτού κώδικα"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licență open source"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nyílt forráskódú licenc"
           }
         }
       }
@@ -10748,6 +11636,18 @@
             "state": "translated",
             "value": "Απόδοση PDF"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Randare PDF"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF renderelés"
+          }
         }
       }
     },
@@ -10889,6 +11789,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Σελίδα"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagină"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oldal"
           }
         }
       }
@@ -11032,6 +11944,18 @@
             "state": "translated",
             "value": "Σελίδες"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagini"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oldalak"
+          }
         }
       }
     },
@@ -11174,6 +12098,18 @@
             "state": "translated",
             "value": "Επιτυχής"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trecut"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sikeres"
+          }
         }
       }
     },
@@ -11315,6 +12251,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Απόρρητο"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confidențialitate"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adatvédelem"
           }
         }
       }
@@ -11469,6 +12417,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Πολιτική απορρήτου"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Politică de confidențialitate"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adatvédelmi irányelvek"
           }
         }
       }
@@ -11630,6 +12590,18 @@
             "state": "translated",
             "value": "Ιδιωτικά ερωτήματα (email)"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solicitări private (e-mail)"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privát megkeresés (e-mail)"
+          }
         }
       }
     },
@@ -11772,6 +12744,18 @@
             "state": "translated",
             "value": "Προστατέψτε το απόρρητό σας"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protejați-vă confidențialitatea"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Védje személyes adatait"
+          }
         }
       }
     },
@@ -11913,6 +12897,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ανανέωση"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reîmprospătare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frissítés"
           }
         }
       }
@@ -12074,6 +13070,18 @@
             "state": "translated",
             "value": "Αναφορά προβλήματος"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raportați o problemă"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probléma bejelentése"
+          }
         }
       }
     },
@@ -12215,6 +13223,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αποτέλεσμα: %@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rezultat: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eredmény: %@"
           }
         }
       }
@@ -12358,6 +13378,18 @@
             "state": "translated",
             "value": "Αποτελέσματα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rezultate"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eredmények"
+          }
         }
       }
     },
@@ -12500,6 +13532,18 @@
             "state": "translated",
             "value": "Διατήρηση: 24 ώρες"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Păstrare: 24 de ore"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megőrzés: 24 óra"
+          }
         }
       }
     },
@@ -12636,6 +13680,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Εκτελέστε ελέγχους στη συσκευή, ελέγξτε ασφαλή αρχεία καταγραφής και ετοιμάστε πληροφορίες αναφοράς από την οθόνη Διαγνωστικά."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Executați verificări pe dispozitiv, consultați jurnale sigure pentru confidențialitate și pregătiți informații pentru un raport de problemă din ecranul Diagnosticare."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Futtasson helyi ellenőrzéseket, tekintse meg az adatvédelmi szempontból biztonságos naplókat, és készítsen elő adatokat hibajelentéshez a Diagnosztika képernyőn."
           }
         }
       }
@@ -12779,6 +13835,18 @@
             "state": "translated",
             "value": "Εκτέλεση δοκιμών ξανά"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rulați testele din nou"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tesztek újrafuttatása"
+          }
         }
       }
     },
@@ -12920,6 +13988,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Εκτέλεση δοκιμών σε αυτήν τη συσκευή"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rulați testele pe acest dispozitiv"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tesztek futtatása ezen az eszközön"
           }
         }
       }
@@ -13063,6 +14143,18 @@
             "state": "translated",
             "value": "Εκτέλεση δοκιμών…"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se rulează testele…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tesztek futtatása…"
+          }
         }
       }
     },
@@ -13204,6 +14296,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Οδηγός ρυθμίσεων"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ghid de setări"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beállítási útmutató"
           }
         }
       }
@@ -13347,6 +14451,18 @@
             "state": "translated",
             "value": "Κοινοποίηση"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partajați"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megosztás"
+          }
         }
       }
     },
@@ -13488,6 +14604,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ασημένιος υποστηρικτής"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susținător Argint"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezüst támogató"
           }
         }
       }
@@ -13631,6 +14759,18 @@
             "state": "translated",
             "value": "Ορισμένες δοκιμές απέτυχαν."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unele teste au eșuat."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Néhány teszt sikertelen volt."
+          }
         }
       }
     },
@@ -13772,6 +14912,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Βήματα αναπαραγωγής του προβλήματος"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pași care reproduc problema"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A problémát reprodukáló lépések"
           }
         }
       }
@@ -13915,6 +15067,18 @@
             "state": "translated",
             "value": "Υποστηρίξτε τον προγραμματιστή"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susțineți dezvoltatorul"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fejlesztő támogatása"
+          }
         }
       }
     },
@@ -14057,6 +15221,18 @@
             "state": "translated",
             "value": "Υποστηρίξτε τον προγραμματιστή για να ξεκλειδώσετε ένα σήμα υποστηρικτή."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susțineți dezvoltatorul pentru a debloca o insignă de susținător."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Támogassa a fejlesztőt támogatói jelvény feloldásához."
+          }
         }
       }
     },
@@ -14198,6 +15374,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Σήματα υποστηρικτή"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insigne de susținător"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Támogatói jelvények"
           }
         }
       }
@@ -14347,6 +15535,18 @@
             "state": "translated",
             "value": "Πίνακας περιεχομένων"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuprins"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tartalomjegyzék"
+          }
         }
       }
     },
@@ -14488,6 +15688,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ημερομηνία δοκιμής"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data testului"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teszt dátuma"
           }
         }
       }
@@ -14631,6 +15843,18 @@
             "state": "translated",
             "value": "Ημερομηνία δοκιμής: %@"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data testului: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teszt dátuma: %@"
+          }
         }
       }
     },
@@ -14772,6 +15996,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Πληροφορίες δοκιμής"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informații test"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teszt adatai"
           }
         }
       }
@@ -14933,6 +16169,18 @@
             "state": "translated",
             "value": "Τα κοινόχρηστα αποτελέσματα περιλαμβάνουν εκδόσεις εφαρμογής/OS, μοντέλο, μνήμη, ημερομηνία και αποτελέσματα ελέγχων. Εσείς επιλέγετε τον παραλήπτη και την αποστολή."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rezultatele partajate conțin versiunile aplicației și OS, modelul dispozitivului, memoria, data testului și rezultatele verificărilor. Alegeți destinatarul și dacă trimiteți. Verificați textul sau imaginile adăugate; mesajele de asistență pot fi asociate cazului dvs."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A megosztott eredmények tartalmazzák az alkalmazás- és OS-verziót, az eszközmodell nevét, a memóriát, a teszt dátumát és az ellenőrzések eredményét. Válassza ki a címzettet és hogy elküldi-e. Ellenőrizze a szöveget és képeket; a támogatási üzenetek összekapcsolhatók az ügyével."
+          }
         }
       }
     },
@@ -15075,6 +16323,18 @@
             "state": "translated",
             "value": "Δεν ήταν δυνατή η ανάγνωση της έκδοσης εφαρμογής."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiunea aplicației nu a putut fi citită."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az alkalmazás verziója nem olvasható ki."
+          }
         }
       }
     },
@@ -15216,6 +16476,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν ήταν δυνατή η ανάγνωση του παραγόμενου PDF."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-ul generat nu a putut fi citit."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A létrehozott PDF nem olvasható be."
           }
         }
       }
@@ -15370,6 +16642,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Η πολιτική απορρήτου είναι διαθέσιμη από τις Ρυθμίσεις και τις Πληροφορίες εφαρμογής χωρίς άνοιγμα PDF ή αγορά."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Politica de confidențialitate este disponibilă în Setări și Informații aplicație fără a deschide un PDF sau a efectua o achiziție."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az adatvédelmi irányelvek a Beállításokból és az Alkalmazás adataiból PDF megnyitása vagy vásárlás nélkül is elérhetők."
           }
         }
       }
@@ -15531,6 +16815,18 @@
             "state": "translated",
             "value": "Δεν ήταν δυνατός ο έλεγχος της προσωρινής μνήμης."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stocarea cache nu a putut fi verificată."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gyorsítótár nem ellenőrizhető."
+          }
         }
       }
     },
@@ -15672,6 +16968,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν υπάρχουν καταγραφές από τις τελευταίες 24 ώρες."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu există jurnale din ultimele 24 de ore."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nincsenek naplók az elmúlt 24 órából."
           }
         }
       }
@@ -15821,6 +17129,18 @@
             "state": "translated",
             "value": "Αυτό το PDF δεν περιέχει πίνακα περιεχομένων."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acest PDF nu conține informații de cuprins."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez a PDF nem tartalmaz tartalomjegyzéket."
+          }
         }
       }
     },
@@ -15963,6 +17283,18 @@
             "state": "translated",
             "value": "Συνολική μνήμη"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memorie totală"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Összes memória"
+          }
         }
       }
     },
@@ -16104,6 +17436,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Συνολική μνήμη: %@"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memorie totală: %@"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Összes memória: %@"
           }
         }
       }
@@ -16265,6 +17609,18 @@
             "state": "translated",
             "value": "Τυπική λειτουργία"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mod standard"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normál mód"
+          }
         }
       }
     },
@@ -16425,6 +17781,18 @@
             "state": "translated",
             "value": "Λειτουργία συμβατότητας"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compatibilitate"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kompatibilis"
+          }
         }
       }
     },
@@ -16560,6 +17928,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Χωρίς τίτλο"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fără titlu"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Névtelen"
           }
         }
       }
@@ -16703,6 +18083,18 @@
             "state": "translated",
             "value": "Έκδοση"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiune"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzió"
+          }
         }
       }
     },
@@ -16844,6 +18236,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Προβολή καταγραφών"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vizualizați jurnalele aplicației"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazásnaplók megtekintése"
           }
         }
       }
@@ -16987,6 +18391,18 @@
             "state": "translated",
             "value": "Τι περιμένατε και τι συνέβη στην πραγματικότητα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce vă așteptați să se întâmple și ce s-a întâmplat de fapt"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit várt és mi történt valójában"
+          }
         }
       }
     },
@@ -17128,6 +18544,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Έκδοση εφαρμογής, έκδοση OS, συσκευή και σχετικές ρυθμίσεις προβολής"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiunea aplicației, versiunea OS, dispozitivul și setările de vizualizare relevante"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazásverzió, OS-verzió, eszköz és a kapcsolódó nézeti beállítások"
           }
         }
       }
@@ -17289,6 +18717,18 @@
             "state": "translated",
             "value": "Τα εναλλακτικά εικονίδια δεν υποστηρίζονται σε αυτό το περιβάλλον."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pictogramele alternative ale aplicației nu sunt acceptate în acest mediu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az alternatív alkalmazásikonok ebben a környezetben nem támogatottak."
+          }
         }
       }
     },
@@ -17448,6 +18888,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν ήταν δυνατή η αλλαγή εικονιδίου."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu s-a putut schimba pictograma aplicației."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az alkalmazásikon módosítása sikertelen."
           }
         }
       }
@@ -17610,6 +19062,18 @@
             "state": "translated",
             "value": "Πληροφορίες"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info aplicație"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazás adatai"
+          }
         }
       }
     },
@@ -17758,6 +19222,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Καταγραφές"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jurnale aplicație"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazásnaplók"
           }
         }
       }
@@ -17920,6 +19396,18 @@
             "state": "translated",
             "value": "Mihiraki: Δισέλιδο PDF"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Cititor PDF"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Kétoldalas PDF"
+          }
         }
       }
     },
@@ -18080,6 +19568,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Όνομα εφαρμογής"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nume aplicație"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazás neve"
           }
         }
       }
@@ -18243,6 +19743,18 @@
             "state": "translated",
             "value": "Προβολή λεπτομερειών σήματος"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedeți detaliile insignei"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jelvény részleteinek megtekintése"
+          }
         }
       }
     },
@@ -18403,6 +19915,18 @@
             "state": "translated",
             "value": "Ακύρωση"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anulare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mégse"
+          }
         }
       }
     },
@@ -18562,6 +20086,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αλλαγή εικονιδίου"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schimbați pictograma"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon módosítása"
           }
         }
       }
@@ -18724,6 +20260,18 @@
             "state": "translated",
             "value": "Κλείσιμο"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Închideți"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bezárás"
+          }
         }
       }
     },
@@ -18881,6 +20429,18 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "hu": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"
@@ -19046,6 +20606,18 @@
             "state": "translated",
             "value": "Πνευματικά δικαιώματα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drepturi de autor"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szerzői jog"
+          }
         }
       }
     },
@@ -19205,6 +20777,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ρύθμιση εξωφύλλου"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setare pagină de copertă"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borítólap beállítása"
           }
         }
       }
@@ -19366,6 +20950,18 @@
             "state": "translated",
             "value": "Η υποστήριξή σας βοηθά στη συνεχή ενημέρωση της εφαρμογής. Μπορείτε να χρησιμοποιείτε όλες τις λειτουργίες χωρίς αγορά."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprijinul dvs. ajută la menținerea aplicației actualizate. Puteți folosi toate funcțiile fără a face o achiziție."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Támogatása segít az alkalmazás folyamatos frissítésében. Minden funkció vásárlás nélkül is használható."
+          }
         }
       }
     },
@@ -19526,6 +21122,18 @@
             "state": "translated",
             "value": "Υποστήριξη προγραμματιστή"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susțineți dezvoltatorul"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fejlesztő támogatása"
+          }
         }
       }
     },
@@ -19668,6 +21276,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δοκιμή συσκευής"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testare dispozitiv"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eszköztesztelés"
           }
         }
       }
@@ -19830,6 +21450,18 @@
             "state": "translated",
             "value": "Αριστερά προς δεξιά"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stânga → Dreapta"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balról jobbra"
+          }
         }
       }
     },
@@ -19990,6 +21622,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεξιά προς αριστερά"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dreapta → Stânga"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jobbról balra"
           }
         }
       }
@@ -20152,6 +21796,18 @@
             "state": "translated",
             "value": "Ρυθμίσεις εμφάνισης"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setări de afișare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megjelenítési beállítások"
+          }
         }
       }
     },
@@ -20313,6 +21969,18 @@
             "state": "translated",
             "value": "Πληροφορίες εγγράφου"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info document"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokumentum adatai"
+          }
         }
       }
     },
@@ -20461,6 +22129,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Εισαγωγή κωδικού προσφοράς"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduceți cod promoțional"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Promóciós kód megadása"
           }
         }
       }
@@ -20623,6 +22303,18 @@
             "state": "translated",
             "value": "Σφάλμα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eroare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiba"
+          }
         }
       }
     },
@@ -20784,6 +22476,18 @@
             "state": "translated",
             "value": "Παρουσιάστηκε σφάλμα."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A apărut o eroare."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiba történt."
+          }
         }
       }
     },
@@ -20944,6 +22648,18 @@
             "state": "translated",
             "value": "Σφάλμα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eroare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiba"
+          }
         }
       }
     },
@@ -21092,6 +22808,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Μετάβαση στην υποστήριξη"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mergeți la ecranul de susținere"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ugrás a támogatás képernyőre"
           }
         }
       }
@@ -21253,6 +22981,18 @@
             "state": "translated",
             "value": "Εσείς επιλέγετε τον παραλήπτη και την αποστολή. Ελέγξτε το κείμενο και τυχόν εικόνες. Τα μηνύματα υποστήριξης ενδέχεται να συνδεθούν με την υπόθεσή σας."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alegeți destinatarul și dacă doriți să trimiteți. Verificați textul și eventualele imagini adăugate. Mesajele de asistență pot fi asociate cazului dvs.; partajarea nu le face anonime."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Válassza ki a címzettet és hogy elküldi-e. Ellenőrizze a szöveget és a csatolt képeket. A támogatási üzenetek összekapcsolhatók az ügyével; a megosztás nem teszi őket névtelenné."
+          }
         }
       }
     },
@@ -21412,6 +23152,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ανοίξτε την Αναφορά προβλήματος από τη Βοήθεια για τις ίδιες οδηγίες. Ξεκινήστε με κείμενο στο GitHub Issues ή με ιδιωτικό email. Στιγμιότυπα γίνονται δεκτά μόνο με email όταν το κείμενο δεν αρκεί."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschideți Raportați o problemă din Ajutor pentru aceleași instrucțiuni. Începeți cu text; folosiți GitHub Issues publice sau e-mail privat. Capturile de ecran sunt acceptate numai prin e-mail privat când textul nu este suficient. Numele real nu este necesar. Verificați diagnosticele, jurnalele și destinatarul înainte de trimitere."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nyissa meg a Probléma bejelentése menüpontot a Súgóból ugyanezekért az útmutatásokért. Kezdje szöveggel; használja a nyilvános GitHub Issues oldalt vagy a privát e-mailt. Képernyőképeket csak privát e-mailben fogadunk, ha a szöveg nem elég. Valódi név nem szükséges. Küldés előtt ellenőrizze a diagnosztikát, a naplókat és a címzettet."
           }
         }
       }
@@ -21574,6 +23326,18 @@
             "state": "translated",
             "value": "Χρησιμοποιήστε τα διαγνωστικά εργαλεία της συσκευής και ελέγξτε τις πληροφορίες απορρήτου πριν την κοινοποίηση."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosiți instrumentele de diagnosticare de pe dispozitiv și verificați informațiile de confidențialitate înainte de a partaja rezultatele."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Használja az eszközön futó diagnosztikai eszközöket, és tekintse át az adatvédelmi információkat az eredmények megosztása előtt."
+          }
         }
       }
     },
@@ -21734,6 +23498,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Χρησιμοποιήστε τις επιλογές διάταξης στο μενού για εναλλαγή μεταξύ μονής και διπλής σελίδας."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosiți opțiunile de aspect din meniu pentru a comuta între afișarea pe o pagină și pe două pagini."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A menü elrendezési beállításaival válthat az egyoldalas és a kétoldalas nézet között."
           }
         }
       }
@@ -21896,6 +23672,18 @@
             "state": "translated",
             "value": "Διάταξη"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aspect"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elrendezés"
+          }
         }
       }
     },
@@ -22056,6 +23844,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αγγίξτε την οθόνη για εμφάνιση ή απόκρυψη της γραμμής εργαλείων και του ρυθμιστικού."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atingeți ecranul pentru a afișa sau ascunde bara de instrumente și glisorul."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koppintson a képernyőre az eszköztár és a csúszka megjelenítéséhez vagy elrejtéséhez."
           }
         }
       }
@@ -22218,6 +24018,18 @@
             "state": "translated",
             "value": "Μενού"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meniu"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menü"
+          }
         }
       }
     },
@@ -22378,6 +24190,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αλλάξτε σελίδα με σάρωση ή χρησιμοποιώντας το ρυθμιστικό."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schimbați paginile glisând sau folosind bara de navigare."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lapozzon ujjhúzással vagy a csúszkával."
           }
         }
       }
@@ -22540,6 +24364,18 @@
             "state": "translated",
             "value": "Πλοήγηση σελίδων"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigare pagini"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lapozás"
+          }
         }
       }
     },
@@ -22700,6 +24536,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Χρησιμοποιήστε τον επιλογέα αρχείων για να επιλέξετε PDF από τη συσκευή σας ή το iCloud Drive."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosiți selectorul de fișiere pentru a alege un PDF de pe dispozitiv sau din iCloud Drive."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A fájlválasztóval válasszon ki egy PDF-fájlt az eszközéről vagy az iCloud Drive-ról."
           }
         }
       }
@@ -22862,6 +24710,18 @@
             "state": "translated",
             "value": "Άνοιγμα PDF"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschideți PDF"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF megnyitása"
+          }
         }
       }
     },
@@ -23022,6 +24882,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Περιηγηθείτε σε δείγματα PDF ανά γλώσσα, κατεβάστε ένα στη συσκευή, ανοίξτε το ή διαγράψτε το τοπικό αντίγραφο όταν δεν το χρειάζεστε. Οι λήψεις μέσω δεδομένων κινητής ζητούν επιβεβαίωση. Κατά το άνοιγμα της λίστας η εφαρμογή ελέγχει το raw.githubusercontent.com για τον τελευταίο κατάλογο JSON, ενώ τα αρχεία PDF κατεβαίνουν από το GitHub Releases μόνο κατ' επιλογή σας. Αυτές οι υπηρεσίες ενδέχεται να λάβουν τη διεύθυνση IP σας."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Răsfoiți PDF-uri demonstrative după limbă, descărcați unul pe acest dispozitiv, deschideți-l în cititor sau ștergeți copia locală când nu mai aveți nevoie de ea. Descărcările prin date mobile cer confirmare. Când deschideți lista de exemple, aplicația verifică GitHub pentru cel mai recent catalog JSON. Dacă actualizarea eșuează, folosește ultima listă salvată validă sau lista inclusă. Fișierele PDF sunt descărcate doar când alegeți dvs. Cererea de catalog contactează raw.githubusercontent.com; descărcările PDF contactează GitHub Releases. Aceste servicii pot primi adresa dvs. IP și informațiile cererii."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Böngésszen a minta-PDF-ek között nyelv szerint, töltsön le egyet erre az eszközre, nyissa meg az olvasóban, vagy törölje a helyi másolatot, ha már nincs rá szüksége. Mobiladat-használat esetén a letöltés megerősítést kér. A mintalista megnyitásakor az alkalmazás ellenőrzi a GitHubon a legújabb katalógus JSON-t. Hiba esetén az utolsó érvényes mentett listát vagy a beépített listát használja. PDF-fájlok csak akkor töltődnek le, ha Ön elindítja. A katalóguskérés a raw.githubusercontent.com, a PDF-letöltés a GitHub Releases felé történik; ezek a szolgáltatások megkaphatják az IP-címét és a kérés adatait."
           }
         }
       }
@@ -23184,6 +25056,18 @@
             "state": "translated",
             "value": "Πληκτρολογήστε κείμενο στη γραμμή αναζήτησης για να βρείτε περιεχόμενο στο PDF."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduceți text în bara de căutare pentru a găsi conținut specific în PDF."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Írjon szöveget a keresősávba a PDF tartalmában való kereséshez."
+          }
         }
       }
     },
@@ -23344,6 +25228,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αναζήτηση"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Căutare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keresés"
           }
         }
       }
@@ -23506,6 +25402,18 @@
             "state": "translated",
             "value": "Εμφανίζει έκδοση εφαρμογής, αριθμό δομής, άδεια, σήματα υποστηρικτή και επιλογές υποστήριξης."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afișează versiunea aplicației, numărul de build, licența, insignele de susținător și opțiunile de susținere."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megjeleníti az alkalmazás verzióját, a buildszámot, a licencet, a támogatói jelvényeket és a támogatási lehetőségeket."
+          }
         }
       }
     },
@@ -23665,6 +25573,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Εμφανίζει έως 2.000 καταχωρίσεις των τελευταίων 24 ωρών. Οι κοινόχρηστες καταγραφές περιέχουν εκδόσεις εφαρμογής/OS, τύπους συμβάντων, χρονικές σημάνσεις, πλήθη και διάρκειες."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afișează până la 2.000 de intrări din ultimele 24 de ore, curățate la citire sau înregistrare. Jurnalele partajate conțin versiunile aplicației și OS, tipuri de evenimente, marcaje temporale, contoare și durate. Alegeți destinatarul și dacă trimiteți."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az elmúlt 24 óra legfeljebb 2000 bejegyzését mutatja, olvasáskor vagy rögzítéskor ritkítva. A megosztott naplók alkalmazás- és OS-verziót, eseménytípusokat, időbélyegeket, darabszámokat és időtartamokat tartalmaznak. Válassza ki a címzettet és hogy elküldi-e."
           }
         }
       }
@@ -23827,6 +25747,18 @@
             "state": "translated",
             "value": "Εμφανίζει την πρώτη σελίδα ξεχωριστά ως εξώφυλλο στη διπλή προβολή."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afișează prima pagină separat ca copertă în modul pe două pagini."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kétoldalas nézetben az első oldalt külön borítóként jeleníti meg."
+          }
         }
       }
     },
@@ -23987,6 +25919,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Επιλέγει πώς τοποθετείται το εξώφυλλο για κάθε κατεύθυνση ανάγνωσης."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selectează modul în care este poziționată pagina de copertă pentru fiecare direcție de citire."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beállítja a borítólap elhelyezését az egyes olvasási irányokhoz."
           }
         }
       }
@@ -24149,6 +26093,18 @@
             "state": "translated",
             "value": "Ανοίγει την προαιρετική οθόνη υποστήριξης."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschide ecranul opțional de selectare a contribuției."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megnyitja az opcionális támogatás kiválasztó képernyőt."
+          }
         }
       }
     },
@@ -24308,6 +26264,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Οι δοκιμές συσκευής ελέγχουν εφαρμογή, συσκευή, μνήμη, χώρο και PDF. Τα κοινόχρηστα αποτελέσματα εξαιρούν τον διαθέσιμο χώρο αποθήκευσης."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testele dispozitivului afișează verificări ale aplicației, dispozitivului, memoriei, stocării și PDF-ului. Rezultatele partajate exclud spațiul disponibil și efectul acestuia asupra rezultatului general. Alegeți destinatarul și dacă trimiteți."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az eszköztesztek az alkalmazás, eszköz, memória, tárhely és PDF ellenőrzéseit mutatják. A megosztott eredmények nem tartalmazzák az elérhető tárhelyet és annak hatását az összeredményre. Válassza ki a címzettet és hogy elküldi-e."
           }
         }
       }
@@ -24470,6 +26438,18 @@
             "state": "translated",
             "value": "Ανοίγει δοκιμές συσκευής, αρχεία καταγραφής και εργαλεία αναφοράς προβλημάτων."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschide testele dispozitivului, jurnalele aplicației și instrumentele de raportare a problemelor."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megnyitja az eszközteszteket, az alkalmazásnaplókat és a hibajelentő eszközöket."
+          }
         }
       }
     },
@@ -24630,6 +26610,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Εμφανίζει μεταδεδομένα, αριθμό σελίδων, διάταξη και κατεύθυνση ανάγνωσης του ανοιχτού PDF."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afișează metadatele, numărul de pagini, aspectul paginii și direcția de citire pentru PDF-ul deschis."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megjeleníti a megnyitott PDF metaadatait, oldalszámát, oldalelrendezését és olvasási irányát."
           }
         }
       }
@@ -24792,6 +26784,18 @@
             "state": "translated",
             "value": "Ανοίγει αυτήν την οθόνη βοήθειας."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschide acest ecran de ajutor."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megnyitja ezt a súgóképernyőt."
+          }
         }
       }
     },
@@ -24953,6 +26957,18 @@
             "state": "translated",
             "value": "Αποδίδει τις σελίδες PDF σε υψηλότερη ανάλυση."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Randează paginile PDF la o rezoluție mai mare."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nagyobb felbontásban jeleníti meg a PDF-oldalakat."
+          }
         }
       }
     },
@@ -25112,6 +27128,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Τα εικονίδια Χάλκινο, Ασημένιο και Χρυσό είναι προαιρετικές αγορές. Επιλέξιμοι κωδικοί και υπάρχουσες αγορές μπορούν να εξαργυρωθούν ή να επαναφερθούν στην Υποστήριξη. Το Koyomi παρέχεται δωρεάν σε αυτήν τη συσκευή έως τις 31 Δεκεμβρίου 2027 JST, συμπεριλαμβανομένων των υπαρχόντων χρηστών, και διατηρείται τοπικά και μετά τη λήξη. Η Επαναφορά αγορών επαναφέρει δικαιώματα StoreKit αλλά όχι χαμένη τοπική δωρεάν παροχή μετά τη λήξη."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pictogramele Bronz, Argint și Aur sunt achiziții opționale. Codurile eligibile și achizițiile existente pot fi valorificate sau restaurate în Susținere. Koyomi este acordată gratuit pe acest dispozitiv până la 31 decembrie 2027 JST, inclusiv pentru utilizatorii existenți. Acordarea este salvată local și rămâne după termen. Nu necesită achiziție sau verificare de cont. Restaurarea achizițiilor reface drepturile StoreKit existente, dar nu poate restaura o acordare locală gratuită pierdută după termen."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Bronz, Ezüst és Arany ikonok opcionális vásárlások. A jogosult kódok és meglévő vásárlások a Támogatás menüben válthatók be vagy állíthatók vissza. A Koyomi ezen az eszközön 2027. december 31-ig (JST) ingyenesen biztosított, meglévő felhasználóknak is. A jogosultság helyben mentésre kerül és a határidő után is megmarad. Nem igényel vásárlást vagy fiókellenőrzést. A Vásárlások visszaállítása a StoreKit-jogokat állítja vissza, de a határidő után elveszett helyi ingyenes jogosultságot nem tudja visszaállítani."
           }
         }
       }
@@ -25274,6 +27302,18 @@
             "state": "translated",
             "value": "Επαναφέρει τις ρυθμίσεις της εφαρμογής και κλείνει το τρέχον έγγραφο."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resetează setările aplicației și închide documentul curent."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visszaállítja az alkalmazás beállításait és bezárja az aktuális dokumentumot."
+          }
         }
       }
     },
@@ -25434,6 +27474,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Επιλέγει αν οι σελίδες προχωρούν από αριστερά προς τα δεξιά ή αντίστροφα."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selectează dacă paginile avansează de la stânga la dreapta sau de la dreapta la stânga."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiválasztja, hogy az oldalak balról jobbra vagy jobbról balra haladjanak."
           }
         }
       }
@@ -25596,6 +27648,18 @@
             "state": "translated",
             "value": "Ρυθμίζει την ένταση όξυνσης κειμένου και γραμμών."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustează intensitatea clarității pentru text și linii."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szabályozza a szöveg és a vonalak élesítésének erősségét."
+          }
         }
       }
     },
@@ -25755,6 +27819,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Εμφανίζει μία σελίδα κάθε φορά σε κατακόρυφη προβολή, συμπεριλαμβανομένων ευρειών διατάξεων iPad. Απενεργοποιήστε το για διπλή σελίδα σε κατακόρυφη θέση."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afișează o singură pagină odată în zonele de lectură verticale, inclusiv pe iPad. Dezactivați această opțiune pentru a păstra afișarea pe două pagini în modul portret."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Álló tájolású olvasási területen egyszerre egy oldalt jelenít meg, széles iPad-elrendezésben is. Kapcsolja ki, ha álló módban is meg szeretné tartani a kétoldalas nézetet."
           }
         }
       }
@@ -25917,6 +27993,18 @@
             "state": "translated",
             "value": "Εμφανίζει δύο σελίδες δίπλα-δίπλα."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afișează două pagini una lângă alta."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Két oldalt jelenít meg egymás mellett."
+          }
         }
       }
     },
@@ -26076,6 +28164,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Τα εικονίδια Χάλκινο, Ασημένιο και Χρυσό είναι προαιρετικές αγορές. Επιλέξιμοι κωδικοί και υπάρχουσες αγορές μπορούν να εξαργυρωθούν ή να επαναφερθούν στην Υποστήριξη. Το Koyomi παρέχεται δωρεάν σε αυτήν τη συσκευή έως τις 31 Δεκεμβρίου 2027 JST, συμπεριλαμβανομένων των υπαρχόντων χρηστών, και διατηρείται τοπικά και μετά τη λήξη. Η Επαναφορά αγορών επαναφέρει δικαιώματα StoreKit αλλά όχι χαμένη τοπική δωρεάν παροχή μετά τη λήξη."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pictogramele Bronz, Argint și Aur sunt achiziții opționale. Codurile eligibile și achizițiile existente pot fi valorificate sau restaurate în Susținere. Koyomi este acordată gratuit pe acest dispozitiv până la 31 decembrie 2027 JST, inclusiv pentru utilizatorii existenți. Acordarea este salvată local și rămâne după termen. Nu necesită achiziție sau verificare de cont. Restaurarea achizițiilor reface drepturile StoreKit existente, dar nu poate restaura o acordare locală gratuită pierdută după termen."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Bronz, Ezüst és Arany ikonok opcionális vásárlások. A jogosult kódok és meglévő vásárlások a Támogatás menüben válthatók be vagy állíthatók vissza. A Koyomi ezen az eszközön 2027. december 31-ig (JST) ingyenesen biztosított, meglévő felhasználóknak is. A jogosultság helyben mentésre kerül és a határidő után is megmarad. Nem igényel vásárlást vagy fiókellenőrzést. A Vásárlások visszaállítása a StoreKit-jogokat állítja vissza, de a határidő után elveszett helyi ingyenes jogosultságot nem tudja visszaállítani."
           }
         }
       }
@@ -26238,6 +28338,18 @@
             "state": "translated",
             "value": "Χρησιμοποιήστε τις Ρυθμίσεις για προσαρμογή προβολής, πληροφορίες εγγράφου, βοήθεια, διαγνωστικά, πληροφορίες εφαρμογής και υποστήριξη."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosiți Setări pentru a ajusta vizualizarea, a consulta informațiile documentului, a accesa ajutorul și diagnosticarea, a vedea informațiile aplicației și a susține dezvoltatorul."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Beállításokban módosíthatja a nézetet, megtekintheti a dokumentum adatait, elérheti a súgót és a diagnosztikát, megnézheti az alkalmazás adatait és támogathatja a fejlesztőt."
+          }
         }
       }
     },
@@ -26398,6 +28510,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Βοήθεια"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajutor"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Súgó"
           }
         }
       }
@@ -26560,6 +28684,18 @@
             "state": "translated",
             "value": "Τσιμπήστε για μεγέθυνση ή σμίκρυνση. Πατήστε παρατεταμένα και σύρετε για κύλιση όταν είστε σε μεγέθυνση."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciupiți pentru a mări sau micșora. Apăsați lung și trageți pentru a derula când este mărit."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Csíptetéssel nagyíthat vagy kicsinyíthet. Nagyítva tartsa lenyomva és húzza a görgetéshez."
+          }
         }
       }
     },
@@ -26721,6 +28857,18 @@
             "state": "translated",
             "value": "Ζουμ"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nagyítás"
+          }
         }
       }
     },
@@ -26880,6 +29028,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Υψηλή ποιότητα"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calitate ridicată"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiváló minőség"
           }
         }
       }
@@ -27042,6 +29202,18 @@
             "state": "translated",
             "value": "Εμφάνιση εξωφύλλου"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afișare copertă"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borítólap mutatása"
+          }
         }
       }
     },
@@ -27202,6 +29374,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Προβολή δύο σελίδων"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vedere două pagini"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kétoldalas nézet"
           }
         }
       }
@@ -27365,6 +29549,18 @@
             "state": "translated",
             "value": "Αποκτήθηκε σήμα Koyomi"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insigna Koyomi a fost obținută"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyomi jelvény megszerezve"
+          }
         }
       }
     },
@@ -27527,6 +29723,18 @@
             "state": "translated",
             "value": "Ένα σήμα Koyomi για τον εορτασμό της κυκλοφορίας της εφαρμογής."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O insignă Koyomi care comemorează lansarea acestei aplicații."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az alkalmazás megjelenését ünneplő Koyomi jelvény."
+          }
         }
       }
     },
@@ -27686,6 +29894,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αναμνηστικό σήμα Koyomi"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insigna comemorativă Koyomi"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megjelenési Koyomi jelvény"
           }
         }
       }
@@ -27848,6 +30068,18 @@
             "state": "translated",
             "value": "Γλώσσα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limbă"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nyelv"
+          }
         }
       }
     },
@@ -28008,6 +30240,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν έχει φορτωθεί έγγραφο"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niciun document încărcat"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nincs betöltött dokumentum"
           }
         }
       }
@@ -28170,6 +30414,18 @@
             "state": "translated",
             "value": "Δεν βρέθηκαν αγορές για επαναφορά."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu există achiziții disponibile pentru restaurare."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nincs visszaállítható vásárlás."
+          }
         }
       }
     },
@@ -28331,6 +30587,18 @@
             "state": "translated",
             "value": "Μη διαθέσιμο"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indisponibil"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nem elérhető"
+          }
         }
       }
     },
@@ -28488,6 +30756,18 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "hu": {
           "stringUnit": {
             "state": "translated",
             "value": "OK"
@@ -28652,6 +30932,18 @@
             "state": "translated",
             "value": "Επιλογές"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opțiuni"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opciók"
+          }
         }
       }
     },
@@ -28812,6 +31104,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Κεκτημένα σήματα"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insigne deținute"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megszerzett jelvények"
           }
         }
       }
@@ -28974,6 +31278,18 @@
             "state": "translated",
             "value": "Διάταξη σελίδας"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aspect pagină"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oldalelrendezés"
+          }
         }
       }
     },
@@ -29133,6 +31449,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Σελίδα"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagină"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oldal"
           }
         }
       }
@@ -29295,6 +31623,18 @@
             "state": "translated",
             "value": "Συγγραφέας"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autor"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szerző"
+          }
         }
       }
     },
@@ -29454,6 +31794,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν ήταν δυνατή η επιλογή του PDF."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu s-a putut selecta fișierul PDF."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A PDF-fájl kiválasztása sikertelen."
           }
         }
       }
@@ -29616,6 +31968,18 @@
             "state": "translated",
             "value": "Λέξεις-κλειδιά"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuvinte cheie"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kulcsszavak"
+          }
         }
       }
     },
@@ -29777,6 +32141,18 @@
             "state": "translated",
             "value": "Δεν ήταν δυνατή η φόρτωση του PDF."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu s-a putut încărca fișierul PDF."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A PDF-fájl betöltése sikertelen."
+          }
         }
       }
     },
@@ -29937,6 +32313,18 @@
             "state": "translated",
             "value": "Σελίδα %1$lld"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagina %1$lld"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld. oldal"
+          }
         }
       }
     },
@@ -30096,6 +32484,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Σελίδα PDF"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pagină PDF"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-oldal"
           }
         }
       }
@@ -30258,6 +32658,18 @@
             "state": "translated",
             "value": "Εισαγάγετε τον κωδικό πρόσβασης χρήστη για αυτό το PDF."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduceți parola de utilizator pentru acest PDF."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adja meg a PDF felhasználói jelszavát."
+          }
         }
       }
     },
@@ -30418,6 +32830,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Απαιτείται κωδικός"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parolă necesară"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jelszó szükséges"
           }
         }
       }
@@ -30580,6 +33004,18 @@
             "state": "translated",
             "value": "Ο κωδικός είναι λανθασμένος."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parola este incorectă."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Helytelen jelszó."
+          }
         }
       }
     },
@@ -30740,6 +33176,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Κωδικός"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parolă"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jelszó"
           }
         }
       }
@@ -30902,6 +33350,18 @@
             "state": "translated",
             "value": "Αυτό το PDF απαιτεί κωδικό πρόσβασης."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acest PDF necesită o parolă."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez a PDF jelszót igényel."
+          }
         }
       }
     },
@@ -31062,6 +33522,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ξεκλείδωμα"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deblocare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feloldás"
           }
         }
       }
@@ -31224,6 +33696,18 @@
             "state": "translated",
             "value": "Υπότιτλος"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subtitlu"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcím"
+          }
         }
       }
     },
@@ -31384,6 +33868,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Τίτλος"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titlu"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cím"
           }
         }
       }
@@ -31546,6 +34042,18 @@
             "state": "translated",
             "value": "Έκδοση PDF"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiune PDF"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-verzió"
+          }
         }
       }
     },
@@ -31705,6 +34213,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Προηγουμένως αποκτηθέν σήμα"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insignă obținută anterior"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korábban szerzett jelvény"
           }
         }
       }
@@ -31866,6 +34386,18 @@
             "state": "translated",
             "value": "Επιλέξιμοι κωδικοί Χάλκινου, Ασημένιου και Χρυσού μπορούν να εξαργυρωθούν στην Υποστήριξη. Νέες προσφορές Koyomi έχουν αναβληθεί. Υπάρχουσες αγορές σημάτων μπορούν να επαναφερθούν."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Codurile eligibile Bronz, Argint și Aur pot fi valorificate din Susținere. Ofertele noi pentru insigna Koyomi sunt amânate. Achizițiile existente de insigne pot fi restaurate."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A jogosult Bronz, Ezüst és Arany kódok a Támogatás képernyőn válthatók be. Az új Koyomi jelvényajánlatok elhalasztásra kerültek. A meglévő jelvényvásárlások visszaállíthatók."
+          }
         }
       }
     },
@@ -32026,6 +34558,18 @@
             "state": "translated",
             "value": "Δεν ήταν δυνατή η ολοκλήρωση της αγοράς."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achiziția nu a putut fi finalizată."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A vásárlás nem fejezhető be."
+          }
         }
       }
     },
@@ -32185,6 +34729,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν ήταν δυνατή η επαλήθευση της αγοράς."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achiziția nu a putut fi verificată."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A vásárlás ellenőrzése sikertelen."
           }
         }
       }
@@ -32347,6 +34903,18 @@
             "state": "translated",
             "value": "Οι αγορές σας επαναφέρθηκαν."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achizițiile dvs. au fost restaurate."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vásárlásai visszaállításra kerültek."
+          }
         }
       }
     },
@@ -32507,6 +35075,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Εξαργύρωση κωδικού προσφοράς"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valorificați cod promoțional"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Promóciós kód beváltása"
           }
         }
       }
@@ -32669,6 +35249,18 @@
             "state": "translated",
             "value": "Η επαναφορά θα επαναφέρει το προεπιλεγμένο εικονίδιο. Για να χρησιμοποιήσετε ξανά εικονίδιο υποστηρικτή θα χρειαστεί νέα αγορά."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resetarea va restabili pictograma implicită a aplicației. Pentru a utiliza din nou o pictogramă de susținător, va trebui să efectuați o nouă achiziție de susținere."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A visszaállítás helyreállítja az alapértelmezett alkalmazásikont. Támogatói ikon újbóli használatához új támogatási vásárlás szükséges."
+          }
         }
       }
     },
@@ -32830,6 +35422,18 @@
             "state": "translated",
             "value": "Αυτό θα επαναφέρει τη ρύθμιση εξωφύλλου και το εικονίδιο και θα κλείσει το τρέχον έγγραφο."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aceasta va reseta setarea paginii de copertă, pictograma aplicației și va închide documentul curent."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez visszaállítja a borítólap beállítását és az alkalmazásikont, valamint bezárja az aktuális dokumentumot."
+          }
         }
       }
     },
@@ -32989,6 +35593,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Επαναφορά ρυθμίσεων;"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resetați setările?"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visszaállítja a beállításokat?"
           }
         }
       }
@@ -33151,6 +35767,18 @@
             "state": "translated",
             "value": "Αυτό επαναφέρει τις ρυθμίσεις προβολής, το προεπιλεγμένο εικονίδιο και κλείνει το τρέχον έγγραφο. Τα αγορασμένα εικονίδια παραμένουν διαθέσιμα."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aceasta resetează setările de vizualizare, restabilește pictograma implicită a aplicației și închide documentul curent. Pictogramele de susținător achiziționate rămân disponibile."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez visszaállítja a nézeti beállításokat, az alapértelmezett alkalmazásikont, és bezárja az aktuális dokumentumot. A megvásárolt támogatói ikonok továbbra is elérhetők maradnak."
+          }
         }
       }
     },
@@ -33312,6 +35940,18 @@
             "state": "translated",
             "value": "Αυτό θα επαναφέρει τις ρυθμίσεις της εφαρμογής."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aceasta va reseta setările aplicației."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez visszaállítja az alkalmazás beállításait."
+          }
         }
       }
     },
@@ -33471,6 +36111,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Επαναφορά"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resetare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visszaállítás"
           }
         }
       }
@@ -33633,6 +36285,18 @@
             "state": "translated",
             "value": "Επαναφορά αγορών"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurați achizițiile"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vásárlások visszaállítása"
+          }
         }
       }
     },
@@ -33793,6 +36457,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν ήταν δυνατή η επαναφορά αγορών. Δοκιμάστε ξανά."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achizițiile nu au putut fi restaurate. Încercați din nou."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A vásárlások nem állíthatók vissza. Próbálja újra."
           }
         }
       }
@@ -33955,6 +36631,18 @@
             "state": "translated",
             "value": "Επαναφορά αγορών…"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se restaurează achizițiile…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vásárlások visszaállítása…"
+          }
         }
       }
     },
@@ -34109,6 +36797,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Περιήγηση σε δείγματα PDF"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Răsfoiți PDF-uri demo"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minta-PDF-ek böngészése"
           }
         }
       }
@@ -34265,6 +36965,18 @@
             "state": "translated",
             "value": "Δεν ήταν δυνατή η φόρτωση της λίστας δειγμάτων PDF."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista de PDF-uri demonstrative nu a putut fi încărcată."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A minta-PDF-ek listája nem tölthető be."
+          }
         }
       }
     },
@@ -34419,6 +37131,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αυτό το PDF είναι %@. Η λήψη θα χρησιμοποιήσει δεδομένα κινητής."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acest PDF are %@. Descărcarea va folosi date mobile."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ez a PDF %@ méretű. A letöltés mobiladatot használ."
           }
         }
       }
@@ -34575,6 +37299,18 @@
             "state": "translated",
             "value": "Λήψη μέσω δεδομένων κινητής;"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descărcați prin date mobile?"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letöltés mobiladattal?"
+          }
         }
       }
     },
@@ -34729,6 +37465,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Το ληφθέν PDF απέτυχε στον έλεγχο ακεραιότητας."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-ul descărcat nu a trecut verificarea de integritate."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A letöltött PDF nem felelt meg az integritásellenőrzésnek."
           }
         }
       }
@@ -34885,6 +37633,18 @@
             "state": "translated",
             "value": "Κλείστε αυτό το PDF πριν το διαγράψετε."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Închideți acest PDF înainte de a-l șterge."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Törlés előtt zárja be ezt a PDF-et."
+          }
         }
       }
     },
@@ -35039,6 +37799,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Διαγραφή"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ștergere"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Törlés"
           }
         }
       }
@@ -35195,6 +37967,18 @@
             "state": "translated",
             "value": "Δεν ήταν δυνατή η διαγραφή του δείγματος PDF."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-ul demonstrativ nu a putut fi șters."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A minta-PDF nem törölhető."
+          }
         }
       }
     },
@@ -35349,6 +38133,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Διαγραφή του %@ από τα Έγγραφα;"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ștergeți %@ din Documente?"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Törli a(z) %@ fájlt a Dokumentumokból?"
           }
         }
       }
@@ -35505,6 +38301,18 @@
             "state": "translated",
             "value": "Διαγραφή δείγματος PDF;"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ștergeți PDF-ul demo?"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Törli a minta-PDF-et?"
+          }
         }
       }
     },
@@ -35659,6 +38467,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Διαγραφή…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se șterge…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Törlés…"
           }
         }
       }
@@ -35815,6 +38635,18 @@
             "state": "translated",
             "value": "Λήψη"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descărcare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letöltés"
+          }
         }
       }
     },
@@ -35969,6 +38801,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Δεν ήταν δυνατή η λήψη του δείγματος PDF."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-ul demonstrativ nu a putut fi descărcat."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A minta-PDF nem tölthető le."
           }
         }
       }
@@ -36125,6 +38969,18 @@
             "state": "translated",
             "value": "Ελήφθη"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descărcat"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letöltve"
+          }
         }
       }
     },
@@ -36280,6 +39136,18 @@
             "state": "translated",
             "value": "Λήψη…"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se descarcă…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letöltés…"
+          }
         }
       }
     },
@@ -36434,6 +39302,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Το ληφθέν αρχείο δεν είναι έγκυρο PDF."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fișierul descărcat nu este un PDF valid."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A letöltött fájl nem érvényes PDF."
           }
         }
       }
@@ -36595,6 +39475,18 @@
             "state": "translated",
             "value": "Κινεζικά (Παραδοσιακά, Χονγκ Κονγκ)"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chineză (Tradițională, Hong Kong)"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kínai (hagyományos, Hongkong)"
+          }
         }
       }
     },
@@ -36754,6 +39646,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Κινεζικά (Απλοποιημένα)"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chineză (Simplificată)"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kínai (egyszerűsített)"
           }
         }
       }
@@ -36915,6 +39819,18 @@
             "state": "translated",
             "value": "Κινεζικά (Παραδοσιακά)"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chineză (Tradițională)"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kínai (hagyományos)"
+          }
         }
       }
     },
@@ -37069,6 +39985,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Όλες"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toate"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Összes"
           }
         }
       }
@@ -37225,6 +40153,18 @@
             "state": "translated",
             "value": "Γλώσσα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limbă"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nyelv"
+          }
         }
       }
     },
@@ -37379,6 +40319,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Άδεια"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licență"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenc"
           }
         }
       }
@@ -37541,6 +40493,18 @@
             "state": "translated",
             "value": "Δείγματα PDF"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-uri demo"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minta-PDF-ek"
+          }
         }
       }
     },
@@ -37695,6 +40659,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Άνοιγμα"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschidere"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megnyitás"
           }
         }
       }
@@ -37851,6 +40827,18 @@
             "state": "translated",
             "value": "Πατήστε Άνοιγμα δίπλα σε ένα ληφθέν δείγμα PDF για προβολή."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atingeți Deschidere lângă un PDF demonstrativ descărcat pentru a-l vizualiza."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koppintson a Megnyitás gombra egy letöltött minta-PDF mellett a megtekintéshez."
+          }
         }
       }
     },
@@ -38006,6 +40994,18 @@
             "state": "translated",
             "value": "Δεν ήταν δυνατή η λήψη του δείγματος PDF από τον διακομιστή."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-ul demonstrativ nu a putut fi descărcat de pe server."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A minta-PDF nem tölthető le a szerverről."
+          }
         }
       }
     },
@@ -38148,6 +41148,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Κατεβάστε δείγματα PDF στα Έγγραφα και ανοίξτε τα με τον επιλογέα αρχείων."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descărcați PDF-uri demonstrative în Documente și deschideți-le cu selectorul de fișiere."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Töltsön le minta-PDF-eket a Dokumentumokba, és nyissa meg őket a fájlválasztóval."
           }
         }
       }
@@ -38304,6 +41316,18 @@
             "state": "translated",
             "value": "Το μέγεθος του ληφθέντος αρχείου δεν είναι έγκυρο."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimensiunea fișierului descărcat nu este validă."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A letöltött fájl mérete érvénytelen."
+          }
         }
       }
     },
@@ -38459,6 +41483,18 @@
             "state": "translated",
             "value": "Δείγματα PDF"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF-uri demo"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minta-PDF-ek"
+          }
         }
       }
     },
@@ -38613,6 +41649,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Η διεύθυνση λήψης του δείγματος PDF δεν είναι έγκυρη."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresa URL de descărcare a PDF-ului demonstrativ nu este validă."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A minta-PDF letöltési URL-je érvénytelen."
           }
         }
       }
@@ -38775,6 +41823,18 @@
             "state": "translated",
             "value": "Κατεύθυνση ανάγνωσης"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direcție de citire"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Olvasási irány"
+          }
         }
       }
     },
@@ -38935,6 +41995,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αναζήτηση"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Căutare"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keresés"
           }
         }
       }
@@ -39097,6 +42169,18 @@
             "state": "translated",
             "value": "Επιλογή αρχείου"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selectați fișier"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fájl kiválasztása"
+          }
         }
       }
     },
@@ -39257,6 +42341,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Επιλέξτε ένα αρχείο PDF"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selectați un fișier PDF"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Válasszon ki egy PDF-fájlt"
           }
         }
       }
@@ -39419,6 +42515,18 @@
             "state": "translated",
             "value": "Ρυθμίσεις"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setări"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beállítások"
+          }
         }
       }
     },
@@ -39580,6 +42688,18 @@
             "state": "translated",
             "value": "Οξύτητα"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claritate"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Élesség"
+          }
         }
       }
     },
@@ -39728,6 +42848,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Μία σελίδα σε κατακόρυφη"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O pagină în mod portret"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Álló módban egy oldal"
           }
         }
       }
@@ -39889,6 +43021,18 @@
             "state": "translated",
             "value": "Δεν ήταν δυνατή η φόρτωση προϊόντων υποστήριξης. Δοκιμάστε αργότερα."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Produsele de susținere nu au putut fi încărcate. Încercați mai târziu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A támogatási termékek nem tölthetők be. Próbálja később."
+          }
         }
       }
     },
@@ -40049,6 +43193,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ανοίγει την οθόνη υποστήριξης."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschide ecranul de selectare a contribuției."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megnyitja a támogatás kiválasztó képernyőt."
           }
         }
       }
@@ -40212,6 +43368,18 @@
             "state": "translated",
             "value": "Ένα σήμα αναγνώρισης για την υποστήριξή σας στην ανάπτυξη αυτής της εφαρμογής."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O insignă care recunoaște sprijinul dvs. pentru dezvoltarea acestei aplicații."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jelvény az alkalmazás fejlesztésének támogatásáért."
+          }
         }
       }
     },
@@ -40372,6 +43540,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Σε χρήση"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "În uz"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Használatban"
           }
         }
       }
@@ -40534,6 +43714,18 @@
             "state": "translated",
             "value": "Αγοράστε αυτό το εικονίδιο υποστηρικτή πριν το χρησιμοποιήσετε."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achiziționați această pictogramă de susținător înainte de a o utiliza."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Használat előtt vásárolja meg ezt a támogatói ikont."
+          }
         }
       }
     },
@@ -40694,6 +43886,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Κάθε αγορά ξεκλειδώνει μόνιμα το εικονίδιο υποστηρικτή. Επαναφέρετε αγορές σε άλλη συσκευή με τον ίδιο λογαριασμό Apple."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fiecare achiziție deblochează permanent pictograma sa de susținător. Restaurați achizițiile pe un alt dispozitiv folosind același Cont Apple."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minden vásárlás véglegesen feloldja a hozzá tartozó támogatói ikont. Másik eszközön ugyanazzal az Apple-fiókkal állíthatja vissza a vásárlásokat."
           }
         }
       }
@@ -40856,6 +44060,18 @@
             "state": "translated",
             "value": "Ανοίγει το κατάστημα εικονιδίων υποστηρικτή."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschide magazinul de pictograme de susținător."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Megnyitja a támogatói ikonok áruházát."
+          }
         }
       }
     },
@@ -41016,6 +44232,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Αγγίξτε για εμφάνιση του μενού"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atingeți pentru a afișa meniul"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koppintson a menü megjelenítéséhez"
           }
         }
       }
@@ -41178,6 +44406,18 @@
             "state": "translated",
             "value": "Ξεκλειδώνει το χρυσό εικονίδιο της εφαρμογής."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deblochează pictograma aurie a aplicației."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feloldja az arany alkalmazásikont."
+          }
         }
       }
     },
@@ -41338,6 +44578,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Χρυσό"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aur"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arany"
           }
         }
       }
@@ -41500,6 +44752,18 @@
             "state": "translated",
             "value": "Ξεκλειδώνει το χάλκινο εικονίδιο της εφαρμογής."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deblochează pictograma de bronz a aplicației."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feloldja a bronz alkalmazásikont."
+          }
         }
       }
     },
@@ -41660,6 +44924,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Χάλκινο"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronz"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bronz"
           }
         }
       }
@@ -41822,6 +45098,18 @@
             "state": "translated",
             "value": "Ξεκλειδώνει το ασημένιο εικονίδιο της εφαρμογής."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deblochează pictograma argintie a aplicației."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feloldja az ezüst alkalmazásikont."
+          }
         }
       }
     },
@@ -41983,6 +45271,18 @@
             "state": "translated",
             "value": "Ασημένιο"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argint"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ezüst"
+          }
         }
       }
     },
@@ -42142,6 +45442,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Υποστήριξη"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susținere"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Támogatás"
           }
         }
       }
@@ -42303,6 +45615,18 @@
             "state": "translated",
             "value": "Ευχαριστούμε για την υποστήριξή σας."
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vă mulțumim pentru sprijin."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Köszönjük a támogatását."
+          }
         }
       }
     },
@@ -42462,6 +45786,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ευχαριστούμε για την υποστήριξή σας!"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vă mulțumim pentru sprijin!"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Köszönjük a támogatását!"
           }
         }
       }
@@ -42858,6 +46194,18 @@
             "state": "translated",
             "value": "total_pages"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
         }
       }
     },
@@ -43019,6 +46367,18 @@
             "state": "translated",
             "value": "Χρήση εικονιδίου"
           }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folosiți pictograma"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon használata"
+          }
         }
       }
     },
@@ -43179,6 +46539,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Έκδοση"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versiune"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzió"
           }
         }
       }
