@@ -10,7 +10,7 @@ import Testing
 
 struct LocalizationCompletenessTests {
     private let supportedLocales = [
-        "ja", "zh-Hans", "ko", "es", "fr", "de", "it", "pt-BR", "zh-Hant", "vi", "fil", "th", "nl", "pl", "ar", "sv", "tr", "nb", "da", "fi", "hi", "cs", "el", "ro", "hu"
+        "ja", "zh-Hans", "ko", "es", "fr", "de", "it", "pt-BR", "zh-Hant", "vi", "fil", "th", "nl", "pl", "ar", "sv", "tr", "nb", "da", "fi", "hi", "cs", "el", "ro", "hu", "uk", "ms"
     ]
     private let updatedHelpKeys = [
         "help_diagnostic_privacy_description",

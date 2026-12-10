@@ -81,6 +81,18 @@
             "state": "translated",
             "value": ""
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
         }
       }
     },
@@ -207,6 +219,18 @@
           }
         },
         "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@"
+          }
+        },
+        "ms": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@: %2$@"
@@ -372,6 +396,18 @@
             "state": "translated",
             "value": "%1$@: %2$lld"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$lld"
+          }
         }
       }
     },
@@ -498,6 +534,18 @@
           }
         },
         "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld / %2$lld"
+          }
+        },
+        "ms": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld / %2$lld"
@@ -656,6 +704,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "GitHub-fiók szükséges. A beküldött adatok nyilvánosan láthatók lehetnek."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потрібен обліковий запис GitHub. Надіслана інформація може бути видимою публічно."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Akaun GitHub diperlukan. Maklumat yang anda serahkan mungkin boleh dilihat secara umum."
           }
         }
       }
@@ -829,6 +889,18 @@
             "state": "translated",
             "value": "Képernyőképeket csak privát e-mailben fogadunk a tyamada.support@gmail.com címen, ha a szöveg önmagában nem elegendő a hiba reprodukálásához és kép szükséges."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Знімки екрана приймаються лише приватною електронною поштою на tyamada.support@gmail.com, коли одного тексту недостатньо для відтворення проблеми й потрібне зображення."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tangkapan skrin hanya diterima melalui e-mel peribadi ke tyamada.support@gmail.com apabila teks sahaja tidak mencukupi untuk menghasilkan semula masalah dan imej diperlukan."
+          }
         }
       }
     },
@@ -982,6 +1054,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A probléma rövid összefoglalása"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Короткий опис проблеми"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ringkasan ringkas tentang masalah"
           }
         }
       }
@@ -1137,6 +1221,18 @@
             "state": "translated",
             "value": "Minden teszt sikeres."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усі тести пройдено."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semua ujian lulus."
+          }
         }
       }
     },
@@ -1290,6 +1386,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alkalmazás"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Додаток"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikasi"
           }
         }
       }
@@ -1445,6 +1553,18 @@
             "state": "translated",
             "value": "Alkalmazás adatai"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інформація про додаток"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maklumat Aplikasi"
+          }
         }
       }
     },
@@ -1598,6 +1718,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alkalmazásnaplók"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнали додатка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log Aplikasi"
           }
         }
       }
@@ -1753,6 +1885,18 @@
             "state": "translated",
             "value": "Alkalmazás adatai"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інформація про додаток"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maklumat aplikasi"
+          }
         }
       }
     },
@@ -1907,6 +2051,18 @@
             "state": "translated",
             "value": "Alkalmazás verziója"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія додатка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi aplikasi"
+          }
         }
       }
     },
@@ -2060,6 +2216,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alkalmazás verziója: %@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія додатка: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi aplikasi: %@"
           }
         }
       }
@@ -2221,6 +2389,18 @@
             "state": "translated",
             "value": "Alkalmazás verziója: %1$@ (%2$@)"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія додатка: %1$@ (%2$@)"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi aplikasi: %1$@ (%2$@)"
+          }
         }
       }
     },
@@ -2374,6 +2554,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Elérhető memória"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступна пам’ять"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memori tersedia"
           }
         }
       }
@@ -2529,6 +2721,18 @@
             "state": "translated",
             "value": "Elérhető memória: %@"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступна пам’ять: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memori tersedia: %@"
+          }
         }
       }
     },
@@ -2683,6 +2887,18 @@
             "state": "translated",
             "value": "Elérhető tárhely"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступне сховище"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storan tersedia"
+          }
         }
       }
     },
@@ -2836,6 +3052,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Az elérhető tárhely nem olvasható ki."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося прочитати доступне сховище."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storan tersedia tidak dapat dibaca."
           }
         }
       }
@@ -3003,6 +3231,18 @@
             "state": "translated",
             "value": "Az elérhető tárhely csak ezen az eszközön látható, és nem kerül bele a megosztott diagnosztikai eredményekbe."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступне сховище показується лише на цьому пристрої та виключається зі спільних результатів діагностики."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storan tersedia hanya dipaparkan pada peranti ini dan dikecualikan daripada keputusan diagnostik yang dikongsi."
+          }
         }
       }
     },
@@ -3156,6 +3396,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bejelentés előtt"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перед надсиланням звіту"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sebelum melaporkan"
           }
         }
       }
@@ -3311,6 +3563,18 @@
             "state": "translated",
             "value": "Bronz támogató"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бронзовий прихильник"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penyokong Gangsa"
+          }
         }
       }
     },
@@ -3465,6 +3729,18 @@
             "state": "translated",
             "value": "Build"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Збірка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Binaan"
+          }
         }
       }
     },
@@ -3618,6 +3894,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gyorsítótár"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кеш-сховище"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storan cache"
           }
         }
       }
@@ -3791,6 +4079,18 @@
             "state": "translated",
             "value": "Kép e-mailben történő elküldése előtt rejtse el a PDF-tartalmat, a fájlneveket, a neveket, az értesítéseket és minden, a vizsgálathoz nem szükséges adatot. Ha diagnosztikát vagy naplót mellékel, küldés előtt ellenőrizze a tartalmat és a címzettet. Semmi sem kerül automatikusan elküldésre."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перед надсиланням зображення електронною поштою приховайте вміст PDF, назви файлів, імена, сповіщення та іншу непотрібну інформацію. Якщо ви додаєте діагностику або журнали, перевірте їхній вміст і одержувача перед надсиланням. Нічого не надсилається автоматично."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sebelum menghantar imej melalui e-mel, sembunyikan kandungan PDF, nama fail, nama, pemberitahuan dan maklumat lain yang tidak diperlukan untuk siasatan. Jika anda menyertakan diagnostik atau log, semak kandungan dan penerimanya sebelum menghantar. Tiada apa-apa dihantar secara automatik."
+          }
         }
       }
     },
@@ -3944,6 +4244,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kényelmes olvasás"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Комфортне читання"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bacaan Selesa"
           }
         }
       }
@@ -4099,6 +4411,18 @@
             "state": "translated",
             "value": "Szerzői jog"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Авторське право"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hak Cipta"
+          }
         }
       }
     },
@@ -4253,6 +4577,18 @@
             "state": "translated",
             "value": "Eszközteszt eredményei"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Результати тестів пристрою"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keputusan Ujian Peranti"
+          }
         }
       }
     },
@@ -4401,6 +4737,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eszköztesztelés"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тестування пристрою"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ujian Peranti"
           }
         }
       }
@@ -4556,6 +4904,18 @@
             "state": "translated",
             "value": "Eszköztesztek"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тести пристрою"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ujian Peranti"
+          }
         }
       }
     },
@@ -4705,6 +5065,18 @@
             "state": "translated",
             "value": "Eszköz neve"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Назва пристрою"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nama peranti"
+          }
         }
       }
     },
@@ -4853,6 +5225,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eszköz: %@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пристрій: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peranti: %@"
           }
         }
       }
@@ -5008,6 +5392,18 @@
             "state": "translated",
             "value": "Diagnosztikai eszközök"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інструменти діагностики"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alat Diagnostik"
+          }
         }
       }
     },
@@ -5161,6 +5557,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Diagnosztikai adatok"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Діагностична інформація"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maklumat diagnostik"
           }
         }
       }
@@ -5316,6 +5724,18 @@
             "state": "translated",
             "value": "A diagnosztikai eredmények és naplók ezen az eszközön maradnak, amíg kifejezetten meg nem osztja őket."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Результати діагностики та журнали залишаються на цьому пристрої, доки ви самі ними не поділитеся."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keputusan diagnostik dan log kekal pada peranti ini melainkan anda berkongsinya secara jelas."
+          }
         }
       }
     },
@@ -5469,6 +5889,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Diagnosztika"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Діагностика"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostik"
           }
         }
       }
@@ -5642,6 +6074,18 @@
             "state": "translated",
             "value": "Irány"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Напрямок"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arah"
+          }
         }
       }
     },
@@ -5814,6 +6258,18 @@
             "state": "translated",
             "value": "Ne tegyen közzé személyes adatokat, PDF-fájlokat vagy azok tartalmát, fájlneveket vagy képernyőképeket nyilvános GitHub Issues bejegyzésekben."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не публікуйте особисту інформацію, PDF-файли або їхній вміст, назви файлів чи знімки екрана у публічних GitHub Issues."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jangan siarkan maklumat peribadi, fail PDF atau kandungannya, nama fail atau tangkapan skrin di GitHub Issues awam."
+          }
         }
       }
     },
@@ -5974,6 +6430,18 @@
             "state": "translated",
             "value": "Kész"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selesai"
+          }
         }
       }
     },
@@ -6127,6 +6595,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Időtartam: %lld ms"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тривалість: %lld мс"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempoh: %lld ms"
           }
         }
       }
@@ -6282,6 +6762,18 @@
             "state": "translated",
             "value": "Sikertelen"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помилка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gagal"
+          }
         }
       }
     },
@@ -6435,6 +6927,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kezdeti lépések"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Початок роботи"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bermula"
           }
         }
       }
@@ -6590,6 +7094,18 @@
             "state": "translated",
             "value": "Arany támogató"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Золотий прихильник"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penyokong Emas"
+          }
         }
       }
     },
@@ -6744,6 +7260,18 @@
             "state": "translated",
             "value": "Súgó"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Довідка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bantuan"
+          }
         }
       }
     },
@@ -6897,6 +7425,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Milyen gyakran fordul elő a probléma"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Як часто виникає проблема"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kekerapan masalah berlaku"
           }
         }
       }
@@ -7070,6 +7610,18 @@
             "state": "translated",
             "value": "Kezdje írásos leírással: foglalja össze a problémát, adja meg a reprodukálás lépéseit, valamint hogy mit várt és mi történt valójában. A valódi neve nem szükséges."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Почніть із письмового опису: підсумуйте проблему, наведіть кроки для відтворення та поясніть, чого ви очікували і що сталося насправді. Ваше справжнє ім’я не потрібне."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mulakan dengan penerangan bertulis: ringkaskan masalah, berikan langkah untuk menghasilkannya semula, dan jelaskan perkara yang dijangkakan serta yang sebenarnya berlaku. Nama sebenar anda tidak diperlukan."
+          }
         }
       }
     },
@@ -7224,6 +7776,18 @@
             "state": "translated",
             "value": "Foglalja bele a jelentésbe"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Додайте до звіту"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sertakan dalam laporan anda"
+          }
         }
       }
     },
@@ -7372,6 +7936,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Koyomi támogató"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прихильник Koyomi"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penyokong Koyomi"
           }
         }
       }
@@ -7527,6 +8103,18 @@
             "state": "translated",
             "value": "Elmúlt 24 óra"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Останні 24 години"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24 jam terakhir"
+          }
         }
       }
     },
@@ -7680,6 +8268,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Licenc"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ліцензія"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesen"
           }
         }
       }
@@ -7835,6 +8435,18 @@
             "state": "translated",
             "value": "Naplók betöltése…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантаження журналів…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memuatkan log…"
+          }
         }
       }
     },
@@ -7983,6 +8595,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Helyi tárhely"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Локальне сховище"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storan setempat"
           }
         }
       }
@@ -8156,6 +8780,18 @@
             "state": "translated",
             "value": "Válassza ki a címzettet és hogy elküldi-e. Ellenőrizze a szöveget és a csatolt képeket. A támogatási üzenetek összekapcsolhatók az ügyével; a megosztás nem teszi őket névtelenné."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виберіть одержувача та вирішіть, чи надсилати дані. Перевірте текст і додані зображення. Повідомлення підтримки можуть бути пов’язані з вашим зверненням; надсилання не робить їх анонімними."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih penerima dan sama ada mahu menghantar. Semak teks dan sebarang imej yang ditambah. Mesej sokongan mungkin dikaitkan dengan kes anda; perkongsian tidak menjadikannya tanpa nama."
+          }
         }
       }
     },
@@ -8328,6 +8964,18 @@
             "state": "translated",
             "value": "Generált mezők: alkalmazás- és OS-verziók, eseménytípusok, időbélyegek, darabszámok és feldolgozási idők."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Згенеровані поля: версії додатка та ОС, типи подій, часові мітки, лічильники та тривалість обробки."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medan yang dijana: versi aplikasi dan OS, jenis acara, cap masa, kiraan dan tempoh pemprosesan."
+          }
         }
       }
     },
@@ -8481,6 +9129,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A 24 óránál régebbi naplók automatikusan törlődnek."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнали, старші за 24 години, видаляються автоматично."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log yang lebih lama daripada 24 jam dipadamkan secara automatik."
           }
         }
       }
@@ -8636,6 +9296,18 @@
             "state": "translated",
             "value": "Találatok"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Збіги"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padanan"
+          }
         }
       }
     },
@@ -8790,6 +9462,18 @@
             "state": "translated",
             "value": "MihirakiPDFViewer naplók"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнали MihirakiPDFViewer"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log Aplikasi MihirakiPDFViewer"
+          }
         }
       }
     },
@@ -8938,6 +9622,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modell"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Модель"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
           }
         }
       }
@@ -9105,6 +9801,18 @@
             "state": "translated",
             "value": "Modellazonosító"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ідентифікатор моделі"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengecam model"
+          }
         }
       }
     },
@@ -9270,6 +9978,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modellazonosító: %@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ідентифікатор моделі: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengecam model: %@"
           }
         }
       }
@@ -9437,6 +10157,18 @@
             "state": "translated",
             "value": "Modellnév"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Назва моделі"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nama model"
+          }
         }
       }
     },
@@ -9603,6 +10335,18 @@
             "state": "translated",
             "value": "Modellnév: %@"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Назва моделі: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nama model: %@"
+          }
         }
       }
     },
@@ -9751,6 +10495,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modell: %@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Модель: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model: %@"
           }
         }
       }
@@ -9906,6 +10662,18 @@
             "state": "translated",
             "value": "Név"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Назва"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nama"
+          }
         }
       }
     },
@@ -10059,6 +10827,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Még nincsenek jelvények"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ще немає значків"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum Ada Lencana"
           }
         }
       }
@@ -10220,6 +11000,18 @@
             "state": "translated",
             "value": "Nincs tartalomjegyzék"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає змісту"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada Jadual Kandungan"
+          }
         }
       }
     },
@@ -10373,6 +11165,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nincsenek naplók"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає журналів"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada log"
           }
         }
       }
@@ -10546,6 +11350,18 @@
             "state": "translated",
             "value": "Generált mezők: alkalmazás- és OS-verziók, eseménytípusok, időbélyegek, darabszámok és feldolgozási idők."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Згенеровані поля: версії додатка та ОС, типи подій, часові мітки, лічильники та тривалість обробки."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medan yang dijana: versi aplikasi dan OS, jenis acara, cap masa, kiraan dan tempoh pemprosesan."
+          }
         }
       }
     },
@@ -10699,6 +11515,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nem elérhető"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недоступно"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak tersedia"
           }
         }
       }
@@ -10854,6 +11682,18 @@
             "state": "translated",
             "value": "OS verzió"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія ОС"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi OS"
+          }
         }
       }
     },
@@ -11007,6 +11847,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "OS verzió: %@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія ОС: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi OS: %@"
           }
         }
       }
@@ -11167,6 +12019,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "OS verzió: %1$@ %2$@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія ОС: %1$@ %2$@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi OS: %1$@ %2$@"
           }
         }
       }
@@ -11340,6 +12204,18 @@
             "state": "translated",
             "value": "Nyilvános hibajelentés (GitHub Issues)"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Публічний звіт про помилку (GitHub Issues)"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laporan pepijat awam (GitHub Issues)"
+          }
         }
       }
     },
@@ -11493,6 +12369,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nyílt forráskódú licenc"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ліцензія відкритого коду"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesen Sumber Terbuka"
           }
         }
       }
@@ -11648,6 +12536,18 @@
             "state": "translated",
             "value": "PDF renderelés"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рендеринг PDF"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pemaparan PDF"
+          }
         }
       }
     },
@@ -11801,6 +12701,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Oldal"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сторінка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halaman"
           }
         }
       }
@@ -11956,6 +12868,18 @@
             "state": "translated",
             "value": "Oldalak"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сторінки"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halaman"
+          }
         }
       }
     },
@@ -12110,6 +13034,18 @@
             "state": "translated",
             "value": "Sikeres"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пройдено"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lulus"
+          }
         }
       }
     },
@@ -12263,6 +13199,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adatvédelem"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Конфіденційність"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privasi"
           }
         }
       }
@@ -12429,6 +13377,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adatvédelmi irányelvek"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Політика конфіденційності"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dasar Privasi"
           }
         }
       }
@@ -12602,6 +13562,18 @@
             "state": "translated",
             "value": "Privát megkeresés (e-mail)"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приватні звернення (ел. пошта)"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pertanyaan peribadi (e-mel)"
+          }
         }
       }
     },
@@ -12756,6 +13728,18 @@
             "state": "translated",
             "value": "Védje személyes adatait"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Захистіть свою конфіденційність"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lindungi privasi anda"
+          }
         }
       }
     },
@@ -12909,6 +13893,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Frissítés"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оновити"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muat Semula"
           }
         }
       }
@@ -13082,6 +14078,18 @@
             "state": "translated",
             "value": "Probléma bejelentése"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повідомити про проблему"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laporkan Masalah"
+          }
         }
       }
     },
@@ -13235,6 +14243,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eredmény: %@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Результат: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keputusan: %@"
           }
         }
       }
@@ -13390,6 +14410,18 @@
             "state": "translated",
             "value": "Eredmények"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Результати"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keputusan"
+          }
         }
       }
     },
@@ -13544,6 +14576,18 @@
             "state": "translated",
             "value": "Megőrzés: 24 óra"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зберігання: 24 години"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penyimpanan: 24 jam"
+          }
         }
       }
     },
@@ -13692,6 +14736,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Futtasson helyi ellenőrzéseket, tekintse meg az adatvédelmi szempontból biztonságos naplókat, és készítsen elő adatokat hibajelentéshez a Diagnosztika képernyőn."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виконуйте перевірки на пристрої, переглядайте безпечні журнали та готуйте дані для звіту про проблему на екрані Діагностика."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jalankan semakan pada peranti, semak log selamat privasi dan sediakan maklumat untuk laporan masalah daripada skrin Diagnostik."
           }
         }
       }
@@ -13847,6 +14903,18 @@
             "state": "translated",
             "value": "Tesztek újrafuttatása"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запустити тести знову"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jalankan ujian semula"
+          }
         }
       }
     },
@@ -14000,6 +15068,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tesztek futtatása ezen az eszközön"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запустити тести на цьому пристрої"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jalankan ujian pada peranti ini"
           }
         }
       }
@@ -14155,6 +15235,18 @@
             "state": "translated",
             "value": "Tesztek futtatása…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виконання тестів…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menjalankan ujian…"
+          }
         }
       }
     },
@@ -14308,6 +15400,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Beállítási útmutató"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Посібник із налаштувань"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panduan Tetapan"
           }
         }
       }
@@ -14463,6 +15567,18 @@
             "state": "translated",
             "value": "Megosztás"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поділитися"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kongsi"
+          }
         }
       }
     },
@@ -14616,6 +15732,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ezüst támogató"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Срібний прихильник"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penyokong Perak"
           }
         }
       }
@@ -14771,6 +15899,18 @@
             "state": "translated",
             "value": "Néhány teszt sikertelen volt."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Деякі тести не пройдено."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beberapa ujian gagal."
+          }
         }
       }
     },
@@ -14924,6 +16064,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A problémát reprodukáló lépések"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кроки для відтворення проблеми"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langkah yang menghasilkan semula masalah"
           }
         }
       }
@@ -15079,6 +16231,18 @@
             "state": "translated",
             "value": "Fejlesztő támogatása"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підтримати розробника"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sokong Pembangun"
+          }
         }
       }
     },
@@ -15233,6 +16397,18 @@
             "state": "translated",
             "value": "Támogassa a fejlesztőt támogatói jelvény feloldásához."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підтримайте розробника, щоб розблокувати значок прихильника."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sokong pembangun untuk membuka kunci lencana penyokong."
+          }
         }
       }
     },
@@ -15386,6 +16562,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Támogatói jelvények"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значки прихильника"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lencana Penyokong"
           }
         }
       }
@@ -15547,6 +16735,18 @@
             "state": "translated",
             "value": "Tartalomjegyzék"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зміст"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jadual Kandungan"
+          }
         }
       }
     },
@@ -15700,6 +16900,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Teszt dátuma"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дата тесту"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarikh ujian"
           }
         }
       }
@@ -15855,6 +17067,18 @@
             "state": "translated",
             "value": "Teszt dátuma: %@"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дата тесту: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarikh ujian: %@"
+          }
         }
       }
     },
@@ -16008,6 +17232,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Teszt adatai"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інформація про тест"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maklumat ujian"
           }
         }
       }
@@ -16181,6 +17417,18 @@
             "state": "translated",
             "value": "A megosztott eredmények tartalmazzák az alkalmazás- és OS-verziót, az eszközmodell nevét, a memóriát, a teszt dátumát és az ellenőrzések eredményét. Válassza ki a címzettet és hogy elküldi-e. Ellenőrizze a szöveget és képeket; a támogatási üzenetek összekapcsolhatók az ügyével."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спільні результати містять версії додатка та ОС, модель пристрою, пам’ять, дату тесту та результати перевірок. Виберіть одержувача та вирішіть, чи надсилати. Перевірте доданий текст і зображення; повідомлення підтримки можуть бути пов’язані з вашим зверненням."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keputusan yang dikongsi mengandungi versi aplikasi dan OS, model peranti, memori, tarikh ujian dan keputusan semakan. Pilih penerima dan sama ada mahu menghantar. Semak teks atau imej yang ditambah; mesej sokongan mungkin dikaitkan dengan kes anda."
+          }
         }
       }
     },
@@ -16335,6 +17583,18 @@
             "state": "translated",
             "value": "Az alkalmazás verziója nem olvasható ki."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося прочитати версію додатка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi aplikasi tidak dapat dibaca."
+          }
         }
       }
     },
@@ -16488,6 +17748,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A létrehozott PDF nem olvasható be."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося прочитати створений PDF."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF yang dijana tidak dapat dibaca."
           }
         }
       }
@@ -16654,6 +17926,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Az adatvédelmi irányelvek a Beállításokból és az Alkalmazás adataiból PDF megnyitása vagy vásárlás nélkül is elérhetők."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Політика конфіденційності доступна в Налаштуваннях та Інформації про додаток без відкриття PDF чи здійснення покупки."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dasar privasi tersedia daripada Tetapan dan Maklumat Aplikasi tanpa membuka PDF atau membuat pembelian."
           }
         }
       }
@@ -16827,6 +18111,18 @@
             "state": "translated",
             "value": "A gyorsítótár nem ellenőrizhető."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося перевірити кеш-сховище."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storan cache tidak dapat disemak."
+          }
         }
       }
     },
@@ -16980,6 +18276,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nincsenek naplók az elmúlt 24 órából."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає журналів за останні 24 години."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada log daripada 24 jam terakhir."
           }
         }
       }
@@ -17141,6 +18449,18 @@
             "state": "translated",
             "value": "Ez a PDF nem tartalmaz tartalomjegyzéket."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Цей PDF не містить інформації про зміст."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF ini tidak mengandungi maklumat jadual kandungan."
+          }
         }
       }
     },
@@ -17295,6 +18615,18 @@
             "state": "translated",
             "value": "Összes memória"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усього пам’яті"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jumlah memori"
+          }
         }
       }
     },
@@ -17448,6 +18780,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Összes memória: %@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усього пам’яті: %@"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jumlah memori: %@"
           }
         }
       }
@@ -17621,6 +18965,18 @@
             "state": "translated",
             "value": "Normál mód"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стандартний"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mod Piawai"
+          }
         }
       }
     },
@@ -17793,6 +19149,18 @@
             "state": "translated",
             "value": "Kompatibilis"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сумісність"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mod Keserasian"
+          }
         }
       }
     },
@@ -17940,6 +19308,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Névtelen"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Без назви"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanpa Tajuk"
           }
         }
       }
@@ -18095,6 +19475,18 @@
             "state": "translated",
             "value": "Verzió"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi"
+          }
         }
       }
     },
@@ -18248,6 +19640,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alkalmazásnaplók megtekintése"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переглянути журнали додатка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat log aplikasi"
           }
         }
       }
@@ -18403,6 +19807,18 @@
             "state": "translated",
             "value": "Mit várt és mi történt valójában"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чого ви очікували і що сталося насправді"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perkara yang dijangkakan dan yang sebenarnya berlaku"
+          }
         }
       }
     },
@@ -18556,6 +19972,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alkalmazásverzió, OS-verzió, eszköz és a kapcsolódó nézeti beállítások"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія додатка, версія ОС, пристрій і відповідні налаштування перегляду"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi aplikasi, versi OS, peranti dan tetapan paparan berkaitan"
           }
         }
       }
@@ -18729,6 +20157,18 @@
             "state": "translated",
             "value": "Az alternatív alkalmazásikonok ebben a környezetben nem támogatottak."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Альтернативні іконки додатка не підтримуються в цьому середовищі."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon aplikasi alternatif tidak disokong dalam persekitaran ini."
+          }
         }
       }
     },
@@ -18900,6 +20340,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Az alkalmazásikon módosítása sikertelen."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося змінити іконку додатка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat menukar ikon aplikasi."
           }
         }
       }
@@ -19074,6 +20526,18 @@
             "state": "translated",
             "value": "Alkalmazás adatai"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Про додаток"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info Aplikasi"
+          }
         }
       }
     },
@@ -19234,6 +20698,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alkalmazásnaplók"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнали додатка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log Aplikasi"
           }
         }
       }
@@ -19408,6 +20884,18 @@
             "state": "translated",
             "value": "Mihiraki: Kétoldalas PDF"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: PDF-читалка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Pembaca PDF 2 Hal."
+          }
         }
       }
     },
@@ -19580,6 +21068,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alkalmazás neve"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Назва додатка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nama Aplikasi"
           }
         }
       }
@@ -19755,6 +21255,18 @@
             "state": "translated",
             "value": "Jelvény részleteinek megtekintése"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переглянути деталі значка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat butiran lencana"
+          }
         }
       }
     },
@@ -19927,6 +21439,18 @@
             "state": "translated",
             "value": "Mégse"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скасувати"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batal"
+          }
         }
       }
     },
@@ -20098,6 +21622,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ikon módosítása"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Змінити іконку"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tukar Ikon"
           }
         }
       }
@@ -20272,6 +21808,18 @@
             "state": "translated",
             "value": "Bezárás"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрити"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutup"
+          }
         }
       }
     },
@@ -20441,6 +21989,18 @@
           }
         },
         "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Takuma Yamada"
+          }
+        },
+        "ms": {
           "stringUnit": {
             "state": "translated",
             "value": "© 2026 Takuma Yamada"
@@ -20618,6 +22178,18 @@
             "state": "translated",
             "value": "Szerzői jog"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Авторське право"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hak Cipta"
+          }
         }
       }
     },
@@ -20789,6 +22361,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Borítólap beállítása"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Налаштування обкладинки"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetapan Muka Depan"
           }
         }
       }
@@ -20962,6 +22546,18 @@
             "state": "translated",
             "value": "Támogatása segít az alkalmazás folyamatos frissítésében. Minden funkció vásárlás nélkül is használható."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваша підтримка допомагає оновлювати додаток. Усі функції доступні без покупок."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sokongan anda membantu memastikan aplikasi sentiasa dikemas kini. Anda boleh menggunakan semua ciri tanpa membuat pembelian."
+          }
         }
       }
     },
@@ -21134,6 +22730,18 @@
             "state": "translated",
             "value": "Fejlesztő támogatása"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підтримати розробника"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sokong Pembangun"
+          }
         }
       }
     },
@@ -21288,6 +22896,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eszköztesztelés"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тестування пристрою"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ujian Peranti"
           }
         }
       }
@@ -21462,6 +23082,18 @@
             "state": "translated",
             "value": "Balról jobbra"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зліва направо"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiri ke Kanan"
+          }
         }
       }
     },
@@ -21634,6 +23266,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Jobbról balra"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Справа наліво"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanan ke Kiri"
           }
         }
       }
@@ -21808,6 +23452,18 @@
             "state": "translated",
             "value": "Megjelenítési beállítások"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Налаштування відображення"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetapan Paparan"
+          }
         }
       }
     },
@@ -21981,6 +23637,18 @@
             "state": "translated",
             "value": "Dokumentum adatai"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Про документ"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info Dokumen"
+          }
         }
       }
     },
@@ -22141,6 +23809,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Promóciós kód megadása"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ввести промокод"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masukkan Kod Promosi"
           }
         }
       }
@@ -22315,6 +23995,18 @@
             "state": "translated",
             "value": "Hiba"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помилка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ralat"
+          }
         }
       }
     },
@@ -22488,6 +24180,18 @@
             "state": "translated",
             "value": "Hiba történt."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сталася помилка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ralat telah berlaku."
+          }
         }
       }
     },
@@ -22660,6 +24364,18 @@
             "state": "translated",
             "value": "Hiba"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помилка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ralat"
+          }
         }
       }
     },
@@ -22820,6 +24536,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ugrás a támogatás képernyőre"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перейти до екрана підтримки"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pergi ke Skrin Sokongan"
           }
         }
       }
@@ -22993,6 +24721,18 @@
             "state": "translated",
             "value": "Válassza ki a címzettet és hogy elküldi-e. Ellenőrizze a szöveget és a csatolt képeket. A támogatási üzenetek összekapcsolhatók az ügyével; a megosztás nem teszi őket névtelenné."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виберіть одержувача та вирішіть, чи надсилати дані. Перевірте текст і додані зображення. Повідомлення підтримки можуть бути пов’язані з вашим зверненням; надсилання не робить їх анонімними."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih penerima dan sama ada mahu menghantar. Semak teks dan sebarang imej yang ditambah. Mesej sokongan mungkin dikaitkan dengan kes anda; perkongsian tidak menjadikannya tanpa nama."
+          }
         }
       }
     },
@@ -23164,6 +24904,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nyissa meg a Probléma bejelentése menüpontot a Súgóból ugyanezekért az útmutatásokért. Kezdje szöveggel; használja a nyilvános GitHub Issues oldalt vagy a privát e-mailt. Képernyőképeket csak privát e-mailben fogadunk, ha a szöveg nem elég. Valódi név nem szükséges. Küldés előtt ellenőrizze a diagnosztikát, a naplókat és a címzettet."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрийте «Повідомити про проблему» з Довідки для тих самих інструкцій. Почніть із тексту; використовуйте публічні GitHub Issues або приватну ел. пошту. Знімки екрана приймаються лише приватною поштою, коли тексту недостатньо. Справжнє ім’я не потрібне. Перевірте діагностику, журнали та одержувача перед надсиланням."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Laporkan Masalah daripada Bantuan untuk arahan pelaporan yang sama. Mulakan dengan teks; gunakan GitHub Issues awam atau e-mel peribadi. Tangkapan skrin hanya diterima melalui e-mel peribadi apabila teks tidak mencukupi. Nama sebenar anda tidak diperlukan. Semak diagnostik, log dan penerima sebelum menghantar."
           }
         }
       }
@@ -23338,6 +25090,18 @@
             "state": "translated",
             "value": "Használja az eszközön futó diagnosztikai eszközöket, és tekintse át az adatvédelmi információkat az eredmények megosztása előtt."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовуйте локальні інструменти діагностики та переглядайте інформацію про конфіденційність перед надсиланням результатів."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gunakan alat diagnostik pada peranti dan semak maklumat privasi sebelum berkongsi keputusan."
+          }
         }
       }
     },
@@ -23510,6 +25274,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A menü elrendezési beállításaival válthat az egyoldalas és a kétoldalas nézet között."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовуйте параметри макета в меню для перемикання між односторінковим і двосторінковим переглядом."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gunakan pilihan susun atur dalam menu untuk bertukar antara paparan satu halaman dan dua halaman."
           }
         }
       }
@@ -23684,6 +25460,18 @@
             "state": "translated",
             "value": "Elrendezés"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Макет"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susun Atur"
+          }
         }
       }
     },
@@ -23856,6 +25644,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Koppintson a képernyőre az eszköztár és a csúszka megjelenítéséhez vagy elrejtéséhez."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Торкніться екрана, щоб показати або приховати панель інструментів і повзунок."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketik skrin untuk menogol keterlihatan bar alat dan gelangsar."
           }
         }
       }
@@ -24030,6 +25830,18 @@
             "state": "translated",
             "value": "Menü"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Меню"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu"
+          }
         }
       }
     },
@@ -24202,6 +26014,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lapozzon ujjhúzással vagy a csúszkával."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перемикайте сторінки свайпом або за допомогою повзунка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tukar halaman dengan meleret atau menggunakan gelangsar."
           }
         }
       }
@@ -24376,6 +26200,18 @@
             "state": "translated",
             "value": "Lapozás"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Навігація сторінками"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigasi Halaman"
+          }
         }
       }
     },
@@ -24548,6 +26384,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A fájlválasztóval válasszon ki egy PDF-fájlt az eszközéről vagy az iCloud Drive-ról."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовуйте вибір файлів, щоб обрати PDF із пристрою або iCloud Drive."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gunakan pemilih fail untuk memilih fail PDF daripada peranti anda atau iCloud Drive."
           }
         }
       }
@@ -24722,6 +26570,18 @@
             "state": "translated",
             "value": "PDF megnyitása"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрити PDF"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka PDF"
+          }
         }
       }
     },
@@ -24894,6 +26754,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Böngésszen a minta-PDF-ek között nyelv szerint, töltsön le egyet erre az eszközre, nyissa meg az olvasóban, vagy törölje a helyi másolatot, ha már nincs rá szüksége. Mobiladat-használat esetén a letöltés megerősítést kér. A mintalista megnyitásakor az alkalmazás ellenőrzi a GitHubon a legújabb katalógus JSON-t. Hiba esetén az utolsó érvényes mentett listát vagy a beépített listát használja. PDF-fájlok csak akkor töltődnek le, ha Ön elindítja. A katalóguskérés a raw.githubusercontent.com, a PDF-letöltés a GitHub Releases felé történik; ezek a szolgáltatások megkaphatják az IP-címét és a kérés adatait."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переглядайте зразки PDF за мовою, завантажуйте їх на пристрій, відкривайте в читалці або видаляйте локальну копію, коли вона більше не потрібна. Завантаження через мобільні дані потребує підтвердження. Під час відкриття списку зразків додаток перевіряє GitHub на наявність найновішого каталогу JSON. У разі помилки використовується останній збережений або вбудований список. PDF-файли завантажуються лише за вашим вибором. Запит каталогу звертається до raw.githubusercontent.com; завантаження PDF — до GitHub Releases. Ці сервіси можуть отримувати вашу IP-адресу та дані запиту."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semak imbas sampel PDF mengikut bahasa, muat turun satu ke peranti ini, buka dalam pemapar, atau padam salinan setempat apabila tidak lagi diperlukan. Muat turun melalui data mudah alih meminta pengesahan. Apabila anda membuka senarai sampel, aplikasi menyemak GitHub untuk JSON katalog terkini. Jika kemas kini gagal, ia menggunakan senarai tersimpan sah terakhir atau senarai terbina. Fail PDF hanya dimuat turun apabila anda memilih untuk memuat turun. Permintaan katalog menghubungi raw.githubusercontent.com; muat turun PDF menghubungi GitHub Releases. Perkhidmatan ini mungkin menerima alamat IP dan maklumat permintaan anda."
           }
         }
       }
@@ -25068,6 +26940,18 @@
             "state": "translated",
             "value": "Írjon szöveget a keresősávba a PDF tartalmában való kereséshez."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введіть текст у поле пошуку, щоб знайти потрібний фрагмент у PDF."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masukkan teks ke dalam bar carian untuk mencari kandungan khusus dalam PDF."
+          }
         }
       }
     },
@@ -25240,6 +27124,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keresés"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пошук"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carian"
           }
         }
       }
@@ -25414,6 +27310,18 @@
             "state": "translated",
             "value": "Megjeleníti az alkalmazás verzióját, a buildszámot, a licencet, a támogatói jelvényeket és a támogatási lehetőségeket."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показує версію додатка, номер збірки, ліцензію, значки прихильника та параметри підтримки."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menunjukkan versi aplikasi, nombor binaan, lesen, lencana penyokong dan pilihan sokongan."
+          }
         }
       }
     },
@@ -25585,6 +27493,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Az elmúlt 24 óra legfeljebb 2000 bejegyzését mutatja, olvasáskor vagy rögzítéskor ritkítva. A megosztott naplók alkalmazás- és OS-verziót, eseménytípusokat, időbélyegeket, darabszámokat és időtartamokat tartalmaznak. Válassza ki a címzettet és hogy elküldi-e."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показує до 2000 записів за останні 24 години, очищаючи старі під час читання чи запису. Спільні журнали містять версії додатка й ОС, типи подій, часові мітки, лічильники та тривалість. Виберіть одержувача та вирішіть, чи надсилати."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menunjukkan sehingga 2,000 entri daripada 24 jam terakhir, dipangkas semasa dibaca atau direkodkan. Log yang dikongsi mengandungi versi aplikasi dan OS, jenis acara, cap masa, kiraan dan tempoh. Pilih penerima dan sama ada mahu menghantar."
           }
         }
       }
@@ -25759,6 +27679,18 @@
             "state": "translated",
             "value": "Kétoldalas nézetben az első oldalt külön borítóként jeleníti meg."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показує першу сторінку окремо як обкладинку в двосторінковому режимі."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memaparkan halaman pertama secara berasingan sebagai muka depan dalam paparan dua halaman."
+          }
         }
       }
     },
@@ -25931,6 +27863,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Beállítja a borítólap elhelyezését az egyes olvasási irányokhoz."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Визначає розташування обкладинки для кожного напрямку читання."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memilih cara halaman muka depan diletakkan bagi setiap arah bacaan."
           }
         }
       }
@@ -26105,6 +28049,18 @@
             "state": "translated",
             "value": "Megnyitja az opcionális támogatás kiválasztó képernyőt."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкриває екран добровільної підтримки розробника."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka skrin pilihan tip sukarela."
+          }
         }
       }
     },
@@ -26276,6 +28232,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Az eszköztesztek az alkalmazás, eszköz, memória, tárhely és PDF ellenőrzéseit mutatják. A megosztott eredmények nem tartalmazzák az elérhető tárhelyet és annak hatását az összeredményre. Válassza ki a címzettet és hogy elküldi-e."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тести пристрою перевіряють додаток, пристрій, пам’ять, сховище та PDF. Спільні результати не включають доступне сховище та його вплив на загальний результат. Виберіть одержувача та вирішіть, чи надсилати."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ujian peranti menunjukkan semakan aplikasi, peranti, memori, storan dan PDF. Keputusan yang dikongsi mengecualikan storan tersedia dan kesannya pada keputusan keseluruhan. Pilih penerima dan sama ada mahu menghantar."
           }
         }
       }
@@ -26450,6 +28418,18 @@
             "state": "translated",
             "value": "Megnyitja az eszközteszteket, az alkalmazásnaplókat és a hibajelentő eszközöket."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкриває тести пристрою, журнали додатка та інструменти звітування про проблеми."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka ujian peranti, log aplikasi dan alat pelaporan masalah."
+          }
         }
       }
     },
@@ -26622,6 +28602,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Megjeleníti a megnyitott PDF metaadatait, oldalszámát, oldalelrendezését és olvasási irányát."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показує метадані, кількість сторінок, макет сторінок і напрямок читання відкритого PDF."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menunjukkan metadata, bilangan halaman, susun atur halaman dan arah bacaan bagi PDF yang dibuka."
           }
         }
       }
@@ -26796,6 +28788,18 @@
             "state": "translated",
             "value": "Megnyitja ezt a súgóképernyőt."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкриває цей екран довідки."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka skrin bantuan ini."
+          }
         }
       }
     },
@@ -26969,6 +28973,18 @@
             "state": "translated",
             "value": "Nagyobb felbontásban jeleníti meg a PDF-oldalakat."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рендерить сторінки PDF у вищій роздільній здатності."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memaparkan halaman PDF pada resolusi lebih tinggi."
+          }
         }
       }
     },
@@ -27140,6 +29156,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A Bronz, Ezüst és Arany ikonok opcionális vásárlások. A jogosult kódok és meglévő vásárlások a Támogatás menüben válthatók be vagy állíthatók vissza. A Koyomi ezen az eszközön 2027. december 31-ig (JST) ingyenesen biztosított, meglévő felhasználóknak is. A jogosultság helyben mentésre kerül és a határidő után is megmarad. Nem igényel vásárlást vagy fiókellenőrzést. A Vásárlások visszaállítása a StoreKit-jogokat állítja vissza, de a határidő után elveszett helyi ingyenes jogosultságot nem tudja visszaállítani."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Іконки Бронза, Срібло та Золото є необов’язковими покупками. Відповідні коди й наявні покупки можна активувати або відновити в розділі Підтримка. Koyomi надається безкоштовно на цьому пристрої до 31 грудня 2027 року (JST), зокрема для наявних користувачів. Право зберігається локально й залишається після завершення строку. Покупка чи перевірка облікового запису не потрібні. «Відновити покупки» відновлює права StoreKit, але не може відновити втрачене локальне безкоштовне право після строку."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon Gangsa, Perak dan Emas ialah pembelian pilihan. Kod yang layak dan pembelian sedia ada boleh ditebus atau dipulihkan dalam Sokongan. Koyomi diberikan secara percuma pada peranti ini sehingga 31 Disember 2027 JST, termasuk untuk pengguna sedia ada. Pemberian disimpan secara setempat dan kekal selepas tarikh akhir. Tiada pembelian atau semakan akaun diperlukan. Pulihkan Pembelian memulihkan hak StoreKit sedia ada, tetapi tidak dapat memulihkan pemberian percuma setempat yang hilang selepas tarikh akhir."
           }
         }
       }
@@ -27314,6 +29342,18 @@
             "state": "translated",
             "value": "Visszaállítja az alkalmazás beállításait és bezárja az aktuális dokumentumot."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скидає налаштування додатка та закриває поточний документ."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menetapkan semula tetapan aplikasi dan menutup dokumen semasa."
+          }
         }
       }
     },
@@ -27486,6 +29526,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kiválasztja, hogy az oldalak balról jobbra vagy jobbról balra haladjanak."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вибирає напрямок перегортання сторінок: зліва направо або справа наліво."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memilih sama ada halaman bergerak dari kiri ke kanan atau kanan ke kiri."
           }
         }
       }
@@ -27660,6 +29712,18 @@
             "state": "translated",
             "value": "Szabályozza a szöveg és a vonalak élesítésének erősségét."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Регулює рівень чіткості тексту й ліній."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melaraskan tahap ketajaman teks dan garisan."
+          }
         }
       }
     },
@@ -27831,6 +29895,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Álló tájolású olvasási területen egyszerre egy oldalt jelenít meg, széles iPad-elrendezésben is. Kapcsolja ki, ha álló módban is meg szeretné tartani a kétoldalas nézetet."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показує по одній сторінці у вертикальній орієнтації, включно із широкими макетами iPad. Вимкніть цю опцію, щоб зберегти двосторінковий режим у портретній орієнтації."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memaparkan satu halaman pada satu masa dalam kawasan bacaan potret, termasuk susun atur iPad lebar. Matikan pilihan ini untuk mengekalkan tetapan dua halaman dalam mod potret."
           }
         }
       }
@@ -28005,6 +30081,18 @@
             "state": "translated",
             "value": "Két oldalt jelenít meg egymás mellett."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показує дві сторінки поруч."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memaparkan dua halaman bersebelahan."
+          }
         }
       }
     },
@@ -28176,6 +30264,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A Bronz, Ezüst és Arany ikonok opcionális vásárlások. A jogosult kódok és meglévő vásárlások a Támogatás menüben válthatók be vagy állíthatók vissza. A Koyomi ezen az eszközön 2027. december 31-ig (JST) ingyenesen biztosított, meglévő felhasználóknak is. A jogosultság helyben mentésre kerül és a határidő után is megmarad. Nem igényel vásárlást vagy fiókellenőrzést. A Vásárlások visszaállítása a StoreKit-jogokat állítja vissza, de a határidő után elveszett helyi ingyenes jogosultságot nem tudja visszaállítani."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Іконки Бронза, Срібло та Золото є необов’язковими покупками. Відповідні коди й наявні покупки можна активувати або відновити в розділі Підтримка. Koyomi надається безкоштовно на цьому пристрої до 31 грудня 2027 року (JST), зокрема для наявних користувачів. Право зберігається локально й залишається після завершення строку. Покупка чи перевірка облікового запису не потрібні. «Відновити покупки» відновлює права StoreKit, але не може відновити втрачене локальне безкоштовне право після строку."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikon Gangsa, Perak dan Emas ialah pembelian pilihan. Kod yang layak dan pembelian sedia ada boleh ditebus atau dipulihkan dalam Sokongan. Koyomi diberikan secara percuma pada peranti ini sehingga 31 Disember 2027 JST, termasuk untuk pengguna sedia ada. Pemberian disimpan secara setempat dan kekal selepas tarikh akhir. Tiada pembelian atau semakan akaun diperlukan. Pulihkan Pembelian memulihkan hak StoreKit sedia ada, tetapi tidak dapat memulihkan pemberian percuma setempat yang hilang selepas tarikh akhir."
           }
         }
       }
@@ -28350,6 +30450,18 @@
             "state": "translated",
             "value": "A Beállításokban módosíthatja a nézetet, megtekintheti a dokumentum adatait, elérheti a súgót és a diagnosztikát, megnézheti az alkalmazás adatait és támogathatja a fejlesztőt."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "У Налаштуваннях можна змінювати параметри перегляду, переглядати інформацію про документ, відкривати довідку й діагностику, перевіряти дані додатка та підтримувати розробника."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gunakan Tetapan untuk melaraskan paparan, menyemak maklumat dokumen, mengakses bantuan dan diagnostik, melihat maklumat aplikasi dan menyokong pembangun."
+          }
         }
       }
     },
@@ -28522,6 +30634,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Súgó"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Довідка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bantuan"
           }
         }
       }
@@ -28696,6 +30820,18 @@
             "state": "translated",
             "value": "Csíptetéssel nagyíthat vagy kicsinyíthet. Nagyítva tartsa lenyomva és húzza a görgetéshez."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зводьте або розводьте пальці для масштабування. Утримуйте та перетягуйте для прокручування при збільшенні."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cubit untuk zum masuk atau keluar. Tekan lama dan seret untuk menatal semasa dizum masuk."
+          }
         }
       }
     },
@@ -28869,6 +31005,18 @@
             "state": "translated",
             "value": "Nagyítás"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Масштаб"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum"
+          }
         }
       }
     },
@@ -29040,6 +31188,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kiváló minőség"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Висока якість"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kualiti Tinggi"
           }
         }
       }
@@ -29214,6 +31374,18 @@
             "state": "translated",
             "value": "Borítólap mutatása"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показувати обкладинку"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papar Muka Depan"
+          }
         }
       }
     },
@@ -29386,6 +31558,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kétoldalas nézet"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дві сторінки"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paparan Dua Halaman"
           }
         }
       }
@@ -29561,6 +31745,18 @@
             "state": "translated",
             "value": "Koyomi jelvény megszerezve"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок Koyomi отримано"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lencana Koyomi diperoleh"
+          }
         }
       }
     },
@@ -29735,6 +31931,18 @@
             "state": "translated",
             "value": "Az alkalmazás megjelenését ünneplő Koyomi jelvény."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок Koyomi на честь виходу цього додатка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lencana Koyomi bagi memperingati pelancaran aplikasi ini."
+          }
         }
       }
     },
@@ -29906,6 +32114,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Megjelenési Koyomi jelvény"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пам’ятний значок Koyomi"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lencana Peringatan Koyomi"
           }
         }
       }
@@ -30080,6 +32300,18 @@
             "state": "translated",
             "value": "Nyelv"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мова"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bahasa"
+          }
         }
       }
     },
@@ -30252,6 +32484,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nincs betöltött dokumentum"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Документ не завантажено"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada dokumen dimuatkan"
           }
         }
       }
@@ -30426,6 +32670,18 @@
             "state": "translated",
             "value": "Nincs visszaállítható vásárlás."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає покупок для відновлення."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada pembelian tersedia untuk dipulihkan."
+          }
         }
       }
     },
@@ -30599,6 +32855,18 @@
             "state": "translated",
             "value": "Nem elérhető"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недоступно"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak tersedia"
+          }
         }
       }
     },
@@ -30768,6 +33036,18 @@
           }
         },
         "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "ms": {
           "stringUnit": {
             "state": "translated",
             "value": "OK"
@@ -30944,6 +33224,18 @@
             "state": "translated",
             "value": "Opciók"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Параметри"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilihan"
+          }
         }
       }
     },
@@ -31116,6 +33408,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Megszerzett jelvények"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отримані значки"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lencana Dimiliki"
           }
         }
       }
@@ -31290,6 +33594,18 @@
             "state": "translated",
             "value": "Oldalelrendezés"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Макет сторінки"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Susun Atur Halaman"
+          }
         }
       }
     },
@@ -31461,6 +33777,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Oldal"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сторінка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halaman"
           }
         }
       }
@@ -31635,6 +33963,18 @@
             "state": "translated",
             "value": "Szerző"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автор"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengarang"
+          }
         }
       }
     },
@@ -31806,6 +34146,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A PDF-fájl kiválasztása sikertelen."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося вибрати PDF-файл."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat memilih fail PDF."
           }
         }
       }
@@ -31980,6 +34332,18 @@
             "state": "translated",
             "value": "Kulcsszavak"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ключові слова"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kata Kunci"
+          }
         }
       }
     },
@@ -32153,6 +34517,18 @@
             "state": "translated",
             "value": "A PDF-fájl betöltése sikertelen."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося завантажити PDF-файл."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat memuatkan fail PDF."
+          }
         }
       }
     },
@@ -32325,6 +34701,18 @@
             "state": "translated",
             "value": "%1$lld. oldal"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сторінка %1$lld"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halaman %1$lld"
+          }
         }
       }
     },
@@ -32496,6 +34884,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "PDF-oldal"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сторінка PDF"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halaman PDF"
           }
         }
       }
@@ -32670,6 +35070,18 @@
             "state": "translated",
             "value": "Adja meg a PDF felhasználói jelszavát."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введіть пароль користувача для цього PDF."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masukkan kata laluan pengguna untuk PDF ini."
+          }
         }
       }
     },
@@ -32842,6 +35254,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Jelszó szükséges"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потрібен пароль"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kata Laluan Diperlukan"
           }
         }
       }
@@ -33016,6 +35440,18 @@
             "state": "translated",
             "value": "Helytelen jelszó."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неправильний пароль."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kata laluan tidak betul."
+          }
         }
       }
     },
@@ -33188,6 +35624,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Jelszó"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пароль"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kata Laluan"
           }
         }
       }
@@ -33362,6 +35810,18 @@
             "state": "translated",
             "value": "Ez a PDF jelszót igényel."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Цей PDF захищений паролем."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF ini memerlukan kata laluan."
+          }
         }
       }
     },
@@ -33534,6 +35994,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Feloldás"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розблокувати"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Kunci"
           }
         }
       }
@@ -33708,6 +36180,18 @@
             "state": "translated",
             "value": "Alcím"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підзаголовок"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sarikata"
+          }
         }
       }
     },
@@ -33880,6 +36364,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cím"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Назва"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tajuk"
           }
         }
       }
@@ -34054,6 +36550,18 @@
             "state": "translated",
             "value": "PDF-verzió"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія PDF"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi PDF"
+          }
         }
       }
     },
@@ -34225,6 +36733,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Korábban szerzett jelvény"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Раніше отриманий значок"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lencana yang diperoleh sebelum ini"
           }
         }
       }
@@ -34398,6 +36918,18 @@
             "state": "translated",
             "value": "A jogosult Bronz, Ezüst és Arany kódok a Támogatás képernyőn válthatók be. Az új Koyomi jelvényajánlatok elhalasztásra kerültek. A meglévő jelvényvásárlások visszaállíthatók."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відповідні коди Бронза, Срібло та Золото можна активувати в розділі Підтримка. Нові пропозиції значка Koyomi відкладено. Наявні покупки значків можна відновити."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kod Gangsa, Perak dan Emas yang layak boleh ditebus daripada Sokongan. Tawaran lencana Koyomi baharu ditangguhkan. Pembelian lencana sedia ada boleh dipulihkan."
+          }
         }
       }
     },
@@ -34570,6 +37102,18 @@
             "state": "translated",
             "value": "A vásárlás nem fejezhető be."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося завершити покупку."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembelian tidak dapat diselesaikan."
+          }
         }
       }
     },
@@ -34741,6 +37285,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A vásárlás ellenőrzése sikertelen."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося перевірити покупку."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat mengesahkan pembelian."
           }
         }
       }
@@ -34915,6 +37471,18 @@
             "state": "translated",
             "value": "Vásárlásai visszaállításra kerültek."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваші покупки відновлено."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembelian anda telah dipulihkan."
+          }
         }
       }
     },
@@ -35087,6 +37655,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Promóciós kód beváltása"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Активувати промокод"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tebus Kod Promosi"
           }
         }
       }
@@ -35261,6 +37841,18 @@
             "state": "translated",
             "value": "A visszaállítás helyreállítja az alapértelmezett alkalmazásikont. Támogatói ikon újbóli használatához új támogatási vásárlás szükséges."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скидання поверне стандартну іконку додатка. Щоб знову використати іконку прихильника, знадобиться нова покупка підтримки."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetapan semula akan memulihkan ikon aplikasi lalai. Untuk menggunakan ikon penyokong semula, anda perlu membuat pembelian sokongan lain."
+          }
         }
       }
     },
@@ -35434,6 +38026,18 @@
             "state": "translated",
             "value": "Ez visszaállítja a borítólap beállítását és az alkalmazásikont, valamint bezárja az aktuális dokumentumot."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Це скине налаштування обкладинки, іконку додатка та закриє поточний документ."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ini akan menetapkan semula tetapan muka depan, ikon aplikasi dan menutup dokumen semasa."
+          }
         }
       }
     },
@@ -35605,6 +38209,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Visszaállítja a beállításokat?"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скинути налаштування?"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetapkan Semula Tetapan?"
           }
         }
       }
@@ -35779,6 +38395,18 @@
             "state": "translated",
             "value": "Ez visszaállítja a nézeti beállításokat, az alapértelmezett alkalmazásikont, és bezárja az aktuális dokumentumot. A megvásárolt támogatói ikonok továbbra is elérhetők maradnak."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Це скине налаштування перегляду, поверне стандартну іконку додатка та закриє поточний документ. Придбані іконки прихильника залишаться доступними."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ini menetapkan semula tetapan paparan, memulihkan ikon aplikasi lalai dan menutup dokumen semasa. Ikon penyokong yang dibeli kekal tersedia."
+          }
         }
       }
     },
@@ -35952,6 +38580,18 @@
             "state": "translated",
             "value": "Ez visszaállítja az alkalmazás beállításait."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Це скине налаштування додатка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ini akan menetapkan semula tetapan aplikasi."
+          }
         }
       }
     },
@@ -36123,6 +38763,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Visszaállítás"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скинути"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetap Semula"
           }
         }
       }
@@ -36297,6 +38949,18 @@
             "state": "translated",
             "value": "Vásárlások visszaállítása"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відновити покупки"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulihkan Pembelian"
+          }
         }
       }
     },
@@ -36469,6 +39133,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A vásárlások nem állíthatók vissza. Próbálja újra."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося відновити покупки. Спробуйте ще раз."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembelian tidak dapat dipulihkan. Sila cuba lagi."
           }
         }
       }
@@ -36643,6 +39319,18 @@
             "state": "translated",
             "value": "Vásárlások visszaállítása…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відновлення покупок…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memulihkan Pembelian…"
+          }
         }
       }
     },
@@ -36809,6 +39497,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Minta-PDF-ek böngészése"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Переглянути зразки PDF"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semak Imbas Sampel PDF"
           }
         }
       }
@@ -36977,6 +39677,18 @@
             "state": "translated",
             "value": "A minta-PDF-ek listája nem tölthető be."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося завантажити список зразків PDF."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senarai sampel PDF tidak dapat dimuatkan."
+          }
         }
       }
     },
@@ -37143,6 +39855,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ez a PDF %@ méretű. A letöltés mobiladatot használ."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розмір цього PDF: %@. Завантаження використає мобільні дані."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF ini bersaiz %@. Memuat turunnya akan menggunakan data mudah alih."
           }
         }
       }
@@ -37311,6 +40035,18 @@
             "state": "translated",
             "value": "Letöltés mobiladattal?"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажити через мобільні дані?"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muat Turun Guna Data Mudah Alih?"
+          }
         }
       }
     },
@@ -37477,6 +40213,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A letöltött PDF nem felelt meg az integritásellenőrzésnek."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажений PDF не пройшов перевірку цілісності."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF yang dimuat turun gagal semakan integriti."
           }
         }
       }
@@ -37645,6 +40393,18 @@
             "state": "translated",
             "value": "Törlés előtt zárja be ezt a PDF-et."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрийте цей PDF перед видаленням."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutup PDF ini sebelum memadamkannya."
+          }
         }
       }
     },
@@ -37811,6 +40571,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Törlés"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padam"
           }
         }
       }
@@ -37979,6 +40751,18 @@
             "state": "translated",
             "value": "A minta-PDF nem törölhető."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося видалити зразок PDF."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sampel PDF tidak dapat dipadamkan."
+          }
         }
       }
     },
@@ -38145,6 +40929,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Törli a(z) %@ fájlt a Dokumentumokból?"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити %@ з Документів?"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padam %@ daripada Dokumen?"
           }
         }
       }
@@ -38313,6 +41109,18 @@
             "state": "translated",
             "value": "Törli a minta-PDF-et?"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити зразок PDF?"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padam Sampel PDF?"
+          }
         }
       }
     },
@@ -38479,6 +41287,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Törlés…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалення…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memadamkan…"
           }
         }
       }
@@ -38647,6 +41467,18 @@
             "state": "translated",
             "value": "Letöltés"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажити"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muat Turun"
+          }
         }
       }
     },
@@ -38813,6 +41645,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A minta-PDF nem tölthető le."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося завантажити зразок PDF."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sampel PDF tidak dapat dimuat turun."
           }
         }
       }
@@ -38981,6 +41825,18 @@
             "state": "translated",
             "value": "Letöltve"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажено"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimuat turun"
+          }
         }
       }
     },
@@ -39148,6 +42004,18 @@
             "state": "translated",
             "value": "Letöltés…"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантаження…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memuat turun…"
+          }
         }
       }
     },
@@ -39314,6 +42182,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A letöltött fájl nem érvényes PDF."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажений файл не є коректним PDF."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fail yang dimuat turun bukan PDF yang sah."
           }
         }
       }
@@ -39487,6 +42367,18 @@
             "state": "translated",
             "value": "Kínai (hagyományos, Hongkong)"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Китайська (традиційна, Гонконг)"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cina (Tradisional, Hong Kong)"
+          }
         }
       }
     },
@@ -39658,6 +42550,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kínai (egyszerűsített)"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Китайська (спрощена)"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cina (Ringkas)"
           }
         }
       }
@@ -39831,6 +42735,18 @@
             "state": "translated",
             "value": "Kínai (hagyományos)"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Китайська (традиційна)"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cina (Tradisional)"
+          }
         }
       }
     },
@@ -39997,6 +42913,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Összes"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усі"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semua"
           }
         }
       }
@@ -40165,6 +43093,18 @@
             "state": "translated",
             "value": "Nyelv"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мова"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bahasa"
+          }
         }
       }
     },
@@ -40331,6 +43271,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Licenc"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ліцензія"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesen"
           }
         }
       }
@@ -40505,6 +43457,18 @@
             "state": "translated",
             "value": "Minta-PDF-ek"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зразки PDF"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sampel PDF"
+          }
         }
       }
     },
@@ -40671,6 +43635,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Megnyitás"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрити"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka"
           }
         }
       }
@@ -40839,6 +43815,18 @@
             "state": "translated",
             "value": "Koppintson a Megnyitás gombra egy letöltött minta-PDF mellett a megtekintéshez."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Торкніться «Відкрити» біля завантаженого зразка PDF, щоб переглянути його."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketik Buka di sebelah sampel PDF yang dimuat turun untuk melihatnya."
+          }
         }
       }
     },
@@ -41006,6 +43994,18 @@
             "state": "translated",
             "value": "A minta-PDF nem tölthető le a szerverről."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося завантажити зразок PDF із сервера."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sampel PDF tidak dapat dimuat turun daripada pelayan."
+          }
         }
       }
     },
@@ -41160,6 +44160,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Töltsön le minta-PDF-eket a Dokumentumokba, és nyissa meg őket a fájlválasztóval."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажуйте зразки PDF у Документи та відкривайте їх через вибір файлів."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muat turun sampel PDF ke Dokumen dan bukanya dengan pemilih fail."
           }
         }
       }
@@ -41328,6 +44340,18 @@
             "state": "translated",
             "value": "A letöltött fájl mérete érvénytelen."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Некоректний розмір завантаженого файлу."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saiz fail yang dimuat turun tidak sah."
+          }
         }
       }
     },
@@ -41495,6 +44519,18 @@
             "state": "translated",
             "value": "Minta-PDF-ek"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зразки PDF"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sampel PDF"
+          }
         }
       }
     },
@@ -41661,6 +44697,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A minta-PDF letöltési URL-je érvénytelen."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Некоректна URL-адреса завантаження зразка PDF."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL muat turun sampel PDF tidak sah."
           }
         }
       }
@@ -41835,6 +44883,18 @@
             "state": "translated",
             "value": "Olvasási irány"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Напрямок читання"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arah Bacaan"
+          }
         }
       }
     },
@@ -42007,6 +45067,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keresés"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пошук"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carian"
           }
         }
       }
@@ -42181,6 +45253,18 @@
             "state": "translated",
             "value": "Fájl kiválasztása"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вибрати файл"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih Fail"
+          }
         }
       }
     },
@@ -42353,6 +45437,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Válasszon ki egy PDF-fájlt"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виберіть PDF-файл"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sila pilih fail PDF"
           }
         }
       }
@@ -42527,6 +45623,18 @@
             "state": "translated",
             "value": "Beállítások"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Налаштування"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tetapan"
+          }
         }
       }
     },
@@ -42700,6 +45808,18 @@
             "state": "translated",
             "value": "Élesség"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чіткість"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketajaman"
+          }
         }
       }
     },
@@ -42860,6 +45980,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Álló módban egy oldal"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одна сторінка вертикально"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satu Halaman dalam Potret"
           }
         }
       }
@@ -43033,6 +46165,18 @@
             "state": "translated",
             "value": "A támogatási termékek nem tölthetők be. Próbálja később."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося завантажити продукти підтримки. Спробуйте пізніше."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat memuatkan produk tip. Sila cuba lagi nanti."
+          }
         }
       }
     },
@@ -43205,6 +46349,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Megnyitja a támogatás kiválasztó képernyőt."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкриває екран вибору підтримки."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka skrin pilihan tip."
           }
         }
       }
@@ -43380,6 +46536,18 @@
             "state": "translated",
             "value": "Jelvény az alkalmazás fejlesztésének támogatásáért."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значок на знак вдячності за підтримку розробки цього додатка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lencana yang mengiktiraf sokongan anda terhadap pembangunan aplikasi ini."
+          }
         }
       }
     },
@@ -43552,6 +46720,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Használatban"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використовується"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sedang Digunakan"
           }
         }
       }
@@ -43726,6 +46906,18 @@
             "state": "translated",
             "value": "Használat előtt vásárolja meg ezt a támogatói ikont."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Придбайте цю іконку прихильника перед використанням."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beli ikon penyokong ini sebelum menggunakannya."
+          }
         }
       }
     },
@@ -43898,6 +47090,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Minden vásárlás véglegesen feloldja a hozzá tartozó támogatói ikont. Másik eszközön ugyanazzal az Apple-fiókkal állíthatja vissza a vásárlásokat."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кожна покупка назавжди розблоковує відповідну іконку прихильника. Відновлюйте покупки на іншому пристрої з тим самим обліковим записом Apple."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setiap pembelian membuka kunci ikon penyokongnya secara kekal. Pulihkan pembelian pada peranti lain menggunakan Akaun Apple yang sama."
           }
         }
       }
@@ -44072,6 +47276,18 @@
             "state": "translated",
             "value": "Megnyitja a támogatói ikonok áruházát."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкриває магазин іконок прихильника."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka kedai ikon penyokong."
+          }
         }
       }
     },
@@ -44244,6 +47460,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Koppintson a menü megjelenítéséhez"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Торкніться, щоб показати меню"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketik untuk memaparkan menu"
           }
         }
       }
@@ -44418,6 +47646,18 @@
             "state": "translated",
             "value": "Feloldja az arany alkalmazásikont."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розблоковує золоту іконку додатка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka kunci ikon aplikasi emas."
+          }
         }
       }
     },
@@ -44590,6 +47830,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Arany"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Золото"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emas"
           }
         }
       }
@@ -44764,6 +48016,18 @@
             "state": "translated",
             "value": "Feloldja a bronz alkalmazásikont."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розблоковує бронзову іконку додатка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka kunci ikon aplikasi gangsa."
+          }
         }
       }
     },
@@ -44936,6 +48200,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bronz"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бронза"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gangsa"
           }
         }
       }
@@ -45110,6 +48386,18 @@
             "state": "translated",
             "value": "Feloldja az ezüst alkalmazásikont."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розблоковує срібну іконку додатка."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka kunci ikon aplikasi perak."
+          }
         }
       }
     },
@@ -45283,6 +48571,18 @@
             "state": "translated",
             "value": "Ezüst"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Срібло"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perak"
+          }
         }
       }
     },
@@ -45454,6 +48754,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Támogatás"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підтримка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sokongan"
           }
         }
       }
@@ -45627,6 +48939,18 @@
             "state": "translated",
             "value": "Köszönjük a támogatását."
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дякуємо за вашу підтримку."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terima kasih atas sokongan anda."
+          }
         }
       }
     },
@@ -45798,6 +49122,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Köszönjük a támogatását!"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дякуємо за підтримку!"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terima Kasih atas Sokongan Anda!"
           }
         }
       }
@@ -46206,6 +49542,18 @@
             "state": "translated",
             "value": "total_pages"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "total_pages"
+          }
         }
       }
     },
@@ -46379,6 +49727,18 @@
             "state": "translated",
             "value": "Ikon használata"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Використати іконку"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guna Ikon"
+          }
         }
       }
     },
@@ -46551,6 +49911,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Verzió"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Версія"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi"
           }
         }
       }

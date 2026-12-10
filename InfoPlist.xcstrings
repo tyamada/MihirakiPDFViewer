@@ -171,6 +171,18 @@
             "state": "translated",
             "value": "Mihiraki: Kétoldalas PDF"
           }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: PDF-читалка"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mihiraki: Pembaca PDF 2 Hal."
+          }
         }
       }
     },
@@ -340,6 +352,18 @@
           }
         },
         "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MihirakiPDF"
+          }
+        },
+        "ms": {
           "stringUnit": {
             "state": "translated",
             "value": "MihirakiPDF"
