@@ -11,6 +11,7 @@
 // For the full license text, please see the LICENSE file in the root directory.
 //
 
+import StoreKit
 import SwiftUI
 import UniformTypeIdentifiers
 
@@ -38,6 +39,7 @@ public struct MainView: View {
         sessionURL: PDFViewerViewModel.defaultSessionURL, preferences: .standard
     )
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.requestReview) private var requestReview
     @State private var didInitializeDocument = false
 
     @State private var tipManager = TipManager.shared
@@ -51,6 +53,7 @@ public struct MainView: View {
     @State private var scrollDirectionHintToken = UUID()
     @State private var pdfPasswordPrompt = PDFPasswordPromptState()
     private let incomingPDFImporter = IncomingPDFImporter()
+    private let reviewPromptManager = AppReviewPromptManager()
 
     public init() {}
 
@@ -181,6 +184,14 @@ public struct MainView: View {
                 .padding(.top, 8)
             }
         }
+        .onChange(of: viewModel.document == nil) { wasClosed, isClosed in
+            guard !wasClosed && isClosed else { return }
+            let isUITesting = UITestLaunchConfiguration().isRunningUITests
+            if canShowKoyomiGrantNotice,
+               reviewPromptManager.consumeReviewPromptIfEligible(isRunningUITests: isUITesting) {
+                requestReview()
+            }
+        }
         .onChange(of: scenePhase) { _, phase in
             if phase == .active {
                 AppDiagnostics.becameActive()
@@ -283,6 +294,9 @@ public struct MainView: View {
         pdfPasswordPrompt.reset()
         isPDFChromeVisible = false
         showScrollDirectionHint()
+        if !UITestLaunchConfiguration().isRunningUITests {
+            reviewPromptManager.recordSuccessfulDocumentOpen()
+        }
     }
 
     private func presentPDFPasswordPrompt(for url: URL, message: String? = nil) {

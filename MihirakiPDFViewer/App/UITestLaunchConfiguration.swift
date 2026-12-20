@@ -35,6 +35,15 @@ struct UITestLaunchConfiguration {
         arguments.contains(Argument.loadSamplePDF)
     }
 
+    var isRunningUITests: Bool {
+        shouldResetReadingSession
+            || shouldResetRenderingPreferences
+            || shouldLoadSamplePDF
+            || incomingPDFURL != nil
+            || pdfURL != nil
+            || ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
+    }
+
     var incomingPDFURL: URL? {
         fileURL(after: Argument.incomingPDFPath)
     }

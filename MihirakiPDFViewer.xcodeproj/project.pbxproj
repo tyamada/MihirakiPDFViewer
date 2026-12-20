@@ -33,6 +33,7 @@
 		ECAB9B6330329C5100F232B3 /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = ECAB9B6230329C5100F232B3 /* Products.storekit */; };
 		ECEE8D9E307ED9FD00ED7C76 /* IncomingPDFImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECEE8D9D307ED9FD00ED7C76 /* IncomingPDFImporter.swift */; };
 		ECEE8DA0307EDB6200ED7C76 /* ReadingSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECEE8D9F307EDB6200ED7C76 /* ReadingSessionStore.swift */; };
+		ECEE8DA2307EDB6200ED7C76 /* AppReviewPromptManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECEE8DA1307EDB6200ED7C76 /* AppReviewPromptManager.swift */; };
 		ECEE8DA6307EE04500ED7C76 /* SecurityScopedResourceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECEE8DA5307EE04500ED7C76 /* SecurityScopedResourceManager.swift */; };
 		ECEE8DAA307EE2C100ED7C76 /* PDFPageGrouping.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECEE8DA9307EE2C100ED7C76 /* PDFPageGrouping.swift */; };
 		ECEE8DAC307F168A00ED7C76 /* TipSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECEE8DAB307F168A00ED7C76 /* TipSelectionView.swift */; };
@@ -103,6 +104,7 @@
 		ECAB9B6230329C5100F232B3 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
 		ECEE8D9D307ED9FD00ED7C76 /* IncomingPDFImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncomingPDFImporter.swift; sourceTree = "<group>"; };
 		ECEE8D9F307EDB6200ED7C76 /* ReadingSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingSessionStore.swift; sourceTree = "<group>"; };
+		ECEE8DA1307EDB6200ED7C76 /* AppReviewPromptManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppReviewPromptManager.swift; sourceTree = "<group>"; };
 		ECEE8DA5307EE04500ED7C76 /* SecurityScopedResourceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityScopedResourceManager.swift; sourceTree = "<group>"; };
 		ECEE8DA9307EE2C100ED7C76 /* PDFPageGrouping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFPageGrouping.swift; sourceTree = "<group>"; };
 		ECEE8DAB307F168A00ED7C76 /* TipSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipSelectionView.swift; sourceTree = "<group>"; };
@@ -171,6 +173,7 @@
 				EC58BDC130774A960060F37C /* SamplePDFStore.swift */,
 				ECEE8D9D307ED9FD00ED7C76 /* IncomingPDFImporter.swift */,
 				ECEE8D9F307EDB6200ED7C76 /* ReadingSessionStore.swift */,
+				ECEE8DA1307EDB6200ED7C76 /* AppReviewPromptManager.swift */,
 				ECEE8DA5307EE04500ED7C76 /* SecurityScopedResourceManager.swift */,
 				ECEE8DC5307F6AAE00ED7C76 /* DeviceTestRunner.swift */,
 				ECEE8DCF307F702D00ED7C76 /* AppLogExportFormatter.swift */,
@@ -491,6 +494,7 @@
 				ECEE8DBA307F274C00ED7C76 /* PDFEmptyStateView.swift in Sources */,
 				EC245118308024FC006C1AD5 /* PDFOutlineNode.swift in Sources */,
 				ECEE8DA0307EDB6200ED7C76 /* ReadingSessionStore.swift in Sources */,
+				ECEE8DA2307EDB6200ED7C76 /* AppReviewPromptManager.swift in Sources */,
 				ECEE8DCC307F6CB600ED7C76 /* PDFReaderControls.swift in Sources */,
 				EC21F81230317A270062D47C /* TipManager.swift in Sources */,
 				EC58BDC730774AB40060F37C /* SamplePDFListView.swift in Sources */,
