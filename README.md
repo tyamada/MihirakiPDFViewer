@@ -1,4 +1,4 @@
-> **Status (2026-12-14 JST):** **1.1.16 (32)** is approved and available on the App Store in **172 countries and regions** across Asia, North America, Latin America & the Caribbean, the Middle East & Africa, Oceania, and Europe (all App Store territories excluding China mainland, Russia, and Belarus; including all 27 EU member states, Switzerland, Norway, Iceland, and the UK; EU DSA compliance **Active**), supporting **34 languages** in the live release (100% of distinct App Store Connect locales excluding Russian, including Arabic & Hebrew RTL). [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [1.1.16 announcement on X](https://x.com/tyamada22/status/2132321271262416960).
+> **Status (2026-12-23 JST):** **1.1.17 (33)** is approved and available on the App Store in **172 countries and regions** across Asia, North America, Latin America & the Caribbean, the Middle East & Africa, Oceania, and Europe (all App Store territories excluding China mainland, Russia, and Belarus; including all 27 EU member states, Switzerland, Norway, Iceland, and the UK; EU DSA compliance **Active**), supporting **34 languages** across **39 App Store Connect locales** (100% of distinct App Store Connect locales excluding Russian, including Arabic & Hebrew RTL plus 5 regional ASO variants: `en-GB`, `en-AU`, `en-CA`, `fr-CA`, `pt-PT`). [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [1.1.17 announcement on X](https://x.com/tyamada22/status/2135604085651104178).
 
 # MihirakiPDFViewer
 
@@ -240,6 +240,18 @@ Generative AI was used to create and translate the text and images in this work.
 
 ## Version History
 
+- **1.1.17 build 33 — approved and released in 172 countries and regions, 2026/12/23 JST**:
+  Added a non-intrusive on-device `StoreKit` review prompt (`AppReviewPromptManager`) after
+  reading sessions (at most once per app version, 30-day cooldown, no external tracking),
+  reordered `en-US` and `ja` iPhone Duo screenshots to lead with two-page spreads, optimized
+  keywords across top locales (`en-US`, `ja`, `ko`, `zh-Hans`, `zh-Hant`, `de-DE`), and added
+  5 regional ASO variant locales (`en-GB`, `en-AU`, `en-CA`, `fr-CA`, `pt-PT` — 39 App Store
+  Connect locales total).
+- **1.1.16 build 32 — approved and released in 172 countries and regions, 2026/12/14 JST**:
+  Expanded app and web documentation to 34 languages (102 GitHub Pages) across 172 countries
+  and regions (all App Store territories excluding China mainland, Russia, and Belarus),
+  covering 100% of distinct App Store Connect locales excluding Russian (including Arabic &
+  Hebrew RTL).
 - **1.1.11 build 27 — App Review submission, 2026/12/06 JST**: Added localized
   iPhone Duo (`1398×2034`) App Store screenshots across all 16 App Store Connect locales
   (6 screens each including two-page manga spreads); expanded App Store distribution to
