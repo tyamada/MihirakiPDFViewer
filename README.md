@@ -1,5 +1,7 @@
 > **Status (2026-12-23 JST):** **1.1.17 (33)** is approved and available on the App Store in **172 countries and regions** across Asia, North America, Latin America & the Caribbean, the Middle East & Africa, Oceania, and Europe (all App Store territories excluding China mainland, Russia, and Belarus; including all 27 EU member states, Switzerland, Norway, Iceland, and the UK; EU DSA compliance **Active**), supporting **34 languages** across **39 App Store Connect locales** (100% of distinct App Store Connect locales excluding Russian, including Arabic & Hebrew RTL plus 5 regional ASO variants: `en-GB`, `en-AU`, `en-CA`, `fr-CA`, `pt-PT`). [1.1.5 release verification](release-notes/2026-11-29-publication-1.1.5.md) · [1.1.17 announcement on X](https://x.com/tyamada22/status/2135604085651104178).
 
+[App Store](https://apps.apple.com/app/id6802023530) · [Official website and support](https://tyamada.github.io/MihirakiPDFViewer/)
+
 # MihirakiPDFViewer
 
 The English display name is **Mihiraki: Two-Page PDF Reader**, Japanese is **見開きPDFビューア**, and Korean remains **미히라키 PDF 뷰어**. Other localized names follow `InfoPlist.xcstrings`; unsupported languages fall back to English. The project name and repository URLs remain unchanged.
